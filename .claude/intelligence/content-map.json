@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Google Imagen API key was invalid from 2026-07-22 through 2026-11-26 (60 consecutive runs). Runway workflow active from 2026-11-27 onward."
     },
-    "lastUpdated": "2026-11-28"
+    "lastUpdated": "2026-11-29"
   },
   "clusters": {
     "taxes": {
@@ -59,7 +59,7 @@
         "choosing-property-manager-fort-gordon-pcs-landlord"
       ],
       "gaps": [
-        "BAH 2027 rate-change impact on CSRA rents — publish after DoD December announcement"
+        "BAH 2027 rate-change impact on CSRA rents \u2014 publish after DoD December announcement"
       ],
       "refreshFlags": []
     },
@@ -259,13 +259,14 @@
       "gaps": []
     },
     "inspections": {
-      "coverage": 0.84,
-      "authority": "medium-high",
+      "coverage": 0.88,
+      "authority": "high",
       "posts": [
         "move-in-move-out-inspection-rental-property-georgia-landlords",
         "annual-property-inspection-csra-rental-landlord-guide",
         "rental-property-inspection-schedule-csra-landlord-guide",
-        "csra-landlord-pre-rental-checklist"
+        "csra-landlord-pre-rental-checklist",
+        "csra-rental-inspection-reports-out-of-state-investor-guide"
       ],
       "gaps": []
     },
@@ -283,8 +284,8 @@
     }
   },
   "priorityQueue": [
-    "military-pcs: BAH 2027 rate-change impact on CSRA rents (P1) — publish after DoD December announcement",
-    "tenant-education: navigating AppFolio maintenance requests — what tenants need to know (P5)",
-    "accidental-landlord: divorce + rental property in Columbia County (P2) — still a gap in that persona arc (note: post exists on divorce topic; fresh angle could be buy-out + rental conversion)"
+    "military-pcs: BAH 2027 rate-change impact on CSRA rents (P1) \u2014 publish after DoD December announcement",
+    "tenant-education: navigating AppFolio maintenance requests \u2014 what tenants need to know (P5)",
+    "accidental-landlord: divorce + rental property in Columbia County (P2) \u2014 still a gap in that persona arc (note: post exists on divorce topic; fresh angle could be buy-out + rental conversion)"
   ]
 }
