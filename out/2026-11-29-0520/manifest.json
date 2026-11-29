@@ -1,0 +1,52 @@
+{
+ "job_id": "2026-11-29-0520",
+ "rendered_at": "2026-11-29T10:17:43.481132Z",
+ "tasks": [
+  {
+   "id": "2026-12-01-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-11-29-0520/2026-12-01-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "d96f1893-1df5-4edd-bcfa-89c756d2da1b",
+      "address": "1220 Heard Ave, Augusta, GA 30904",
+      "street": "1220 Heard Ave",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,095",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "1,310",
+      "avail": "NOW",
+      "pets": "Cats allowed, Small dogs allowed",
+      "title": "1220 Heard - Where History Meets Modern Living",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/d96f1893-1df5-4edd-bcfa-89c756d2da1b"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-B",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-11-29-0520/2026-12-01-B/01.jpg",
+    "out/2026-11-29-0520/2026-12-01-B/02.jpg",
+    "out/2026-11-29-0520/2026-12-01-B/03.jpg",
+    "out/2026-11-29-0520/2026-12-01-B/04.jpg",
+    "out/2026-11-29-0520/2026-12-01-B/05.jpg",
+    "out/2026-11-29-0520/2026-12-01-B/06.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-11-29",
+  "google_rating": 4.8,
+  "google_reviews": 30,
+  "homes_listed": 31
+ }
+}
