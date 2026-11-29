@@ -1,0 +1,12 @@
+{"job_id": "2026-11-29-0520", "tasks": [
+  {"id": "2026-12-01-S", "look": "story-rental", "area": "all", "rotate_key": "2026-12-01",
+   "skip": ["0c14091f-3e60-4989-a81f-3ff64e5a9878", "0a782d11-c930-466b-9201-8559134d7bbb", "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a", "708cd81e-0d3f-4fe7-ae25-312ce5731bd2", "b5c8c17a-b337-421f-b877-ef268d85b319", "1c91d785-fc13-4c74-b108-ae81fb318297", "457f3d1c-e37c-4199-b2cb-9fc225b4820c"]},
+  {"id": "2026-12-01-B", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Fix-It Minute · Ep. 2", "title": "The ten-second job that prevents a burst pipe.", "sub": "The outdoor faucet, before the first freeze."},
+    {"tpl": "step", "n": 1, "total": 3, "label": "Step", "title": "Unscrew the hose.", "body": "A connected hose traps water in the fitting. That water can freeze and crack the valve inside the wall."},
+    {"tpl": "step", "n": 2, "total": 3, "label": "Step", "title": "Let it drain.", "body": "Hold the hose end low so the water runs out. Coil it and store it in the garage or shed."},
+    {"tpl": "step", "n": 3, "total": 3, "label": "Step", "title": "Cover the faucet.", "body": "A foam hose-bib cover from any hardware store. About five minutes per faucet."},
+    {"tpl": "statement", "theme": "navy", "eyebrow": "Why owners care", "title": "Ten seconds now, or <em>a plumber in January</em>.", "sub": "The freeze can be brief here. A cracked valve inside the wall is still a water-damage repair."},
+    {"tpl": "cta", "eyebrow": "Pass it on", "title": "Send this to someone who still has a hose on the faucet.", "action": "Follow for one fix a week.", "lines": ["McBride Property Management · 706.339.2874"]}
+  ]}
+]}
