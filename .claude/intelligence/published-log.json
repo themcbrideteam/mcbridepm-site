@@ -3,7 +3,7 @@
     "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
     "bootstrapped": true,
     "bootstrappedDate": "2026-07-12",
-    "totalPosts": 146
+    "totalPosts": 147
   },
   "posts": [
     {
@@ -4957,6 +4957,43 @@
         "element": "process-fact",
         "detail": "AppFolio owner portal delivery of inspection reports within 24 hours; site.json doorsManaged=240; site-facts.json date 2026-11-29"
       }
+    },
+    {
+      "slug": "tenant-abandonment-rental-property-georgia-csra-landlord-guide",
+      "title": "Tenant Abandonment in Georgia: What CSRA Landlords Must Do",
+      "date": "2026-11-30",
+      "cluster": "evictions",
+      "subtopic": "tenant-abandonment-no-statute-georgia",
+      "persona": "P2/P3",
+      "intent": "education/legal-awareness",
+      "cities": ["Evans", "Augusta", "Columbia County", "Richmond County"],
+      "primaryKeyword": "tenant abandons rental property Georgia",
+      "entities": [
+        "O.C.G.A. 44-7-50",
+        "O.C.G.A. 44-7-34",
+        "O.C.G.A. 44-7-35",
+        "O.C.G.A. 44-7-55",
+        "50 U.S.C. 3955 SCRA",
+        "Washington v. Harrison 299 Ga. App.",
+        "Columbia County Magistrate Court",
+        "Richmond County Magistrate Court",
+        "Fort Gordon",
+        "Evans GA"
+      ],
+      "questionsAnswered": [
+        "Can a Georgia landlord re-enter without a court order after tenant leaves",
+        "What is the fastest legal path when a CSRA tenant disappears",
+        "When can a landlord remove abandoned personal property in Georgia",
+        "How does the 30-day security deposit clock work after abandonment",
+        "What SCRA protections apply to Fort Gordon tenants who disappear"
+      ],
+      "internalLinks": 10,
+      "externalCitations": 5,
+      "wordCount": 2650,
+      "schema": ["BlogPosting", "FAQPage"],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-11-30 — Evans 3BR $1,850-$2,400 (2 homes); 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
+      "imageStatus": "none — Runway connector not attached to this routine"
     }
   ]
 }

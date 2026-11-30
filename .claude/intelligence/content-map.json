@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Google Imagen API key was invalid from 2026-07-22 through 2026-11-26 (60 consecutive runs). Runway workflow active from 2026-11-27 onward."
     },
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   "clusters": {
     "taxes": {
@@ -158,7 +158,7 @@
       "gaps": []
     },
     "evictions": {
-      "coverage": 0.87,
+      "coverage": 0.90,
       "authority": "high",
       "posts": [
         "georgia-eviction-process-landlord-guide",
@@ -166,7 +166,8 @@
         "south-carolina-eviction-process-aiken-north-augusta-landlords",
         "cash-for-keys-vs-eviction-georgia-csra-landlords",
         "dispossessory-richmond-columbia-county-georgia-landlord-guide",
-        "eviction-cost-model-georgia-csra-landlords"
+        "eviction-cost-model-georgia-csra-landlords",
+        "tenant-abandonment-rental-property-georgia-csra-landlord-guide"
       ],
       "gaps": []
     },
