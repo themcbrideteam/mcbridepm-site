@@ -1,0 +1,38 @@
+{
+ "job_id": "2026-11-30-0520",
+ "rendered_at": "2026-11-30T10:17:12.913279Z",
+ "tasks": [
+  {
+   "id": "2026-12-02-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-11-30-0520/2026-12-02-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "217a0b58-8511-42a5-90a3-4704cb014450",
+      "address": "2247 Archer Lane, Augusta, GA 30906",
+      "street": "2247 Archer Lane",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,650",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "1,103",
+      "avail": "NOW",
+      "pets": "Cats allowed, Small dogs allowed",
+      "title": "2247 Archer Lane - Front Landscaping included in Rent",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/217a0b58-8511-42a5-90a3-4704cb014450"
+     }
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-11-30",
+  "google_rating": 4.8,
+  "google_reviews": 30,
+  "homes_listed": 31
+ }
+}
