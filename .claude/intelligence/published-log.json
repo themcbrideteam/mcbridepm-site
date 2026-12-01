@@ -4994,6 +4994,45 @@
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-11-30 — Evans 3BR $1,850-$2,400 (2 homes); 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
       "imageStatus": "none — Runway connector not attached to this routine"
+    },
+    {
+      "slug": "frozen-pipes-winter-plumbing-csra-rental-property-landlord-guide",
+      "title": "Frozen Pipes and Winter Plumbing: A CSRA Rental Landlord's Guide",
+      "date": "2026-12-01",
+      "cluster": "maintenance",
+      "subtopic": "frozen-pipes-winter-plumbing-prevention-liability",
+      "persona": "P2",
+      "intent": "education/legal-awareness/prevention",
+      "cities": ["Evans", "Grovetown", "Augusta", "Martinez", "Aiken"],
+      "primaryKeyword": "frozen pipes rental property Georgia landlord",
+      "entities": [
+        "O.C.G.A. § 44-7-13",
+        "O.C.G.A. § 44-7-14",
+        "Georgia Safe at Home Act HB 404",
+        "Steadily",
+        "Georgia Insurance Commissioner",
+        "WRDW",
+        "Evans GA",
+        "McBride Property Management",
+        "Robert Smith"
+      ],
+      "questionsAnswered": [
+        "Is a landlord responsible for burst pipes in Georgia?",
+        "Does the Safe at Home Act cover plumbing in Georgia rentals?",
+        "How long does a landlord have to fix a burst pipe in Georgia?",
+        "What temperature should I keep an occupied CSRA rental during winter?",
+        "Can a landlord charge a tenant for burst pipe damage?",
+        "Does landlord insurance cover burst pipes?",
+        "What should a landlord do immediately when a tenant reports a burst pipe?",
+        "Are CSRA homes at higher risk for pipe freezes than properties in colder climates?"
+      ],
+      "internalLinks": 10,
+      "externalCitations": 5,
+      "wordCount": 2400,
+      "schema": ["BlogPosting", "FAQPage", "HowTo"],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-01 — Evans 7 homes $1,250-$2,695; 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
+      "imageStatus": "none — Runway connector not attached to this routine"
     }
   ]
 }
