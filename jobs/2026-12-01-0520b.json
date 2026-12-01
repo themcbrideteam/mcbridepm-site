@@ -1,0 +1,3 @@
+{"job_id": "2026-12-01-0520b", "tasks": [
+  {"id": "2026-12-03-S", "look": "story-rental", "area": "all", "rotate_key": "2026-12-03", "skip": ["2c6039cc-af1d-49ab-b4e8-120fc17440e2", "99dd9936-cf75-45df-b3db-194ca033a48f", "217a0b58-8511-42a5-90a3-4704cb014450", "d96f1893-1df5-4edd-bcfa-89c756d2da1b", "0c14091f-3e60-4989-a81f-3ff64e5a9878", "0a782d11-c930-466b-9201-8559134d7bbb", "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a", "708cd81e-0d3f-4fe7-ae25-312ce5731bd2", "b5c8c17a-b337-421f-b877-ef268d85b319", "1c91d785-fc13-4c74-b108-ae81fb318297", "457f3d1c-e37c-4199-b2cb-9fc225b4820c"]}
+]}
