@@ -1,0 +1,142 @@
+{
+ "job_id": "2026-12-01-0520",
+ "rendered_at": "2026-12-01T10:17:30.410057Z",
+ "tasks": [
+  {
+   "id": "2026-12-03-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-01-0520/2026-12-03-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "2c6039cc-af1d-49ab-b4e8-120fc17440e2",
+      "address": "150 Ashbryne Drive, Martinez, GA 30907",
+      "street": "150 Ashbryne Drive",
+      "city": "Martinez",
+      "state": "GA",
+      "rent": "$1,850",
+      "bedbath": "3 bd / 3 ba",
+      "sqft": "1,485",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "150 Ashbyrne Dr",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/2c6039cc-af1d-49ab-b4e8-120fc17440e2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-03-D",
+   "look": "rent-board",
+   "status": "ok",
+   "files": [
+    "out/2026-12-01-0520/2026-12-03-D/01.jpg",
+    "out/2026-12-01-0520/2026-12-03-D/02.jpg",
+    "out/2026-12-01-0520/2026-12-03-D/03.jpg",
+    "out/2026-12-01-0520/2026-12-03-D/04.jpg",
+    "out/2026-12-01-0520/2026-12-03-D/05.jpg",
+    "out/2026-12-01-0520/2026-12-03-D/06.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "99dd9936-cf75-45df-b3db-194ca033a48f",
+      "address": "104 Ellerston Drive, Evans, GA 30809",
+      "street": "104 Ellerston Drive",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,695",
+      "bedbath": "5 bd / 3 ba",
+      "sqft": "2,511",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "104 Ellerston Drive - Southwind Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/99dd9936-cf75-45df-b3db-194ca033a48f"
+     },
+     {
+      "id": "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a",
+      "address": "2072 Summerton Circle, Evans, GA 30809",
+      "street": "2072 Summerton Circle",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$1,850",
+      "bedbath": "3 bd / 2 ba",
+      "sqft": "1,640",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "2072 Summerton Cir - New Roof, New Floors, Fresh Paint | Greenbrier Schools | 3 Bed 2 Bath Single-Level in Evans",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/6a3e791e-cd5b-40a8-a1aa-c17e78aa458a"
+     },
+     {
+      "id": "2c6039cc-af1d-49ab-b4e8-120fc17440e2",
+      "address": "150 Ashbryne Drive, Martinez, GA 30907",
+      "street": "150 Ashbryne Drive",
+      "city": "Martinez",
+      "state": "GA",
+      "rent": "$1,850",
+      "bedbath": "3 bd / 3 ba",
+      "sqft": "1,485",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "150 Ashbyrne Dr",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/2c6039cc-af1d-49ab-b4e8-120fc17440e2"
+     },
+     {
+      "id": "7e1e1ce8-916a-4dda-b38e-644aa9e7df02",
+      "address": "343 Greendale Place, Evans, GA 30809",
+      "street": "343 Greendale Place",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$1,250",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "1,092",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "343 Greendale Place - Townhome in the Villages of Greenbier!",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/7e1e1ce8-916a-4dda-b38e-644aa9e7df02"
+     },
+     {
+      "id": "d128e028-67c0-4b60-845c-316a61812042",
+      "address": "3227 Colonel Court, Grovetown, GA 30813",
+      "street": "3227 Colonel Court",
+      "city": "Grovetown",
+      "state": "GA",
+      "rent": "$2,100",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "1,976",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/d128e028-67c0-4b60-845c-316a61812042"
+     },
+     {
+      "id": "1d09569a-8049-45b5-82c5-2fa6715aa073",
+      "address": "5105 Windmill Place, Evans, GA 30809",
+      "street": "5105 Windmill Place",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,600",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,658",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "5105 Windmill Place - Elegant 2600+ SqFt Home in Windmill Plantation",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/1d09569a-8049-45b5-82c5-2fa6715aa073"
+     }
+    ],
+    "area": "Columbia County",
+    "listed_total": 31,
+    "in_area_total": 11
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-01",
+  "google_rating": 4.8,
+  "google_reviews": 30,
+  "homes_listed": 31
+ }
+}
