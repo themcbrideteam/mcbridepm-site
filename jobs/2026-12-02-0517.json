@@ -1,0 +1,11 @@
+{"job_id": "2026-12-02-0517", "tasks": [
+  {"id": "2026-12-04-S", "look": "story-rental", "area": "all", "rotate_key": "2026-12-04", "skip": ["5d00837b-0907-468c-85d8-2adec523a2c7", "2c6039cc-af1d-49ab-b4e8-120fc17440e2", "99dd9936-cf75-45df-b3db-194ca033a48f", "217a0b58-8511-42a5-90a3-4704cb014450", "d96f1893-1df5-4edd-bcfa-89c756d2da1b", "0c14091f-3e60-4989-a81f-3ff64e5a9878", "0a782d11-c930-466b-9201-8559134d7bbb", "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a", "708cd81e-0d3f-4fe7-ae25-312ce5731bd2", "b5c8c17a-b337-421f-b877-ef268d85b319", "1c91d785-fc13-4c74-b108-ae81fb318297", "457f3d1c-e37c-4199-b2cb-9fc225b4820c"]},
+  {"id": "2026-12-04-E", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Owner Q&A · Ep. 1", "title": "Sell it or rent it when you PCS from Fort Gordon?", "sub": "Start with one question."},
+    {"tpl": "statement", "theme": "navy", "eyebrow": "The first question", "title": "How long before you <em>might come back</em>?", "sub": "Renting keeps the house. When you return, you can move back in, keep renting, or sell."},
+    {"tpl": "step", "n": 1, "total": 3, "label": "Question", "title": "Could you be back at Fort Gordon?", "body": "If yes, renting keeps that door open. If you are sure you won't, run the hold-or-sell numbers before you decide."},
+    {"tpl": "step", "n": 2, "total": 3, "label": "Question", "title": "Does the rent cover the payment, with a cushion?", "body": "It has to carry the mortgage, a landlord insurance policy, repairs, and management, and still leave something each month."},
+    {"tpl": "step", "n": 3, "total": 3, "label": "Question", "title": "Do you want the 2 AM call from another time zone?", "body": "An August AC failure or a leak at night needs someone local with the authority to act."},
+    {"tpl": "keyword", "word": "PCS", "gets": "and we will send you the PCS Landlord Quick-Start Guide.", "lines": ["McBride Property Management · 706.339.2874"]}
+  ]}
+]}
