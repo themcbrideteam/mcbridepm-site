@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "source": "homes listed for rent by McBride Property Management on this date",
- "homes_listed": 31,
+ "homes_listed": 32,
  "towns": {
   "Aiken": {
    "homes": 4,
    "rent_low": 900,
-   "rent_high": 2200,
+   "rent_high": 2100,
    "by_bedrooms": {
     "2": {
      "homes": 1,
@@ -20,8 +20,8 @@
     },
     "4": {
      "homes": 1,
-     "rent_low": 2200,
-     "rent_high": 2200
+     "rent_low": 2100,
+     "rent_high": 2100
     }
    }
   },
@@ -54,23 +54,23 @@
   },
   "Evans": {
    "homes": 7,
-   "rent_low": 1250,
+   "rent_low": 1100,
    "rent_high": 2695,
    "by_bedrooms": {
     "2": {
      "homes": 1,
-     "rent_low": 1250,
-     "rent_high": 1250
+     "rent_low": 1100,
+     "rent_high": 1100
     },
     "3": {
      "homes": 2,
      "rent_low": 1850,
-     "rent_high": 2400
+     "rent_high": 2000
     },
     "4": {
      "homes": 3,
      "rent_low": 2295,
-     "rent_high": 2600
+     "rent_high": 2500
     },
     "5": {
      "homes": 1,
@@ -82,17 +82,12 @@
   "Grovetown": {
    "homes": 2,
    "rent_low": 2100,
-   "rent_high": 2600,
+   "rent_high": 2100,
    "by_bedrooms": {
     "4": {
-     "homes": 1,
+     "homes": 2,
      "rent_low": 2100,
      "rent_high": 2100
-    },
-    "5": {
-     "homes": 1,
-     "rent_low": 2600,
-     "rent_high": 2600
     }
    }
   },
@@ -114,10 +109,15 @@
    }
   },
   "North Augusta": {
-   "homes": 1,
-   "rent_low": 2295,
+   "homes": 2,
+   "rent_low": 2100,
    "rent_high": 2295,
    "by_bedrooms": {
+    "2": {
+     "homes": 1,
+     "rent_low": 2100,
+     "rent_high": 2100
+    },
     "4": {
      "homes": 1,
      "rent_low": 2295,

@@ -1,0 +1,52 @@
+{
+ "job_id": "2026-12-02-0517",
+ "rendered_at": "2026-12-02T10:26:33.864117Z",
+ "tasks": [
+  {
+   "id": "2026-12-04-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-02-0517/2026-12-04-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "c21de167-e357-4f7f-a207-5d0eec67c53a",
+      "address": "1017 Stevens Creek Road Unit E149, Augusta, GA 30907",
+      "street": "1017 Stevens Creek Road Unit E149",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,100",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "920",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1017 Stevens Creek Rd - Unit E149",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/c21de167-e357-4f7f-a207-5d0eec67c53a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-E",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-02-0517/2026-12-04-E/01.jpg",
+    "out/2026-12-02-0517/2026-12-04-E/02.jpg",
+    "out/2026-12-02-0517/2026-12-04-E/03.jpg",
+    "out/2026-12-02-0517/2026-12-04-E/04.jpg",
+    "out/2026-12-02-0517/2026-12-04-E/05.jpg",
+    "out/2026-12-02-0517/2026-12-04-E/06.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-02",
+  "google_rating": 4.8,
+  "google_reviews": 30,
+  "homes_listed": 32
+ }
+}

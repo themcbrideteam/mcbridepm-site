@@ -1,7 +1,41 @@
 {
- "pulled_at": "2026-12-01T10:18:53.361522Z",
+ "pulled_at": "2026-12-02T10:26:34.385601Z",
  "source": "https://c21magnolia.appfolio.com/listings",
  "listings": [
+  {
+   "id": "d64b3025-bbdc-441f-b188-ca369f28bd27",
+   "address": "1093 Primrose Drive, North Augusta, SC 29860",
+   "street": "1093 Primrose Drive",
+   "city": "North Augusta",
+   "state": "SC",
+   "zip": "29860",
+   "title": "1093 Primrose - Fully Furnished Modern Living",
+   "rent": "$2,100",
+   "sqft": "1,230",
+   "bedbath": "2 bd / 2 ba",
+   "avail": "NOW",
+   "pets": "Cats not allowed, Small dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/e904ae08-8c79-445d-8ef6-80294df49557/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/d64b3025-bbdc-441f-b188-ca369f28bd27",
+   "description": "Available for Immediate Move-in Ask us how you can move into this home with a $0 security deposit! Welcome to this beautifully appointed FULLY FURNISHED 2-bedroom, 2-bathroom townhome, built in 2024 and located in the highly desirable Windsor subdivision of North Augusta. Designed for comfort and convenience, this turnkey home offers modern finishes, quality furnishings, and everything ne..."
+  },
+  {
+   "id": "cf23b8e3-9987-458e-b1c1-bbab3073d162",
+   "address": "3004 Dale Street, Grovetown, GA 30813",
+   "street": "3004 Dale Street",
+   "city": "Grovetown",
+   "state": "GA",
+   "zip": "30813",
+   "title": "3004 Dale Street - Ferguson Farms Subdivision",
+   "rent": "$2,100",
+   "sqft": "2,110",
+   "bedbath": "4 bd / 2.5 ba",
+   "avail": "NOW",
+   "pets": "Cats allowed, Small dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/5a688909-703c-4753-9661-37b7b872ff99/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/cf23b8e3-9987-458e-b1c1-bbab3073d162",
+   "description": "Available Now \u2013 Brand New Home in Ferguson Farms Ask us how you can move into this home with a $0 security deposit! Come see this beautiful 4 bedroom, 2.5 bath home in the desirable Ferguson Farms community. Open-Concept Living The spacious floor plan seamlessly connects the living, dining, and kitchen areas \u2013 perfect for both daily living and entertaining. Modern Kitchen E..."
+  },
   {
    "id": "5d00837b-0907-468c-85d8-2adec523a2c7",
    "address": "1110 Troupe Street, Augusta, GA 30904",
@@ -68,7 +102,7 @@
    "pets": "Cats not allowed, Dogs not allowed",
    "img": "https://images.cdn.appfolio.com/c21magnolia/images/0c642d60-a5bd-4c01-bab9-3c74a30276d4/large.jpg",
    "url": "https://c21magnolia.appfolio.com/listings/detail/4cbe2cb4-9195-47f0-b121-a6232734278f",
-   "description": "Available Now!! Ask us how you can move into this home with a $0 security deposit! This charming 2-bedroom, 1-bath home is ready for its next tenant! Recently refreshed with fresh paint and laminate flooring throughout, this home offers a spacious kitchen and a huge backyard perfect for relaxing and enjoying the outdoors. The home is equipped with window A/C units. Please note that the..."
+   "description": "Available Now!! Ask us how you can move into this home with a $0 security deposit! This charming 2-bedroom, 1-bath home is ready for its next tenant! Recently refreshed with fresh paint and laminate flooring throughout, this home offers a spacious kitchen and a huge backyard perfect for relaxing and enjoying the outdoors. Come enjoy comfortable, affordable living with plenty of outdoor..."
   },
   {
    "id": "ec80914c-2813-43e0-ada8-01ba9e36b67a",
@@ -197,7 +231,7 @@
    "state": "SC",
    "zip": "29803",
    "title": "343 Bay Meadows - Kemper Downs Subdivision (Newer Construction)",
-   "rent": "$2,200",
+   "rent": "$2,100",
    "sqft": "2,294",
    "bedbath": "4 bd / 2.5 ba",
    "avail": "NOW",
@@ -248,7 +282,7 @@
    "state": "GA",
    "zip": "30809",
    "title": "343 Greendale Place - Townhome in the Villages of Greenbier!",
-   "rent": "$1,250",
+   "rent": "$1,100",
    "sqft": "1,092",
    "bedbath": "2 bd / 2 ba",
    "avail": "NOW",
@@ -299,7 +333,7 @@
    "state": "GA",
    "zip": "30809",
    "title": "5105 Windmill Place - Elegant 2600+ SqFt Home in Windmill Plantation",
-   "rent": "$2,600",
+   "rent": "$2,450",
    "sqft": "2,658",
    "bedbath": "4 bd / 2.5 ba",
    "avail": "NOW",
@@ -332,15 +366,15 @@
    "city": "Evans",
    "state": "GA",
    "zip": "30908",
-   "title": "201 Nicklaus Court - Fully Furnished",
-   "rent": "$2,400",
+   "title": "201 Nicklaus Court - Lovely townhome in Bayview Neighborhood",
+   "rent": "$2,000",
    "sqft": "1,838",
    "bedbath": "3 bd / 2.5 ba",
    "avail": "NOW",
    "pets": "Cats not allowed, Dogs not allowed",
    "img": "https://images.cdn.appfolio.com/c21magnolia/images/d7575a51-ab78-4610-9e46-31140ccae190/large.png",
    "url": "https://c21magnolia.appfolio.com/listings/detail/8b2f7215-e15a-46eb-b963-848fdcfdb444",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Fully furnished 3-bedroom, 2-bathroom home with nearly 2,000 square feet in the desirable Bay Hill subdivision. This spacious home features an open floor plan with a convenient downstairs owner\u2019s suite. The home comes beautifully furnished with very nice, quality furniture, creating a warm, inviting, and m..."
+   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Step in and view this lovely 3-bedroom, 2.5-bathroom home with nearly 2,000 square feet in the desirable Bay Hill subdivision. This spacious home features an open floor plan with a convenient downstairs owner\u2019s suite. The kitchen offers ample cabinet space and stainless steel appliances. Built-in cabinetry..."
   },
   {
    "id": "3f0835d2-7198-48a6-81b8-c75e8827cdee",
@@ -443,23 +477,6 @@
    "img": "https://images.cdn.appfolio.com/c21magnolia/images/f0c4fdee-35c1-4379-a2f8-45bb6f983bd9/large.jpg",
    "url": "https://c21magnolia.appfolio.com/listings/detail/c3982523-f02f-46b2-a4c7-0af9324f406d",
    "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Welcome home! This beautiful 4-bedroom, 2.5-bathroom home offers a spacious layout, excellent outdoor living, and plenty of room for comfortable living and entertaining. The main level features an open floor plan with an updated kitchen offering plenty of cabinet space, granite countertops, and stainless..."
-  },
-  {
-   "id": "c6e2585f-2f9a-45db-9770-60cdf81426de",
-   "address": "1407 Deer Hollow, Grovetown, GA 30813",
-   "street": "1407 Deer Hollow",
-   "city": "Grovetown",
-   "state": "GA",
-   "zip": "30813",
-   "title": "1407 Deer Hollow Run - Deer Hollow Subdivision",
-   "rent": "$2,600",
-   "sqft": "2,361",
-   "bedbath": "5 bd / 3 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/fe006ce3-d1a0-4a8f-9ac2-ec3254dc2cf3/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/c6e2585f-2f9a-45db-9770-60cdf81426de",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Welcome to this spacious 5-bedroom, 3-bathroom home located in the desirable Deer Hollow Subdivision in Grovetown. Featuring an open floor plan, this home offers plenty of room for comfortable living and entertaining. The main level includes a guest bedroom and full bathroom, making it ideal for guests o..."
   },
   {
    "id": "1c91d785-fc13-4c74-b108-ae81fb318297",
