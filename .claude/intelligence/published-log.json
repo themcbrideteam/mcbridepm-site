@@ -5033,6 +5033,53 @@
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-01 — Evans 7 homes $1,250-$2,695; 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
       "imageStatus": "none — Runway connector not attached to this routine"
+    },
+    {
+      "slug": "1099-requirements-rental-property-georgia-landlord-2026",
+      "title": "1099 Requirements for Georgia Rental Property Owners: 2026 Guide",
+      "date": "2026-12-02",
+      "cluster": "taxes",
+      "subtopic": "1099-NEC and 1099-MISC issuance requirements for landlords — new $2,000 threshold (P.L. 119-21), W-9 collection, attorney exception, Georgia DOR requirements, deadlines",
+      "persona": "P3",
+      "intent": "compliance / decision-support / year-end action guide",
+      "cities": ["Evans", "Grovetown", "Augusta", "Martinez", "Columbia County", "Aiken", "North Augusta"],
+      "primaryKeyword": "1099 requirements rental property Georgia landlord",
+      "entities": [
+        "P.L. 119-21 (One Big Beautiful Bill Act), Sec. 70433",
+        "IRC Section 6041(a)",
+        "Form 1099-NEC",
+        "Form 1099-MISC",
+        "Form W-9",
+        "IRS Publication 583",
+        "Georgia Department of Revenue",
+        "Georgia Tax Center (gtc.dor.georgia.gov)",
+        "Columbia County",
+        "Evans GA",
+        "Augusta GA",
+        "Fort Gordon",
+        "Aiken County",
+        "Richmond County",
+        "AppFolio",
+        "Noah McBride",
+        "McBride Property Management"
+      ],
+      "questionsAnswered": [
+        "Do Georgia rental property owners have to issue 1099s to tenants?",
+        "What is the new 1099-NEC threshold for 2026?",
+        "Do I have to send a 1099-NEC to a corporation that repaired my rental?",
+        "When is the 1099-NEC deadline for 2026 payments?",
+        "What happens if I fail to file a 1099-NEC for a contractor?",
+        "Does my property manager send me a 1099-MISC?",
+        "How do I collect a W-9 from a contractor after the work is done?",
+        "Does Georgia have its own 1099 filing requirements?"
+      ],
+      "internalLinks": 10,
+      "externalCitations": 3,
+      "wordCount": 2900,
+      "schema": ["BlogPosting", "FAQPage"],
+      "type": "new",
+      "firstHand": "process-fact: McBride PM generates owner 1099-MISC statements via AppFolio and delivers to owners by January 31",
+      "imageStatus": "none — Runway connector authentication required (session not authorized)"
     }
   ]
 }
