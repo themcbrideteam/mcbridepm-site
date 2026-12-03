@@ -1,0 +1,8 @@
+{"job_id": "2026-12-03-0525", "tasks": [
+  {"id": "2026-12-05-F", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Resident Corner", "title": "Four things that help a repair get done in one visit.", "sub": "Put them in every maintenance request."},
+    {"tpl": "tips", "photo": "none", "eyebrow": "What the vendor needs to see", "title": "Show it, then pin it down.", "items": ["A photo. For anything that comes and goes, a 15 to 30 second video.", "The exact spot: which room, which fixture, which side of the house."]},
+    {"tpl": "tips", "photo": "none", "eyebrow": "What the vendor needs to know", "title": "When it started, and how to get in.", "items": ["When it started, and anything that changed before it.", "Two or three time windows, pets in the home, and any gate code."]},
+    {"tpl": "cta", "eyebrow": "Save this", "title": "Send it in the resident portal, any time of day.", "action": "Maintenance → New Request", "lines": ["No heat, no water, flooding, or a broken exterior lock? Call 706.339.2874.", "Gas smell or CO alarm: leave, call 911, then call us."]}
+  ]}
+]}
