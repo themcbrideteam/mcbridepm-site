@@ -3,7 +3,7 @@
     "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
     "bootstrapped": true,
     "bootstrappedDate": "2026-07-12",
-    "totalPosts": 147
+    "totalPosts": 148
   },
   "posts": [
     {
@@ -4966,7 +4966,12 @@
       "subtopic": "tenant-abandonment-no-statute-georgia",
       "persona": "P2/P3",
       "intent": "education/legal-awareness",
-      "cities": ["Evans", "Augusta", "Columbia County", "Richmond County"],
+      "cities": [
+        "Evans",
+        "Augusta",
+        "Columbia County",
+        "Richmond County"
+      ],
       "primaryKeyword": "tenant abandons rental property Georgia",
       "entities": [
         "O.C.G.A. 44-7-50",
@@ -4990,10 +4995,13 @@
       "internalLinks": 10,
       "externalCitations": 5,
       "wordCount": 2650,
-      "schema": ["BlogPosting", "FAQPage"],
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
       "type": "new",
-      "firstHand": "listings-summary.json dated 2026-11-30 — Evans 3BR $1,850-$2,400 (2 homes); 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
-      "imageStatus": "none — Runway connector not attached to this routine"
+      "firstHand": "listings-summary.json dated 2026-11-30 \u2014 Evans 3BR $1,850-$2,400 (2 homes); 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
+      "imageStatus": "none \u2014 Runway connector not attached to this routine"
     },
     {
       "slug": "frozen-pipes-winter-plumbing-csra-rental-property-landlord-guide",
@@ -5003,11 +5011,17 @@
       "subtopic": "frozen-pipes-winter-plumbing-prevention-liability",
       "persona": "P2",
       "intent": "education/legal-awareness/prevention",
-      "cities": ["Evans", "Grovetown", "Augusta", "Martinez", "Aiken"],
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Augusta",
+        "Martinez",
+        "Aiken"
+      ],
       "primaryKeyword": "frozen pipes rental property Georgia landlord",
       "entities": [
-        "O.C.G.A. § 44-7-13",
-        "O.C.G.A. § 44-7-14",
+        "O.C.G.A. \u00a7 44-7-13",
+        "O.C.G.A. \u00a7 44-7-14",
         "Georgia Safe at Home Act HB 404",
         "Steadily",
         "Georgia Insurance Commissioner",
@@ -5029,20 +5043,32 @@
       "internalLinks": 10,
       "externalCitations": 5,
       "wordCount": 2400,
-      "schema": ["BlogPosting", "FAQPage", "HowTo"],
+      "schema": [
+        "BlogPosting",
+        "FAQPage",
+        "HowTo"
+      ],
       "type": "new",
-      "firstHand": "listings-summary.json dated 2026-12-01 — Evans 7 homes $1,250-$2,695; 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
-      "imageStatus": "none — Runway connector not attached to this routine"
+      "firstHand": "listings-summary.json dated 2026-12-01 \u2014 Evans 7 homes $1,250-$2,695; 31 total homes listed; site-facts.json: 4.8 stars / 30 reviews",
+      "imageStatus": "none \u2014 Runway connector not attached to this routine"
     },
     {
       "slug": "1099-requirements-rental-property-georgia-landlord-2026",
       "title": "1099 Requirements for Georgia Rental Property Owners: 2026 Guide",
       "date": "2026-12-02",
       "cluster": "taxes",
-      "subtopic": "1099-NEC and 1099-MISC issuance requirements for landlords — new $2,000 threshold (P.L. 119-21), W-9 collection, attorney exception, Georgia DOR requirements, deadlines",
+      "subtopic": "1099-NEC and 1099-MISC issuance requirements for landlords \u2014 new $2,000 threshold (P.L. 119-21), W-9 collection, attorney exception, Georgia DOR requirements, deadlines",
       "persona": "P3",
       "intent": "compliance / decision-support / year-end action guide",
-      "cities": ["Evans", "Grovetown", "Augusta", "Martinez", "Columbia County", "Aiken", "North Augusta"],
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Augusta",
+        "Martinez",
+        "Columbia County",
+        "Aiken",
+        "North Augusta"
+      ],
       "primaryKeyword": "1099 requirements rental property Georgia landlord",
       "entities": [
         "P.L. 119-21 (One Big Beautiful Bill Act), Sec. 70433",
@@ -5076,10 +5102,75 @@
       "internalLinks": 10,
       "externalCitations": 3,
       "wordCount": 2900,
-      "schema": ["BlogPosting", "FAQPage"],
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
       "type": "new",
       "firstHand": "process-fact: McBride PM generates owner 1099-MISC statements via AppFolio and delivers to owners by January 31",
-      "imageStatus": "none — Runway connector authentication required (session not authorized)"
+      "imageStatus": "none \u2014 Runway connector authentication required (session not authorized)"
+    },
+    {
+      "slug": "passive-activity-loss-rental-property-georgia-csra",
+      "title": "Passive Activity Loss Rules for Georgia Rental Property Owners",
+      "date": "2026-12-03",
+      "cluster": "taxes",
+      "subtopic": "passive activity loss rules \u2014 $25K allowance, MAGI phase-out, real estate professional election, suspended losses, Georgia conformity",
+      "persona": "P3/P4",
+      "intent": "educational/tax-planning/year-end",
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Augusta",
+        "Martinez",
+        "North Augusta",
+        "Aiken",
+        "Columbia County"
+      ],
+      "primaryKeyword": "passive activity loss rental property Georgia",
+      "entities": [
+        "IRC \u00a7 469",
+        "IRS Publication 925",
+        "Form 8582",
+        "Tax Reform Act 1986",
+        "Modified Adjusted Gross Income (MAGI)",
+        "real estate professional (REP) election",
+        "grouping election",
+        "Georgia DOR",
+        "Form 500-NR",
+        "Evans GA",
+        "Grovetown GA",
+        "Augusta GA",
+        "Columbia County GA",
+        "Fort Gordon"
+      ],
+      "questionsAnswered": [
+        "What is a passive activity loss on a rental property?",
+        "What is the $25,000 passive loss allowance?",
+        "At what MAGI does the passive loss allowance phase out?",
+        "What is the real estate professional election?",
+        "What happens to suspended passive losses when I sell?",
+        "Does Georgia follow IRS passive activity loss rules?",
+        "Can my spouse's hours count toward REP status?",
+        "What form do I need when rental losses are limited?",
+        "What counts as active participation in a rental?",
+        "What should I do at year-end with suspended losses?"
+      ],
+      "internalLinks": 11,
+      "externalCitations": 4,
+      "wordCount": 2600,
+      "schema": [
+        "BlogPosting",
+        "FAQPage",
+        "HowTo"
+      ],
+      "type": "new",
+      "firstHand": {
+        "element": "listings file",
+        "detail": "Evans 3BR $1,850-$2,000/mo, Evans 4BR $2,295-$2,500/mo",
+        "fileDate": "2026-12-03"
+      },
+      "images": "none \u2014 Runway connector unavailable (auth refused)"
     }
   ]
 }
