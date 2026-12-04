@@ -5171,6 +5171,66 @@
         "fileDate": "2026-12-03"
       },
       "images": "none \u2014 Runway connector unavailable (auth refused)"
+    },
+    {
+      "slug": "renting-with-pets-csra-augusta-ga-tenant-guide",
+      "title": "Renting with Pets in the CSRA: A Tenant's Complete Guide",
+      "date": "2026-12-04",
+      "cluster": "tenant-education",
+      "subtopic": "pet-friendly rentals for CSRA tenants \u2014 finding housing, pet deposits (O.C.G.A. \u00a744-7-30.1 two-month cap), pet fees vs. deposits, breed restrictions, pet addendum review, move-in documentation, security deposit protection",
+      "persona": "P5",
+      "intent": "informational/tenant-education/conversion",
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Augusta",
+        "Martinez",
+        "North Augusta",
+        "Aiken",
+        "Columbia County",
+        "Richmond County"
+      ],
+      "primaryKeyword": "pet-friendly rentals CSRA",
+      "entities": [
+        "O.C.G.A. \u00a744-7-30.1",
+        "O.C.G.A. \u00a744-7-34",
+        "Georgia Safe at Home Act (HB 404)",
+        "Fair Housing Act (42 U.S.C. \u00a73604)",
+        "SC Code Title 27 Chapter 40",
+        "Georgia DCA Landlord-Tenant Handbook",
+        "Georgia Commission on Equal Opportunity",
+        "Evans Town Center Park",
+        "Riverside Park",
+        "Fort Gordon",
+        "Columbia County",
+        "Evans GA",
+        "Grovetown GA",
+        "Augusta GA",
+        "Noah McBride",
+        "McBride Property Management"
+      ],
+      "questionsAnswered": [
+        "Can a CSRA landlord charge a separate pet deposit in Georgia?",
+        "What is the difference between a pet deposit and a non-refundable pet fee in Georgia?",
+        "Do breed restrictions apply to service animals and ESAs in Georgia?",
+        "When do I need to disclose that I have a pet \u2014 before or after signing?",
+        "What counts as pet damage versus normal wear and tear in Georgia?",
+        "Can a Georgia landlord ban all pets from a rental property?",
+        "How do I find pet-friendly rentals in Evans, Grovetown, or Augusta?",
+        "What should I document at move-in when I have a pet?"
+      ],
+      "internalLinks": 15,
+      "externalCitations": 4,
+      "wordCount": 2650,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": {
+        "element": "listings-summary.json dated 2026-12-03 \u2014 Evans 7 homes $1,100-$2,695; 4BR $2,295-$2,500; 32 total homes listed"
+      },
+      "imageStatus": "none \u2014 Runway connector authentication refused this run"
     }
   ]
 }

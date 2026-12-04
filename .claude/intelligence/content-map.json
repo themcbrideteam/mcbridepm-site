@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Google Imagen API key was invalid from 2026-07-22 through 2026-11-26 (60 consecutive runs). Runway workflow active from 2026-11-27 onward."
     },
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
   },
   "clusters": {
     "taxes": {
@@ -205,7 +205,7 @@
       "gaps": []
     },
     "tenant-education": {
-      "coverage": 0.9,
+      "coverage": 0.92,
       "authority": "high",
       "posts": [
         "georgia-tenant-rights-2026-csra-renter-guide",
@@ -215,7 +215,8 @@
         "how-to-move-out-csra-rental-keep-security-deposit",
         "breaking-lease-early-georgia-csra-tenant-guide",
         "lease-renewal-tenant-guide-georgia-csra",
-        "winter-heat-maintenance-rights-csra-rental-tenant-guide"
+        "winter-heat-maintenance-rights-csra-rental-tenant-guide",
+        "renting-with-pets-csra-augusta-ga-tenant-guide"
       ],
       "gaps": []
     },
@@ -289,8 +290,9 @@
   },
   "priorityQueue": [
     "military-pcs: BAH 2027 rate-change impact on CSRA rents (P1) \u2014 DoD announces mid-December; check daily after Dec 10 and publish within 24h of announcement",
-    "tenant-education: navigating AppFolio maintenance requests \u2014 what tenants need to know (P5)",
     "accidental-landlord: divorce + rental property in Columbia County (P2) \u2014 still a gap in that persona arc (note: post exists on divorce topic; fresh angle could be buy-out + rental conversion)",
-    "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)"
-  ]
+    "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
+    "tenant-education: navigating AppFolio maintenance requests \u2014 deprioritized 2026-12-04; existing posts maintenance-request-tenant-guide-csra-rental and appfolio-tenant-portal-guide-csra-rental already cover this angle; hold unless a new angle emerges"
+  ],
+  "_imageNote": "Runway connector authentication failing as of 2026-12-04. Posts 2026-11-30 through 2026-12-04 have no images. Notify Noah to re-authorize Runway connector in claude.ai connector settings."
 }
