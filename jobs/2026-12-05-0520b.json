@@ -1,0 +1,74 @@
+{
+ "job_id": "2026-12-05-0520b",
+ "tasks": [
+  {
+   "id": "2026-12-07-A",
+   "look": "pm-carousel",
+   "cover_photo": "listing:6a3e791e-cd5b-40a8-a1aa-c17e78aa458a",
+   "slides": [
+    {
+     "tpl": "cover",
+     "eyebrow": "Owner Q&A \u00b7 Ep. 2",
+     "title": "Inherited a house in Augusta. Rent it or sell it?",
+     "sub": "Answer one question before either."
+    },
+    {
+     "tpl": "statement",
+     "theme": "navy",
+     "eyebrow": "The first question",
+     "title": "Who has the <em>authority to sign</em>?",
+     "sub": "Before rent or sell, settle that. Probate comes first."
+    },
+    {
+     "tpl": "step",
+     "n": 1,
+     "total": 5,
+     "label": "Step",
+     "title": "Get the Deed of Assent recorded.",
+     "body": "Until it is recorded in the county where the house sits, you can't sell, and in most cases you can't sign a lease. Every co-heir has to agree."
+    },
+    {
+     "tpl": "step",
+     "n": 2,
+     "total": 5,
+     "label": "Step",
+     "title": "The tax picture is different when you inherit.",
+     "body": "Your basis generally resets to the home's value on the date of death. That changes the math for selling and for renting. Talk to a CPA before you decide."
+    },
+    {
+     "tpl": "step",
+     "n": 3,
+     "total": 5,
+     "label": "Step",
+     "title": "Find out what it would really rent for.",
+     "body": "Get a rental analysis for that address. Subtract management, insurance, taxes, repairs, and any mortgage. Renting works when what's left is positive."
+    },
+    {
+     "tpl": "step",
+     "n": 4,
+     "total": 5,
+     "label": "Step",
+     "title": "Know when selling is the better call.",
+     "body": "Big repairs before it can rent. Heirs who need the cash. No one local to handle an August AC failure at 2 AM."
+    },
+    {
+     "tpl": "step",
+     "n": 5,
+     "total": 5,
+     "label": "Step",
+     "title": "If you rent it, it has to be habitable from day one.",
+     "body": "Georgia's Safe at Home Act requires a home fit to live in at lease signing and through the lease, with working heat and cooling."
+    },
+    {
+     "tpl": "keyword",
+     "word": "RENT",
+     "gets": "and we will send you a free rental analysis.",
+     "lines": [
+      "General information, not legal or tax advice.",
+      "McBride Property Management \u00b7 706.339.2874"
+     ]
+    }
+   ]
+  }
+ ]
+}
