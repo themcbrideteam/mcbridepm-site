@@ -3,7 +3,7 @@
     "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
     "bootstrapped": true,
     "bootstrappedDate": "2026-07-12",
-    "totalPosts": 148
+    "totalPosts": 153
   },
   "posts": [
     {
@@ -5231,6 +5231,59 @@
         "element": "listings-summary.json dated 2026-12-03 \u2014 Evans 7 homes $1,100-$2,695; 4BR $2,295-$2,500; 32 total homes listed"
       },
       "imageStatus": "none \u2014 Runway connector authentication refused this run"
+    },
+    {
+      "slug": "georgia-hoa-property-owners-bill-of-rights-2027-rental-landlords",
+      "title": "Georgia's New HOA Law Takes Effect January 1: A CSRA Rental Landlord Guide to SB 406",
+      "date": "2026-12-05",
+      "cluster": "laws-compliance",
+      "subtopic": "Georgia Property Owners Bill of Rights Act SB 406 HOA landlord rights",
+      "persona": "P3/P1",
+      "intent": "education + deadline urgency",
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Martinez",
+        "Columbia County",
+        "Augusta",
+        "Richmond County"
+      ],
+      "primaryKeyword": "Georgia Property Owners Bill of Rights Act rental landlords CSRA",
+      "entities": [
+        "SB 406",
+        "Georgia Property Owners Bill of Rights Act",
+        "Columbia County",
+        "Evans GA",
+        "Grovetown GA",
+        "Fort Gordon",
+        "Georgia Secretary of State",
+        "O.C.G.A. Title 44"
+      ],
+      "questionsAnswered": [
+        "What is SB 406 Georgia HOA law",
+        "When does SB 406 take effect",
+        "Does SB 406 protect rental landlords",
+        "What if HOA does not register by January 2027",
+        "New HOA foreclosure threshold Georgia",
+        "Can HOA still restrict rentals after SB 406",
+        "What records can I request from my HOA",
+        "What to do before January 1 2027 HOA"
+      ],
+      "internalLinks": 12,
+      "externalCitations": 4,
+      "wordCount": 2800,
+      "schema": [
+        "BlogPosting",
+        "FAQPage",
+        "HowTo"
+      ],
+      "type": "new",
+      "firstHand": {
+        "element": "listings",
+        "detail": "Evans and Grovetown listings as of 2026-12-05 from listings-summary.json",
+        "fileDate": "2026-12-05"
+      },
+      "imageStatus": "none - Runway connector authentication refused"
     }
   ]
 }
