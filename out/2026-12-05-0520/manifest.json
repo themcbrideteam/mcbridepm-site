@@ -1,0 +1,54 @@
+{
+ "job_id": "2026-12-05-0520",
+ "rendered_at": "2026-12-05T10:17:12.055061Z",
+ "tasks": [
+  {
+   "id": "2026-12-07-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-05-0520/2026-12-07-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "8b2f7215-e15a-46eb-b963-848fdcfdb444",
+      "address": "201 Nicklaus Court, Evans, GA 30908",
+      "street": "201 Nicklaus Court",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,000",
+      "bedbath": "3 bd / 2.5 ba",
+      "sqft": "1,838",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "201 Nicklaus Court - Lovely townhome in Bayview Neighborhood",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/8b2f7215-e15a-46eb-b963-848fdcfdb444"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-A",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-05-0520/2026-12-07-A/01.jpg",
+    "out/2026-12-05-0520/2026-12-07-A/02.jpg",
+    "out/2026-12-05-0520/2026-12-07-A/03.jpg",
+    "out/2026-12-05-0520/2026-12-07-A/04.jpg",
+    "out/2026-12-05-0520/2026-12-07-A/05.jpg",
+    "out/2026-12-05-0520/2026-12-07-A/06.jpg",
+    "out/2026-12-05-0520/2026-12-07-A/07.jpg",
+    "out/2026-12-05-0520/2026-12-07-A/08.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-05",
+  "google_rating": 4.8,
+  "google_reviews": 30,
+  "homes_listed": 31
+ }
+}

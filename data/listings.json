@@ -1,7 +1,24 @@
 {
- "pulled_at": "2026-12-03T10:20:06.648317Z",
+ "pulled_at": "2026-12-05T10:17:12.657158Z",
  "source": "https://c21magnolia.appfolio.com/listings",
  "listings": [
+  {
+   "id": "03889c61-edb2-456f-92e2-a5e5ae29afb5",
+   "address": "1021 Amber Way, Grovetown, GA 30813",
+   "street": "1021 Amber Way",
+   "city": "Grovetown",
+   "state": "GA",
+   "zip": "30813",
+   "title": "1021 Amber Way - Ferguson Farms - Available for a February 20th 2027 Move-in",
+   "rent": "$2,395",
+   "sqft": "2,455",
+   "bedbath": "4 bd / 3 ba",
+   "avail": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/7d6c416f-3356-4f63-90ce-3c98c22bb9e4/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/03889c61-edb2-456f-92e2-a5e5ae29afb5",
+   "description": "Available to view now! Available for a February 20th 2027 Move-in Ask us how you can move into this home with a $0 security deposit! Shown by appointment only! Welcome to newer construction in the desirable Ferguson Farms community! This spacious 4-bedroom, 3-bathroom home features an inviting open-concept floor plan, a 2-car garage, and plenty of room for comfortable living. The w..."
+  },
   {
    "id": "d64b3025-bbdc-441f-b188-ca369f28bd27",
    "address": "1093 Primrose Drive, North Augusta, SC 29860",
@@ -275,23 +292,6 @@
    "description": "Don't miss this one. Once approved you can move-in, in as little as 30 days. Ask us how you can move into this home with a $0 security deposit! Nestled in the heart of Augusta, GA, Windsor Townhomes offers the perfect blend of modern convenience and timeless elegance. This newly constructed townhome features an open floor plan with 2 spacious bedrooms and 2 full bathrooms, designed for..."
   },
   {
-   "id": "7e1e1ce8-916a-4dda-b38e-644aa9e7df02",
-   "address": "343 Greendale Place, Evans, GA 30809",
-   "street": "343 Greendale Place",
-   "city": "Evans",
-   "state": "GA",
-   "zip": "30809",
-   "title": "343 Greendale Place - Townhome in the Villages of Greenbier!",
-   "rent": "$1,100",
-   "sqft": "1,092",
-   "bedbath": "2 bd / 2 ba",
-   "avail": "NOW",
-   "pets": "Cats not allowed, Dogs not allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/8e012b53-e398-4309-abf8-4c02458da70f/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/7e1e1ce8-916a-4dda-b38e-644aa9e7df02",
-   "description": "Available Now Ask us how you can move into this home with a $0 security deposit! Discover comfortable living in this charming 2 bedroom, 2 bathroom home nestled on a quiet cul-de-sac in The Village at Greenbrier This home features a spacious living room and dining room combination, generously sized bedrooms with walk-in closet, and a kitchen offering ample cabinet space for all your s..."
-  },
-  {
    "id": "d128e028-67c0-4b60-845c-316a61812042",
    "address": "3227 Colonel Court, Grovetown, GA 30813",
    "street": "3227 Colonel Court",
@@ -452,7 +452,7 @@
    "state": "GA",
    "zip": "30907",
    "title": "1017 Stevens Creek Rd - Unit E149",
-   "rent": "$1,100",
+   "rent": "$1,075",
    "sqft": "920",
    "bedbath": "2 bd / 1 ba",
    "avail": "NOW",
@@ -469,7 +469,7 @@
    "state": "GA",
    "zip": "30809",
    "title": "539 Hunterdale Road - swimming pool (upkeep included)",
-   "rent": "$2,500",
+   "rent": "$2,400",
    "sqft": "2,429",
    "bedbath": "4 bd / 2.5 ba",
    "avail": "NOW",
@@ -511,23 +511,6 @@
    "img": "https://images.cdn.appfolio.com/c21magnolia/images/70d8155d-732f-4707-8b11-ee6cfb20b7ae/large.jpg",
    "url": "https://c21magnolia.appfolio.com/listings/detail/d1c1ecd1-2475-47f5-8a28-cd4e44e3ea42",
    "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Don't miss this charming 4-bedroom, 1-bath home located in a quiet neighborhood close to shopping, dining, and everyday conveniences. This home features: Landscaping included in the rent Fresh interior paint Spacious family room, perfect for entertaining Bonus room ideal for a home office, playroom..."
-  },
-  {
-   "id": "19c6a10b-cce8-4bdc-9a1d-b54154610963",
-   "address": "510 Laney Walker place, Augusta, GA 30901",
-   "street": "510 Laney Walker place",
-   "city": "Augusta",
-   "state": "GA",
-   "zip": "30901",
-   "title": "510 Laney Walker Place - not on main street",
-   "rent": "$1,250",
-   "sqft": "1,174",
-   "bedbath": "4 bd / 1.5 ba",
-   "avail": "NOW",
-   "pets": "Cats not allowed, Dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/46b8ed7d-f41b-49b6-a8b8-ca5151be53ed/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/19c6a10b-cce8-4bdc-9a1d-b54154610963",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Charming 4 Bedroom 1.5 Bath home located on a quiet cul-de-sac in a desirable neighborhood! This well-maintained home features a welcoming covered front porch, perfect for relaxing, along with newer luxury vinyl plank flooring and carpet throughout. Energy-efficient newer windows provide plenty of natural l..."
   },
   {
    "id": "0c14091f-3e60-4989-a81f-3ff64e5a9878",
