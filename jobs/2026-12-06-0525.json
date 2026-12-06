@@ -1,0 +1,9 @@
+{"job_id": "2026-12-06-0525", "tasks": [
+  {"id": "2026-12-08-S", "look": "story-rental", "area": "all", "rotate_key": "2026-12-08", "skip": ["1c91d785-fc13-4c74-b108-ae81fb318297", "b5c8c17a-b337-421f-b877-ef268d85b319", "708cd81e-0d3f-4fe7-ae25-312ce5731bd2", "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a", "0a782d11-c930-466b-9201-8559134d7bbb", "0c14091f-3e60-4989-a81f-3ff64e5a9878", "d96f1893-1df5-4edd-bcfa-89c756d2da1b", "217a0b58-8511-42a5-90a3-4704cb014450", "2c6039cc-af1d-49ab-b4e8-120fc17440e2", "5d00837b-0907-468c-85d8-2adec523a2c7", "c21de167-e357-4f7f-a207-5d0eec67c53a", "8b2f7215-e15a-46eb-b963-848fdcfdb444"]},
+  {"id": "2026-12-08-G", "look": "gbp", "photo": "listing:6a3e791e-cd5b-40a8-a1aa-c17e78aa458a", "eyebrow": "Owner Q&A", "title": "Inherited a house in Augusta? Rent it or sell it.", "sub": "First, settle who has the authority to sign."},
+  {"id": "2026-12-08-B", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Fix-It Minute · Ep. 3", "title": "What to do with your pipes on a hard-freeze night.", "sub": "Four things, before you go to bed."},
+    {"tpl": "tips", "eyebrow": "Freeze night", "title": "Before the temperature drops", "items": ["Let a faucet drip.", "Open the cabinet doors under the sinks.", "Heat at 65° or higher. An empty home: never under 55°.", "A pipe bursts? Shut off the main first. Then call."]},
+    {"tpl": "cta", "eyebrow": "Pass it on", "title": "Send this to someone who owns a rental.", "action": "Follow for one fix a week.", "lines": ["McBride Property Management · 706.339.2874"]}
+  ]}
+]}
