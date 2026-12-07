@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Google Imagen API key was invalid from 2026-07-22 through 2026-11-26 (60 consecutive runs). Runway workflow active from 2026-11-27 onward."
     },
-    "lastUpdated": "2026-12-06"
+    "lastUpdated": "2026-12-07"
   },
   "clusters": {
     "taxes": {
@@ -176,7 +176,7 @@
       "gaps": []
     },
     "maintenance": {
-      "coverage": 0.88,
+      "coverage": 0.91,
       "authority": "high",
       "posts": [
         "how-maintenance-requests-affect-tenant-retention",
@@ -188,7 +188,8 @@
         "water-heater-repair-replace-csra-rental-property-landlord-guide",
         "roof-gutter-maintenance-csra-rental-property-georgia",
         "emergency-maintenance-csra-rental-property-owner-guide",
-        "frozen-pipes-winter-plumbing-csra-rental-property-landlord-guide"
+        "frozen-pipes-winter-plumbing-csra-rental-property-landlord-guide",
+        "rental-property-maintenance-budget-csra-augusta-ga-landlords"
       ],
       "gaps": []
     },

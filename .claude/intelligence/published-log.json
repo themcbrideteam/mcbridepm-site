@@ -5348,6 +5348,61 @@
                 "fileDate": "2026-12-06"
             },
             "imageStatus": "none \u2014 Runway connector authentication refused (ongoing since 2026-12-04)"
+        },
+        {
+            "slug": "rental-property-maintenance-budget-csra-augusta-ga-landlords",
+            "title": "How to Budget for Rental Property Maintenance in Augusta, GA",
+            "date": "2026-12-07",
+            "cluster": "maintenance",
+            "subtopic": "routine maintenance budgeting \u2014 1% rule, age-adjusted percentages, category breakdown, monthly reserve mechanics, CSRA cost anchors",
+            "persona": "P3",
+            "intent": "financial-planning / decision-support / year-end budgeting",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Augusta",
+                "Martinez",
+                "Columbia County",
+                "Richmond County"
+            ],
+            "primaryKeyword": "rental property maintenance budget Augusta GA",
+            "entities": [
+                "O.C.G.A. \u00a7 44-7-13",
+                "Georgia Safe at Home Act (HB 404)",
+                "IRS Publication 527",
+                "Landlord Studio",
+                "Buildium",
+                "AppFolio",
+                "Evans GA",
+                "Grovetown GA",
+                "Augusta GA",
+                "Martinez GA",
+                "Columbia County",
+                "Richmond County"
+            ],
+            "questionsAnswered": [
+                "How much should I budget for rental property maintenance in Augusta GA?",
+                "What is routine maintenance vs capital expenditures for rental property?",
+                "What costs the most in CSRA rental maintenance?",
+                "Should I hire a property manager to control maintenance costs?",
+                "Does Georgia law require a maintenance reserve fund?",
+                "How do I track maintenance costs across multiple CSRA rentals?",
+                "What is a reasonable maintenance cost for a 3BR in Evans GA?",
+                "What happens if I underfund my maintenance budget?"
+            ],
+            "internalLinks": 12,
+            "externalCitations": 3,
+            "wordCount": 2550,
+            "schema": [
+                "BlogPosting",
+                "FAQPage"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json dated 2026-12-07 \u2014 Evans 3BR $1,850-$2,000 (2 homes); Evans 4BR $2,400-$2,450 (2 homes); Grovetown 4BR $2,100-$2,395 (3 homes); 30 total homes listed; site-facts: 4.8 stars / 33 reviews",
+                "fileDate": "2026-12-07"
+            },
+            "imageStatus": "none \u2014 Runway connector authentication refused"
         }
     ]
 }
