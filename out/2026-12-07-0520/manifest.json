@@ -1,0 +1,38 @@
+{
+ "job_id": "2026-12-07-0520",
+ "rendered_at": "2026-12-07T10:17:35.615824Z",
+ "tasks": [
+  {
+   "id": "2026-12-09-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-07-0520/2026-12-09-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0",
+      "address": "1918 Dunham Ct, Augusta, GA 30906",
+      "street": "1918 Dunham Court",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,295",
+      "bedbath": "3 bd / 1 ba",
+      "sqft": "1,323",
+      "avail": "NOW",
+      "pets": "Cats allowed, Small dogs allowed",
+      "title": "1918 Dunham Court - Fresh Paint",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0"
+     }
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-07",
+  "google_rating": 4.8,
+  "google_reviews": 33,
+  "homes_listed": 30
+ }
+}
