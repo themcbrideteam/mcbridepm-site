@@ -1,0 +1,142 @@
+{
+ "job_id": "2026-12-08-0520",
+ "rendered_at": "2026-12-08T10:17:15.571214Z",
+ "tasks": [
+  {
+   "id": "2026-12-10-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-08-0520/2026-12-10-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "3f0835d2-7198-48a6-81b8-c75e8827cdee",
+      "address": "1077 Williston Road, Aiken, SC 29803",
+      "street": "1077 Williston Road",
+      "city": "Aiken",
+      "state": "SC",
+      "rent": "$900",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "712",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1077 Williston Road",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/3f0835d2-7198-48a6-81b8-c75e8827cdee"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-D",
+   "look": "rent-board",
+   "status": "ok",
+   "files": [
+    "out/2026-12-08-0520/2026-12-10-D/01.jpg",
+    "out/2026-12-08-0520/2026-12-10-D/02.jpg",
+    "out/2026-12-08-0520/2026-12-10-D/03.jpg",
+    "out/2026-12-08-0520/2026-12-10-D/04.jpg",
+    "out/2026-12-08-0520/2026-12-10-D/05.jpg",
+    "out/2026-12-08-0520/2026-12-10-D/06.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "defa5fd8-5b7b-448d-bd11-37ef487a34a6",
+      "address": "4384 W. Maysfield Drive, Unit B, Augusta, GA 30909",
+      "street": "4384 W. Maysfield Drive, Unit B",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,150",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "916",
+      "avail": "NOW",
+      "pets": "",
+      "title": "4384 W. Maysfield Unit B.",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/defa5fd8-5b7b-448d-bd11-37ef487a34a6"
+     },
+     {
+      "id": "5d00837b-0907-468c-85d8-2adec523a2c7",
+      "address": "1110 Troupe Street, Augusta, GA 30904",
+      "street": "1110 Troupe Street",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$995",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "1,035",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1110 Troupe Street",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/5d00837b-0907-468c-85d8-2adec523a2c7"
+     },
+     {
+      "id": "3e3451e9-8d69-44ca-9e34-5f432d7d809e",
+      "address": "1580 Goshen Road, Unit B, Augusta, GA 30906",
+      "street": "1580 Goshen Road, Unit B",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,600",
+      "bedbath": "3 bd / 2.5 ba",
+      "sqft": "1,966",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1580 Goshen Road Unit B",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/3e3451e9-8d69-44ca-9e34-5f432d7d809e"
+     },
+     {
+      "id": "4cbe2cb4-9195-47f0-b121-a6232734278f",
+      "address": "3044 Collier Drive, Augusta, GA 30906",
+      "street": "3044 Collier Drive",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,050",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "672",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "3044 Collier Road",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/4cbe2cb4-9195-47f0-b121-a6232734278f"
+     },
+     {
+      "id": "d96f1893-1df5-4edd-bcfa-89c756d2da1b",
+      "address": "1220 Heard Ave, Augusta, GA 30904",
+      "street": "1220 Heard Ave",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,095",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "1,310",
+      "avail": "NOW",
+      "pets": "Cats allowed, Small dogs allowed",
+      "title": "1220 Heard - Where History Meets Modern Living",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/d96f1893-1df5-4edd-bcfa-89c756d2da1b"
+     },
+     {
+      "id": "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0",
+      "address": "1918 Dunham Ct, Augusta, GA 30906",
+      "street": "1918 Dunham Court",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,295",
+      "bedbath": "3 bd / 1 ba",
+      "sqft": "1,323",
+      "avail": "NOW",
+      "pets": "Cats allowed, Small dogs allowed",
+      "title": "1918 Dunham Court - Fresh Paint",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0"
+     }
+    ],
+    "area": "Augusta",
+    "listed_total": 29,
+    "in_area_total": 14
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-08",
+  "google_rating": 4.9,
+  "google_reviews": 35,
+  "homes_listed": 29
+ }
+}

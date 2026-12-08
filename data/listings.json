@@ -1,7 +1,24 @@
 {
- "pulled_at": "2026-12-07T10:17:36.142720Z",
+ "pulled_at": "2026-12-08T10:17:16.043798Z",
  "source": "https://c21magnolia.appfolio.com/listings",
  "listings": [
+  {
+   "id": "defa5fd8-5b7b-448d-bd11-37ef487a34a6",
+   "address": "4384 W. Maysfield Drive, Unit B, Augusta, GA 30909",
+   "street": "4384 W. Maysfield Drive, Unit B",
+   "city": "Augusta",
+   "state": "GA",
+   "zip": "30909",
+   "title": "4384 W. Maysfield Unit B.",
+   "rent": "$1,150",
+   "sqft": "916",
+   "bedbath": "2 bd / 2 ba",
+   "avail": "NOW",
+   "pets": "",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/95bbc7b1-2a46-4e56-ac1d-2a9f2d57b558/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/defa5fd8-5b7b-448d-bd11-37ef487a34a6",
+   "description": "Available for Immediate Move-in Ask us how you can move into this home with a $0 security deposit! Welcome to this cozy and well-maintained 2-bedroom, 2-bath duplex located in Augusta off Jimmy Dyess Pkwy. This home offers a practical floor plan with comfortable living spaces, a functional kitchen with ample cabinet storage, and two spacious bedrooms, each with convenient access to a full..."
+  },
   {
    "id": "03889c61-edb2-456f-92e2-a5e5ae29afb5",
    "address": "1021 Amber Way, Grovetown, GA 30813",
@@ -95,7 +112,7 @@
    "state": "GA",
    "zip": "30906",
    "title": "1580 Goshen Road Unit B",
-   "rent": "$1,650",
+   "rent": "$1,600",
    "sqft": "1,966",
    "bedbath": "3 bd / 2.5 ba",
    "avail": "NOW",
@@ -207,23 +224,6 @@
    "description": "Available for Immediate Move-in Ask us how you can move into this home with a $0 security deposit! Half off the first month on a 13-month or longer lease, if you move-in by or before January 15! Don't miss this beautifully refreshed 3-bedroom, 2-bath home in the heart of Evans, zoned for Parkway Elementary, Greenbrier Middle, and Greenbrier High. Brand-new luxury vinyl plank flooring ..."
   },
   {
-   "id": "2c6039cc-af1d-49ab-b4e8-120fc17440e2",
-   "address": "150 Ashbryne Drive, Martinez, GA 30907",
-   "street": "150 Ashbryne Drive",
-   "city": "Martinez",
-   "state": "GA",
-   "zip": "30907",
-   "title": "150 Ashbyrne Dr",
-   "rent": "$1,850",
-   "sqft": "1,485",
-   "bedbath": "3 bd / 3 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/99801a72-77e4-4627-9c28-1ebe59b4cd40/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/2c6039cc-af1d-49ab-b4e8-120fc17440e2",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Welcome home to this beautiful two-story, 3-bedroom, 2.5-bath property! Featuring a spacious owner's suite conveniently located on the main level, this home offers comfort and functionality. The kitchen boasts stainless steel appliances and ample cabinet space, providing plenty of room for storage and meal..."
-  },
-  {
    "id": "143b9ea9-93f8-46a7-966b-91d671bb92f4",
    "address": "2225 Martin Road, Augusta, GA 30906",
    "street": "2225 Martin Road",
@@ -273,23 +273,6 @@
    "img": "https://images.cdn.appfolio.com/c21magnolia/images/872a57b8-47fa-4d3e-ad66-1bb9774dc35d/large.jpg",
    "url": "https://c21magnolia.appfolio.com/listings/detail/b52f2e2c-5370-4082-a940-387d6d73143a",
    "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Discover something truly special at 1833 Kissingbower Road in Augusta, Georgia! This charming 3-bedroom, 3-full-bath home offers over 2,100 square feet of living space, blending nearly a century of history with the modern comforts today\u2019s tenants desire. Built in 1925, this beautifully renovated, move-in..."
-  },
-  {
-   "id": "217a0b58-8511-42a5-90a3-4704cb014450",
-   "address": "2247 Archer Lane, Augusta, GA 30906",
-   "street": "2247 Archer Lane",
-   "city": "Augusta",
-   "state": "GA",
-   "zip": "30906",
-   "title": "2247 Archer Lane - Front Landscaping included in Rent",
-   "rent": "$1,650",
-   "sqft": "1,103",
-   "bedbath": "2 bd / 2 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/47001889-29b4-47be-9e96-9ef702c8a16e/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/217a0b58-8511-42a5-90a3-4704cb014450",
-   "description": "Don't miss this one. Once approved you can move-in, in as little as 30 days. Ask us how you can move into this home with a $0 security deposit! Nestled in the heart of Augusta, GA, Windsor Townhomes offers the perfect blend of modern convenience and timeless elegance. This newly constructed townhome features an open floor plan with 2 spacious bedrooms and 2 full bathrooms, designed for..."
   },
   {
    "id": "d128e028-67c0-4b60-845c-316a61812042",

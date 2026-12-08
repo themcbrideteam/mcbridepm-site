@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "homes listed for rent by McBride Property Management on this date",
- "homes_listed": 30,
+ "homes_listed": 29,
  "towns": {
   "Aiken": {
    "homes": 4,
@@ -38,7 +38,7 @@
     "2": {
      "homes": 7,
      "rent_low": 995,
-     "rent_high": 1650
+     "rent_high": 1150
     },
     "3": {
      "homes": 3,
@@ -87,15 +87,10 @@
    }
   },
   "Martinez": {
-   "homes": 2,
-   "rent_low": 1850,
+   "homes": 1,
+   "rent_low": 2600,
    "rent_high": 2600,
    "by_bedrooms": {
-    "3": {
-     "homes": 1,
-     "rent_low": 1850,
-     "rent_high": 1850
-    },
     "5": {
      "homes": 1,
      "rent_low": 2600,
