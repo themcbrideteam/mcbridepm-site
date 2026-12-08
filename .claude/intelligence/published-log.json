@@ -3,7 +3,7 @@
         "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
         "bootstrapped": true,
         "bootstrappedDate": "2026-07-12",
-        "totalPosts": 154
+        "totalPosts": 156
     },
     "posts": [
         {
@@ -5403,6 +5403,64 @@
                 "fileDate": "2026-12-07"
             },
             "imageStatus": "none \u2014 Runway connector authentication refused"
+        },
+        {
+            "slug": "csra-rental-not-renting-vacancy-diagnosis-action-plan",
+            "title": "CSRA Rental Not Renting? A Landlord's Vacancy Diagnostic",
+            "date": "2026-12-08",
+            "cluster": "rent-collection-pricing",
+            "subtopic": "vacancy diagnosis, pricing vs condition, showing process, winter CSRA rental market",
+            "persona": "P2",
+            "intent": "diagnostic/decision-support",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Augusta",
+                "Columbia County",
+                "CSRA"
+            ],
+            "primaryKeyword": "rental property not leasing Augusta GA",
+            "entities": [
+                "Evans GA",
+                "Grovetown GA",
+                "Fort Gordon",
+                "Columbia County School District",
+                "Savannah River Site",
+                "Augusta University Medical Center",
+                "Wellstar MCG Health",
+                "Plant Vogtle",
+                "O.C.G.A. \u00a7 44-7-13",
+                "Georgia DCA Landlord-Tenant Handbook",
+                "HUD Augusta Housing Market Assessment 2022",
+                "RentCafe",
+                "Zillow"
+            ],
+            "questionsAnswered": [
+                "How long should it take to rent a home in Evans or Grovetown GA?",
+                "Should I drop rent if my CSRA rental hasn't leased in 30 days?",
+                "What counts as a comparable rental in the Augusta area?",
+                "Does December affect how quickly a CSRA rental leases?",
+                "What condition issues most often cause a CSRA rental to sit vacant?",
+                "What is a reasonable vacancy cost to calculate?",
+                "When should I hire a property manager to fill a vacant rental?",
+                "Can a property manager help with a bad tenant already in place?"
+            ],
+            "internalLinks": 9,
+            "externalCitations": 5,
+            "wordCount": 2424,
+            "schema": [
+                "BlogPosting",
+                "FAQPage",
+                "HowTo"
+            ],
+            "type": "new",
+            "imageStatus": "none \u2014 Runway connector authentication refused (day 5 of outage, 2026-12-04 through 2026-12-08)",
+            "firstHand": {
+                "element": "listings",
+                "source": "listings-summary.json",
+                "fileDate": "2026-12-08",
+                "detail": "Evans 3BR $1,850-$2,000, Evans 4BR $2,400-$2,450, Grovetown 4BR $2,100-$2,395 (McBride PM active listings Dec 8, 2026)"
+            }
         }
     ]
 }
