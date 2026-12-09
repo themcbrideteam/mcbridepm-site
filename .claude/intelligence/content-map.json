@@ -4,9 +4,9 @@
     "builtFrom": "118 live posts in src/blog/ as of 2026-10-30",
     "updateRule": "After publishing, recompute the affected cluster's coverage, add the slug to posts[], remove the answered item from gaps[]. Always publish into the lowest (coverage x authorityWeight) cluster unless a refresh (see published-log) scores higher.",
     "notes": {
-      "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Google Imagen API key was invalid from 2026-07-22 through 2026-11-26 (60 consecutive runs). Runway workflow active from 2026-11-27 onward."
+      "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-08"
+    "lastUpdated": "2026-12-09"
   },
   "clusters": {
     "taxes": {
@@ -256,14 +256,15 @@
       "gaps": []
     },
     "vendor-management": {
-      "coverage": 0.89,
+      "coverage": 0.93,
       "authority": "high",
       "posts": [
         "property-management-maintenance-vendors-csra-augusta-ga",
         "diy-vs-licensed-contractor-georgia-rental-property-repairs",
         "after-hours-rental-emergencies-csra-property-manager",
         "find-vet-contractors-csra-rental-property-georgia",
-        "contractor-no-show-incomplete-work-csra-rental-georgia"
+        "contractor-no-show-incomplete-work-csra-rental-georgia",
+        "service-contracts-csra-pcs-landlord-rental-property"
       ],
       "gaps": []
     },

@@ -3,7 +3,7 @@
         "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
         "bootstrapped": true,
         "bootstrappedDate": "2026-07-12",
-        "totalPosts": 156
+        "totalPosts": 157
     },
     "posts": [
         {
@@ -5460,6 +5460,51 @@
                 "source": "listings-summary.json",
                 "fileDate": "2026-12-08",
                 "detail": "Evans 3BR $1,850-$2,000, Evans 4BR $2,400-$2,450, Grovetown 4BR $2,100-$2,395 (McBride PM active listings Dec 8, 2026)"
+            }
+        },
+        {
+            "slug": "service-contracts-csra-pcs-landlord-rental-property",
+            "title": "Service Contracts Every CSRA PCS Landlord Should Set Up",
+            "date": "2026-12-09",
+            "cluster": "vendor-management",
+            "subtopic": "preventive maintenance service contracts for PCS landlords",
+            "persona": "P1",
+            "intent": "educational / decision-making",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Augusta",
+                "North Augusta"
+            ],
+            "primaryKeyword": "rental property service contracts CSRA",
+            "entities": [
+                "Fort Gordon",
+                "Columbia County",
+                "Richmond County",
+                "Evans Town Center",
+                "Georgia Department of Agriculture",
+                "Georgia Secretary of State"
+            ],
+            "questionsAnswered": [
+                "What service contracts does a PCS landlord need?",
+                "How much does an HVAC service contract cost in Augusta GA?",
+                "Do I need a termite bond on my Georgia rental?",
+                "What is the difference between a termite bond and pest control?",
+                "What does a property manager handle vs the owner?",
+                "How far in advance should I set up contracts before PCS?"
+            ],
+            "internalLinks": 11,
+            "externalCitations": 4,
+            "wordCount": 2389,
+            "schema": [
+                "BlogPosting",
+                "FAQPage"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings",
+                "detail": "Grovetown 4-bedroom homes ,100-,395/month as of December 9, 2026",
+                "fileDate": "2026-12-09"
             }
         }
     ]
