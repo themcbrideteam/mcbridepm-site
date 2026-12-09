@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "homes listed for rent by McBride Property Management on this date",
- "homes_listed": 29,
+ "homes_listed": 28,
  "towns": {
   "Aiken": {
    "homes": 4,
@@ -53,13 +53,13 @@
    }
   },
   "Evans": {
-   "homes": 5,
-   "rent_low": 1850,
+   "homes": 4,
+   "rent_low": 2000,
    "rent_high": 2695,
    "by_bedrooms": {
     "3": {
-     "homes": 2,
-     "rent_low": 1850,
+     "homes": 1,
+     "rent_low": 2000,
      "rent_high": 2000
     },
     "4": {

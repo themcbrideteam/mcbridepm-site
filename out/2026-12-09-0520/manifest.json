@@ -1,0 +1,53 @@
+{
+ "job_id": "2026-12-09-0520",
+ "rendered_at": "2026-12-09T10:17:41.149668Z",
+ "tasks": [
+  {
+   "id": "2026-12-11-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-09-0520/2026-12-11-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "8e6103f7-492e-4824-a559-641c90171e28",
+      "address": "6036 Beadlow Street, Aiken, SC 29801",
+      "street": "6036 Beadlow Street",
+      "city": "Aiken",
+      "state": "SC",
+      "rent": "$1,790",
+      "bedbath": "3 bd / 2 ba",
+      "sqft": "1,376",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "6036 Beadlow Street - with swimming pool access",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/8e6103f7-492e-4824-a559-641c90171e28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-11-E",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-09-0520/2026-12-11-E/01.jpg",
+    "out/2026-12-09-0520/2026-12-11-E/02.jpg",
+    "out/2026-12-09-0520/2026-12-11-E/03.jpg",
+    "out/2026-12-09-0520/2026-12-11-E/04.jpg",
+    "out/2026-12-09-0520/2026-12-11-E/05.jpg",
+    "out/2026-12-09-0520/2026-12-11-E/06.jpg",
+    "out/2026-12-09-0520/2026-12-11-E/07.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-09",
+  "google_rating": 4.9,
+  "google_reviews": 35,
+  "homes_listed": 28
+ }
+}
