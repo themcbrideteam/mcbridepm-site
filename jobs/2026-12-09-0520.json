@@ -1,0 +1,13 @@
+{"job_id": "2026-12-09-0520", "tasks": [
+  {"id": "2026-12-11-S", "look": "story-rental", "area": "all", "rotate_key": "2026-12-11",
+   "skip": ["3f0835d2-7198-48a6-81b8-c75e8827cdee", "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0", "c3982523-f02f-46b2-a4c7-0af9324f406d", "8b2f7215-e15a-46eb-b963-848fdcfdb444", "c21de167-e357-4f7f-a207-5d0eec67c53a", "5d00837b-0907-468c-85d8-2adec523a2c7", "2c6039cc-af1d-49ab-b4e8-120fc17440e2", "217a0b58-8511-42a5-90a3-4704cb014450", "d96f1893-1df5-4edd-bcfa-89c756d2da1b", "0c14091f-3e60-4989-a81f-3ff64e5a9878"]},
+  {"id": "2026-12-11-E", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Owner Q&A · Ep. 3", "title": "What should rental owners do before December 31?", "sub": "Start with what is aging."},
+    {"tpl": "statement", "theme": "navy", "eyebrow": "The one point", "title": "List what is aging and <em>put it in next year's budget</em>.", "sub": "The roof, the HVAC system, and the water heater. Write down how old each one is."},
+    {"tpl": "step", "n": 1, "total": 4, "label": "Before Dec 31", "title": "Gather the year's paperwork", "body": "Your owner statements and every repair receipt. The statement already itemizes the management fee."},
+    {"tpl": "step", "n": 2, "total": 4, "label": "Before Dec 31", "title": "Check your portal email", "body": "The year-end package comes through the owner portal by January 31. Make sure it goes to an inbox you read."},
+    {"tpl": "step", "n": 3, "total": 4, "label": "Before Dec 31", "title": "Repair or improvement?", "body": "A repair is deducted in the year paid. A new roof or HVAC system is depreciated. Mark which is which for your CPA."},
+    {"tpl": "step", "n": 4, "total": 4, "label": "Before Dec 31", "title": "Note when tax and insurance were paid", "body": "Both count in the year you paid them. Keep the paid county bill and the insurance invoice."},
+    {"tpl": "keyword", "word": "GUIDE", "gets": "and we will send you the CSRA Landlord Field Guide.", "lines": ["General information, not legal or tax advice.", "McBride Property Management · 706.339.2874"]}
+  ]}
+]}
