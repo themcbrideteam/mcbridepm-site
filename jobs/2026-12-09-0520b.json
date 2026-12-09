@@ -1,0 +1,66 @@
+{
+ "job_id": "2026-12-09-0520b",
+ "tasks": [
+  {
+   "id": "2026-12-11-E",
+   "look": "pm-carousel",
+   "cover_photo": "listing:8b2f7215-e15a-46eb-b963-848fdcfdb444",
+   "slides": [
+    {
+     "tpl": "cover",
+     "eyebrow": "Owner Q&A \u00b7 Ep. 3",
+     "title": "What should rental owners do before December 31?",
+     "sub": "Start with what is aging."
+    },
+    {
+     "tpl": "statement",
+     "theme": "navy",
+     "eyebrow": "The one point",
+     "title": "List what is aging and <em>put it in next year's budget</em>.",
+     "sub": "The roof, the HVAC system, and the water heater. Write down how old each one is."
+    },
+    {
+     "tpl": "step",
+     "n": 1,
+     "total": 4,
+     "label": "Step",
+     "title": "Gather the year's paperwork",
+     "body": "Your owner statements and every repair receipt. The statement already itemizes the management fee."
+    },
+    {
+     "tpl": "step",
+     "n": 2,
+     "total": 4,
+     "label": "Step",
+     "title": "Check your portal email",
+     "body": "The year-end package comes through the owner portal by January 31. Make sure it goes to an inbox you read."
+    },
+    {
+     "tpl": "step",
+     "n": 3,
+     "total": 4,
+     "label": "Step",
+     "title": "Repair or improvement?",
+     "body": "A repair is deducted in the year paid. A new roof or HVAC system is depreciated. Mark which is which for your CPA."
+    },
+    {
+     "tpl": "step",
+     "n": 4,
+     "total": 4,
+     "label": "Step",
+     "title": "Note when tax and insurance were paid",
+     "body": "Both count in the year you paid them. Keep the paid county bill and the insurance invoice."
+    },
+    {
+     "tpl": "keyword",
+     "word": "GUIDE",
+     "gets": "and we will send you the CSRA Landlord Field Guide.",
+     "lines": [
+      "General information, not legal or tax advice.",
+      "McBride Property Management \u00b7 706.339.2874"
+     ]
+    }
+   ]
+  }
+ ]
+}
