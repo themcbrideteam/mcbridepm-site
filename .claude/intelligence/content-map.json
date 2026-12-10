@@ -1,303 +1,303 @@
 {
-  "_meta": {
-    "purpose": "Persistent topical-coverage map for the McBride PM daily blog. The routine reads this every run to publish into the weakest cluster, and updates it after every publish. Never delete history; only refine. coverage is 0-1 (share of the cluster's important subtopics covered well). authority is low|medium|high. Built 2026-06-25 from the live 55-post archive; the routine recalculates coverage after each post.",
-    "builtFrom": "118 live posts in src/blog/ as of 2026-10-30",
-    "updateRule": "After publishing, recompute the affected cluster's coverage, add the slug to posts[], remove the answered item from gaps[]. Always publish into the lowest (coverage x authorityWeight) cluster unless a refresh (see published-log) scores higher.",
-    "notes": {
-      "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
+    "_meta": {
+        "purpose": "Persistent topical-coverage map for the McBride PM daily blog. The routine reads this every run to publish into the weakest cluster, and updates it after every publish. Never delete history; only refine. coverage is 0-1 (share of the cluster's important subtopics covered well). authority is low|medium|high. Built 2026-06-25 from the live 55-post archive; the routine recalculates coverage after each post.",
+        "builtFrom": "118 live posts in src/blog/ as of 2026-10-30",
+        "updateRule": "After publishing, recompute the affected cluster's coverage, add the slug to posts[], remove the answered item from gaps[]. Always publish into the lowest (coverage x authorityWeight) cluster unless a refresh (see published-log) scores higher.",
+        "notes": {
+            "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
+        },
+        "lastUpdated": "2026-12-09"
     },
-    "lastUpdated": "2026-12-09"
-  },
-  "clusters": {
-    "taxes": {
-      "coverage": 1.0,
-      "authority": "high",
-      "posts": [
-        "depreciation-recapture-selling-rental-property-georgia",
-        "rental-property-tax-deductions-georgia-landlords",
-        "property-tax-csra-rental-investors-georgia",
-        "section-121-military-exception-fort-gordon-pcs-landlords",
-        "1031-exchange-basics-augusta-rental-investors",
-        "schedule-e-first-year-landlord-georgia-csra",
-        "year-end-tax-checklist-pcs-landlord-csra-2026",
-        "cost-segregation-sfr-rental-property-georgia-csra",
-        "1099-requirements-rental-property-georgia-landlord-2026",
-        "passive-activity-loss-rental-property-georgia-csra"
-      ],
-      "gaps": []
+    "clusters": {
+        "taxes": {
+            "coverage": 1.0,
+            "authority": "high",
+            "posts": [
+                "depreciation-recapture-selling-rental-property-georgia",
+                "rental-property-tax-deductions-georgia-landlords",
+                "property-tax-csra-rental-investors-georgia",
+                "section-121-military-exception-fort-gordon-pcs-landlords",
+                "1031-exchange-basics-augusta-rental-investors",
+                "schedule-e-first-year-landlord-georgia-csra",
+                "year-end-tax-checklist-pcs-landlord-csra-2026",
+                "cost-segregation-sfr-rental-property-georgia-csra",
+                "1099-requirements-rental-property-georgia-landlord-2026",
+                "passive-activity-loss-rental-property-georgia-csra"
+            ],
+            "gaps": []
+        },
+        "laws-compliance": {
+            "coverage": 0.97,
+            "authority": "high",
+            "posts": [
+                "georgia-safe-at-home-act-landlord-guide-augusta-ga",
+                "georgia-hb-399-csra-out-of-state-landlord-compliance",
+                "georgia-tenant-rights-2026-csra-renter-guide",
+                "security-deposit-best-practices-georgia",
+                "south-carolina-landlord-tenant-laws-aiken-rental-owners",
+                "scra-lease-termination-fort-gordon-landlord-guide",
+                "housing-choice-voucher-landlord-guide-augusta-ga",
+                "georgia-lease-agreement-clauses-csra-landlords-2026",
+                "service-animal-esa-rental-property-georgia-landlord-guide",
+                "georgia-rental-habitability-requirements-csra-landlords-2026",
+                "business-license-rental-property-csra-augusta-ga",
+                "normal-wear-tear-tenant-damage-georgia-csra-landlord",
+                "utility-responsibility-csra-rental-georgia-landlords",
+                "georgia-hoa-property-owners-bill-of-rights-2027-rental-landlords",
+                "short-term-rental-rules-csra-landlords-augusta-ga-2026"
+            ],
+            "gaps": []
+        },
+        "military-pcs": {
+            "coverage": 0.91,
+            "authority": "high",
+            "posts": [
+                "fort-eisenhower-military-tenant-rental-demand-augusta",
+                "fort-gordon-bah-rental-pricing-csra-2026",
+                "pcs-fort-gordon-rent-home-landlord-timeline",
+                "csra-rental-remote-management-pcs-landlord",
+                "moving-to-augusta-ga-rental-tips-military-families",
+                "scra-lease-termination-fort-gordon-landlord-guide",
+                "section-121-military-exception-fort-gordon-pcs-landlords",
+                "fort-gordon-military-tenant-rental-demand-augusta",
+                "choosing-property-manager-fort-gordon-pcs-landlord"
+            ],
+            "gaps": [
+                "BAH 2027 rate-change impact on CSRA rents \u2014 publish after DoD December announcement"
+            ],
+            "refreshFlags": []
+        },
+        "investing": {
+            "coverage": 0.99,
+            "authority": "high",
+            "posts": [
+                "1031-exchange-basics-augusta-rental-investors",
+                "csra-rental-property-cash-flow-analysis-augusta-ga",
+                "dscr-loans-csra-rental-investors-augusta-ga",
+                "single-family-vs-multifamily-rental-investment-augusta-ga",
+                "out-of-state-rental-investor-guide-augusta-ga",
+                "llc-rental-property-augusta-georgia",
+                "capex-planning-csra-rental-properties",
+                "first-rental-property-csra-step-by-step-guide",
+                "brrrr-strategy-csra-augusta-ga-rental-investor-guide",
+                "cap-rate-vs-cash-on-cash-csra-rental-investors-augusta-ga",
+                "rental-property-financing-csra-conventional-dscr-portfolio-loans",
+                "cash-out-refinance-csra-rental-property-guide-2026"
+            ],
+            "gaps": []
+        },
+        "market-reports": {
+            "coverage": 0.96,
+            "authority": "high",
+            "posts": [
+                "augusta-rental-market-mid-2026-update",
+                "four-demand-anchors-augusta-ga-rental-market",
+                "why-columbia-county-outperforms-augusta-rental-investors",
+                "grovetown-harlem-growth-corridor-rental-investment",
+                "north-augusta-sc-rental-investment-guide",
+                "csra-rental-market-fall-2026-update-investors",
+                "evans-ga-rental-market-investor-guide-2026",
+                "aiken-sc-rental-market-investor-guide-2026",
+                "grovetown-ga-rental-market-investor-guide-2026",
+                "martinez-ga-rental-market-investor-guide-2026",
+                "csra-rental-market-year-end-2026-landlords"
+            ],
+            "gaps": []
+        },
+        "accidental-landlord": {
+            "coverage": 0.95,
+            "authority": "high",
+            "posts": [
+                "accidental-landlord-augusta-ga-what-to-do",
+                "columbia-county-home-wont-sell-rent-it-out",
+                "inherited-rental-property-existing-tenants-georgia",
+                "rent-or-sell-inherited-home-georgia-augusta",
+                "converting-primary-residence-to-rental-georgia-checklist",
+                "divorce-rental-property-georgia-csra-landlords",
+                "self-manage-vs-hire-property-manager-csra-accidental-landlord",
+                "keeping-house-divorce-columbia-county-rental-math-georgia"
+            ],
+            "gaps": []
+        },
+        "insurance": {
+            "coverage": 0.91,
+            "authority": "high",
+            "posts": [
+                "landlord-insurance-georgia-rental-property-guide",
+                "renters-insurance-georgia-what-it-covers",
+                "renters-insurance-requirements-csra-landlords-georgia",
+                "umbrella-insurance-rental-property-georgia-csra",
+                "flood-windstorm-insurance-csra-rental-property-investor-guide"
+            ],
+            "gaps": []
+        },
+        "leasing-screening": {
+            "coverage": 0.91,
+            "authority": "high",
+            "posts": [
+                "tenant-screening-process-augusta-ga-landlords",
+                "how-to-apply-for-rental-mcbride-property-management",
+                "georgia-lease-agreement-clauses-csra-landlords-2026",
+                "lease-renewal-strategies-augusta-ga-landlords",
+                "pet-policy-rental-property-augusta-ga-landlord-guide",
+                "marketing-csra-rental-property-lease-fast-augusta-ga",
+                "rental-property-showings-csra-landlord-guide",
+                "tenant-screening-criteria-income-credit-csra-landlords",
+                "move-in-inspection-documentation-csra-landlords-georgia",
+                "tenant-application-to-lease-signing-csra-property-management"
+            ],
+            "gaps": []
+        },
+        "rent-collection-pricing": {
+            "coverage": 0.92,
+            "authority": "high",
+            "posts": [
+                "how-to-price-rental-property-augusta-ga",
+                "when-to-raise-rent-augusta-rental-property",
+                "georgia-tenant-late-rent-landlord-guide",
+                "lease-renewal-pricing-csra-rental-property-owners",
+                "csra-property-manager-rent-collection-owner-distributions",
+                "first-time-landlord-rental-pricing-csra-augusta-ga",
+                "fort-gordon-lease-renewal-pricing-guide-csra-pcs-landlords",
+                "csra-rental-not-renting-vacancy-diagnosis-action-plan"
+            ],
+            "gaps": []
+        },
+        "evictions": {
+            "coverage": 0.9,
+            "authority": "high",
+            "posts": [
+                "georgia-eviction-process-landlord-guide",
+                "georgia-tenant-breaks-lease-early-landlord-guide",
+                "south-carolina-eviction-process-aiken-north-augusta-landlords",
+                "cash-for-keys-vs-eviction-georgia-csra-landlords",
+                "dispossessory-richmond-columbia-county-georgia-landlord-guide",
+                "eviction-cost-model-georgia-csra-landlords",
+                "tenant-abandonment-rental-property-georgia-csra-landlord-guide"
+            ],
+            "gaps": []
+        },
+        "maintenance": {
+            "coverage": 0.91,
+            "authority": "high",
+            "posts": [
+                "how-maintenance-requests-affect-tenant-retention",
+                "mold-moisture-rental-property-augusta-ga-landlord-guide",
+                "summer-maintenance-checklist-augusta-rental-property",
+                "tenant-turnover-make-ready-checklist-augusta-ga-landlords",
+                "hvac-csra-rental-property-landlord-guide-augusta-ga",
+                "fall-maintenance-checklist-csra-rental-property-landlords",
+                "water-heater-repair-replace-csra-rental-property-landlord-guide",
+                "roof-gutter-maintenance-csra-rental-property-georgia",
+                "emergency-maintenance-csra-rental-property-owner-guide",
+                "frozen-pipes-winter-plumbing-csra-rental-property-landlord-guide",
+                "rental-property-maintenance-budget-csra-augusta-ga-landlords"
+            ],
+            "gaps": []
+        },
+        "owner-education": {
+            "coverage": 0.95,
+            "authority": "high",
+            "posts": [
+                "why-hire-property-manager",
+                "switching-to-property-manager-csra-augusta-ga",
+                "true-cost-self-managing-rental-property-csra",
+                "property-management-fees-augusta-ga-2026",
+                "reading-owner-statement-property-management-augusta-ga",
+                "hiring-property-manager-augusta-ga-onboarding-guide",
+                "year-end-rental-property-checklist-augusta-ga-landlords"
+            ],
+            "gaps": []
+        },
+        "tenant-education": {
+            "coverage": 0.92,
+            "authority": "high",
+            "posts": [
+                "georgia-tenant-rights-2026-csra-renter-guide",
+                "renters-insurance-georgia-what-it-covers",
+                "how-to-apply-for-rental-mcbride-property-management",
+                "maintenance-request-tenant-guide-csra-rental",
+                "how-to-move-out-csra-rental-keep-security-deposit",
+                "breaking-lease-early-georgia-csra-tenant-guide",
+                "lease-renewal-tenant-guide-georgia-csra",
+                "winter-heat-maintenance-rights-csra-rental-tenant-guide",
+                "renting-with-pets-csra-augusta-ga-tenant-guide"
+            ],
+            "gaps": []
+        },
+        "city-guides": {
+            "coverage": 0.92,
+            "authority": "high",
+            "posts": [
+                "renting-in-augusta",
+                "living-in-evans-ga-rental-tenants-guide",
+                "martinez-ga-neighborhood-guide-renters",
+                "grovetown-ga-rental-guide-tenants",
+                "renting-in-north-augusta-sc-tenant-guide",
+                "north-augusta-sc-rental-investment-guide",
+                "renting-in-hephzibah-ga-tenant-guide",
+                "renting-in-aiken-sc-tenant-guide",
+                "appling-ga-rental-investment-north-columbia-county",
+                "grovetown-ga-rental-market-investor-guide-2026",
+                "martinez-ga-rental-market-investor-guide-2026",
+                "augusta-ga-rental-property-investor-guide-2026"
+            ],
+            "gaps": []
+        },
+        "hoa": {
+            "coverage": 0.91,
+            "authority": "high",
+            "posts": [
+                "georgia-hoa-rental-restrictions-csra-landlords",
+                "hoa-violation-tenant-rental-property-georgia-landlord",
+                "hoa-rental-rules-evans-grovetown-pcs-landlords",
+                "condo-association-rental-rules-georgia-csra-landlords",
+                "hoa-due-diligence-csra-rental-property-columbia-county-investor-guide"
+            ],
+            "gaps": []
+        },
+        "vendor-management": {
+            "coverage": 0.93,
+            "authority": "high",
+            "posts": [
+                "property-management-maintenance-vendors-csra-augusta-ga",
+                "diy-vs-licensed-contractor-georgia-rental-property-repairs",
+                "after-hours-rental-emergencies-csra-property-manager",
+                "find-vet-contractors-csra-rental-property-georgia",
+                "contractor-no-show-incomplete-work-csra-rental-georgia",
+                "service-contracts-csra-pcs-landlord-rental-property"
+            ],
+            "gaps": []
+        },
+        "inspections": {
+            "coverage": 0.88,
+            "authority": "high",
+            "posts": [
+                "move-in-move-out-inspection-rental-property-georgia-landlords",
+                "annual-property-inspection-csra-rental-landlord-guide",
+                "rental-property-inspection-schedule-csra-landlord-guide",
+                "csra-landlord-pre-rental-checklist",
+                "csra-rental-inspection-reports-out-of-state-investor-guide"
+            ],
+            "gaps": []
+        },
+        "technology": {
+            "coverage": 0.88,
+            "authority": "medium-high",
+            "posts": [
+                "appfolio-owner-portal-property-management-augusta-ga",
+                "online-rental-applications-property-management-csra-guide",
+                "appfolio-tenant-portal-guide-csra-rental",
+                "online-rent-collection-csra-landlords-2026",
+                "smart-home-upgrades-csra-rental-property-pcs-landlord-guide"
+            ],
+            "gaps": []
+        }
     },
-    "laws-compliance": {
-      "coverage": 0.97,
-      "authority": "high",
-      "posts": [
-        "georgia-safe-at-home-act-landlord-guide-augusta-ga",
-        "georgia-hb-399-csra-out-of-state-landlord-compliance",
-        "georgia-tenant-rights-2026-csra-renter-guide",
-        "security-deposit-best-practices-georgia",
-        "south-carolina-landlord-tenant-laws-aiken-rental-owners",
-        "scra-lease-termination-fort-gordon-landlord-guide",
-        "housing-choice-voucher-landlord-guide-augusta-ga",
-        "georgia-lease-agreement-clauses-csra-landlords-2026",
-        "service-animal-esa-rental-property-georgia-landlord-guide",
-        "georgia-rental-habitability-requirements-csra-landlords-2026",
-        "business-license-rental-property-csra-augusta-ga",
-        "normal-wear-tear-tenant-damage-georgia-csra-landlord",
-        "utility-responsibility-csra-rental-georgia-landlords",
-        "georgia-hoa-property-owners-bill-of-rights-2027-rental-landlords",
-        "short-term-rental-rules-csra-landlords-augusta-ga-2026"
-      ],
-      "gaps": []
-    },
-    "military-pcs": {
-      "coverage": 0.91,
-      "authority": "high",
-      "posts": [
-        "fort-eisenhower-military-tenant-rental-demand-augusta",
-        "fort-gordon-bah-rental-pricing-csra-2026",
-        "pcs-fort-gordon-rent-home-landlord-timeline",
-        "csra-rental-remote-management-pcs-landlord",
-        "moving-to-augusta-ga-rental-tips-military-families",
-        "scra-lease-termination-fort-gordon-landlord-guide",
-        "section-121-military-exception-fort-gordon-pcs-landlords",
-        "fort-gordon-military-tenant-rental-demand-augusta",
-        "choosing-property-manager-fort-gordon-pcs-landlord"
-      ],
-      "gaps": [
-        "BAH 2027 rate-change impact on CSRA rents \u2014 publish after DoD December announcement"
-      ],
-      "refreshFlags": []
-    },
-    "investing": {
-      "coverage": 0.99,
-      "authority": "high",
-      "posts": [
-        "1031-exchange-basics-augusta-rental-investors",
-        "csra-rental-property-cash-flow-analysis-augusta-ga",
-        "dscr-loans-csra-rental-investors-augusta-ga",
-        "single-family-vs-multifamily-rental-investment-augusta-ga",
-        "out-of-state-rental-investor-guide-augusta-ga",
-        "llc-rental-property-augusta-georgia",
-        "capex-planning-csra-rental-properties",
-        "first-rental-property-csra-step-by-step-guide",
-        "brrrr-strategy-csra-augusta-ga-rental-investor-guide",
-        "cap-rate-vs-cash-on-cash-csra-rental-investors-augusta-ga",
-        "rental-property-financing-csra-conventional-dscr-portfolio-loans",
-        "cash-out-refinance-csra-rental-property-guide-2026"
-      ],
-      "gaps": []
-    },
-    "market-reports": {
-      "coverage": 0.96,
-      "authority": "high",
-      "posts": [
-        "augusta-rental-market-mid-2026-update",
-        "four-demand-anchors-augusta-ga-rental-market",
-        "why-columbia-county-outperforms-augusta-rental-investors",
-        "grovetown-harlem-growth-corridor-rental-investment",
-        "north-augusta-sc-rental-investment-guide",
-        "csra-rental-market-fall-2026-update-investors",
-        "evans-ga-rental-market-investor-guide-2026",
-        "aiken-sc-rental-market-investor-guide-2026",
-        "grovetown-ga-rental-market-investor-guide-2026",
-        "martinez-ga-rental-market-investor-guide-2026",
-        "csra-rental-market-year-end-2026-landlords"
-      ],
-      "gaps": []
-    },
-    "accidental-landlord": {
-      "coverage": 0.94,
-      "authority": "high",
-      "posts": [
-        "accidental-landlord-augusta-ga-what-to-do",
-        "columbia-county-home-wont-sell-rent-it-out",
-        "inherited-rental-property-existing-tenants-georgia",
-        "rent-or-sell-inherited-home-georgia-augusta",
-        "converting-primary-residence-to-rental-georgia-checklist",
-        "divorce-rental-property-georgia-csra-landlords",
-        "self-manage-vs-hire-property-manager-csra-accidental-landlord"
-      ],
-      "gaps": []
-    },
-    "insurance": {
-      "coverage": 0.91,
-      "authority": "high",
-      "posts": [
-        "landlord-insurance-georgia-rental-property-guide",
-        "renters-insurance-georgia-what-it-covers",
-        "renters-insurance-requirements-csra-landlords-georgia",
-        "umbrella-insurance-rental-property-georgia-csra",
-        "flood-windstorm-insurance-csra-rental-property-investor-guide"
-      ],
-      "gaps": []
-    },
-    "leasing-screening": {
-      "coverage": 0.91,
-      "authority": "high",
-      "posts": [
-        "tenant-screening-process-augusta-ga-landlords",
-        "how-to-apply-for-rental-mcbride-property-management",
-        "georgia-lease-agreement-clauses-csra-landlords-2026",
-        "lease-renewal-strategies-augusta-ga-landlords",
-        "pet-policy-rental-property-augusta-ga-landlord-guide",
-        "marketing-csra-rental-property-lease-fast-augusta-ga",
-        "rental-property-showings-csra-landlord-guide",
-        "tenant-screening-criteria-income-credit-csra-landlords",
-        "move-in-inspection-documentation-csra-landlords-georgia",
-        "tenant-application-to-lease-signing-csra-property-management"
-      ],
-      "gaps": []
-    },
-    "rent-collection-pricing": {
-      "coverage": 0.92,
-      "authority": "high",
-      "posts": [
-        "how-to-price-rental-property-augusta-ga",
-        "when-to-raise-rent-augusta-rental-property",
-        "georgia-tenant-late-rent-landlord-guide",
-        "lease-renewal-pricing-csra-rental-property-owners",
-        "csra-property-manager-rent-collection-owner-distributions",
-        "first-time-landlord-rental-pricing-csra-augusta-ga",
-        "fort-gordon-lease-renewal-pricing-guide-csra-pcs-landlords",
-        "csra-rental-not-renting-vacancy-diagnosis-action-plan"
-      ],
-      "gaps": []
-    },
-    "evictions": {
-      "coverage": 0.9,
-      "authority": "high",
-      "posts": [
-        "georgia-eviction-process-landlord-guide",
-        "georgia-tenant-breaks-lease-early-landlord-guide",
-        "south-carolina-eviction-process-aiken-north-augusta-landlords",
-        "cash-for-keys-vs-eviction-georgia-csra-landlords",
-        "dispossessory-richmond-columbia-county-georgia-landlord-guide",
-        "eviction-cost-model-georgia-csra-landlords",
-        "tenant-abandonment-rental-property-georgia-csra-landlord-guide"
-      ],
-      "gaps": []
-    },
-    "maintenance": {
-      "coverage": 0.91,
-      "authority": "high",
-      "posts": [
-        "how-maintenance-requests-affect-tenant-retention",
-        "mold-moisture-rental-property-augusta-ga-landlord-guide",
-        "summer-maintenance-checklist-augusta-rental-property",
-        "tenant-turnover-make-ready-checklist-augusta-ga-landlords",
-        "hvac-csra-rental-property-landlord-guide-augusta-ga",
-        "fall-maintenance-checklist-csra-rental-property-landlords",
-        "water-heater-repair-replace-csra-rental-property-landlord-guide",
-        "roof-gutter-maintenance-csra-rental-property-georgia",
-        "emergency-maintenance-csra-rental-property-owner-guide",
-        "frozen-pipes-winter-plumbing-csra-rental-property-landlord-guide",
-        "rental-property-maintenance-budget-csra-augusta-ga-landlords"
-      ],
-      "gaps": []
-    },
-    "owner-education": {
-      "coverage": 0.95,
-      "authority": "high",
-      "posts": [
-        "why-hire-property-manager",
-        "switching-to-property-manager-csra-augusta-ga",
-        "true-cost-self-managing-rental-property-csra",
-        "property-management-fees-augusta-ga-2026",
-        "reading-owner-statement-property-management-augusta-ga",
-        "hiring-property-manager-augusta-ga-onboarding-guide",
-        "year-end-rental-property-checklist-augusta-ga-landlords"
-      ],
-      "gaps": []
-    },
-    "tenant-education": {
-      "coverage": 0.92,
-      "authority": "high",
-      "posts": [
-        "georgia-tenant-rights-2026-csra-renter-guide",
-        "renters-insurance-georgia-what-it-covers",
-        "how-to-apply-for-rental-mcbride-property-management",
-        "maintenance-request-tenant-guide-csra-rental",
-        "how-to-move-out-csra-rental-keep-security-deposit",
-        "breaking-lease-early-georgia-csra-tenant-guide",
-        "lease-renewal-tenant-guide-georgia-csra",
-        "winter-heat-maintenance-rights-csra-rental-tenant-guide",
-        "renting-with-pets-csra-augusta-ga-tenant-guide"
-      ],
-      "gaps": []
-    },
-    "city-guides": {
-      "coverage": 0.92,
-      "authority": "high",
-      "posts": [
-        "renting-in-augusta",
-        "living-in-evans-ga-rental-tenants-guide",
-        "martinez-ga-neighborhood-guide-renters",
-        "grovetown-ga-rental-guide-tenants",
-        "renting-in-north-augusta-sc-tenant-guide",
-        "north-augusta-sc-rental-investment-guide",
-        "renting-in-hephzibah-ga-tenant-guide",
-        "renting-in-aiken-sc-tenant-guide",
-        "appling-ga-rental-investment-north-columbia-county",
-        "grovetown-ga-rental-market-investor-guide-2026",
-        "martinez-ga-rental-market-investor-guide-2026",
-        "augusta-ga-rental-property-investor-guide-2026"
-      ],
-      "gaps": []
-    },
-    "hoa": {
-      "coverage": 0.91,
-      "authority": "high",
-      "posts": [
-        "georgia-hoa-rental-restrictions-csra-landlords",
-        "hoa-violation-tenant-rental-property-georgia-landlord",
-        "hoa-rental-rules-evans-grovetown-pcs-landlords",
-        "condo-association-rental-rules-georgia-csra-landlords",
-        "hoa-due-diligence-csra-rental-property-columbia-county-investor-guide"
-      ],
-      "gaps": []
-    },
-    "vendor-management": {
-      "coverage": 0.93,
-      "authority": "high",
-      "posts": [
-        "property-management-maintenance-vendors-csra-augusta-ga",
-        "diy-vs-licensed-contractor-georgia-rental-property-repairs",
-        "after-hours-rental-emergencies-csra-property-manager",
-        "find-vet-contractors-csra-rental-property-georgia",
-        "contractor-no-show-incomplete-work-csra-rental-georgia",
-        "service-contracts-csra-pcs-landlord-rental-property"
-      ],
-      "gaps": []
-    },
-    "inspections": {
-      "coverage": 0.88,
-      "authority": "high",
-      "posts": [
-        "move-in-move-out-inspection-rental-property-georgia-landlords",
-        "annual-property-inspection-csra-rental-landlord-guide",
-        "rental-property-inspection-schedule-csra-landlord-guide",
-        "csra-landlord-pre-rental-checklist",
-        "csra-rental-inspection-reports-out-of-state-investor-guide"
-      ],
-      "gaps": []
-    },
-    "technology": {
-      "coverage": 0.88,
-      "authority": "medium-high",
-      "posts": [
-        "appfolio-owner-portal-property-management-augusta-ga",
-        "online-rental-applications-property-management-csra-guide",
-        "appfolio-tenant-portal-guide-csra-rental",
-        "online-rent-collection-csra-landlords-2026",
-        "smart-home-upgrades-csra-rental-property-pcs-landlord-guide"
-      ],
-      "gaps": []
-    }
-  },
-  "priorityQueue": [
-    "military-pcs: BAH 2027 rate-change impact on CSRA rents (P1) \u2014 DoD announces mid-December; check daily after Dec 10 and publish within 24h of announcement",
-    "accidental-landlord: divorce + rental property in Columbia County (P2) \u2014 still a gap in that persona arc (note: post exists on divorce topic; fresh angle could be buy-out + rental conversion)",
-    "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
-    "tenant-education: navigating AppFolio maintenance requests \u2014 deprioritized 2026-12-04; existing posts maintenance-request-tenant-guide-csra-rental and appfolio-tenant-portal-guide-csra-rental already cover this angle; hold unless a new angle emerges"
-  ],
-  "_imageNote": "Runway connector authentication failing as of 2026-12-04 through 2026-12-08 (5 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
+    "priorityQueue": [
+        "military-pcs: BAH 2027 rate-change impact on CSRA rents (P1) \u2014 DoD announces mid-December; check daily after Dec 10 and publish within 24h of announcement",
+        "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
+        "tenant-education: navigating AppFolio maintenance requests \u2014 deprioritized 2026-12-04; existing posts maintenance-request-tenant-guide-csra-rental and appfolio-tenant-portal-guide-csra-rental already cover this angle; hold unless a new angle emerges"
+    ],
+    "_imageNote": "Runway connector authentication failing as of 2026-12-04 through 2026-12-08 (5 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
 }

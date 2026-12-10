@@ -5506,6 +5506,51 @@
                 "detail": "Grovetown 4-bedroom homes ,100-,395/month as of December 9, 2026",
                 "fileDate": "2026-12-09"
             }
+        },
+        {
+            "slug": "keeping-house-divorce-columbia-county-rental-math-georgia",
+            "title": "Keeping the House in a Divorce: The Columbia County Rental Math",
+            "date": "2026-12-10",
+            "cluster": "accidental-landlord",
+            "subtopic": "divorce-buyout-to-rental-conversion",
+            "persona": "P2",
+            "intent": "decision-guide",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Columbia County"
+            ],
+            "primaryKeyword": "divorce buyout rental property Columbia County Georgia",
+            "entities": [
+                "O.C.G.A. \u00a7 19-5-13",
+                "IRC \u00a7 121",
+                "IRC \u00a7 1041",
+                "HB 404",
+                "HB 399",
+                "Freddie Mac PMMS",
+                "Columbia County School District"
+            ],
+            "questionsAnswered": [
+                "Should I rent or sell my home after a divorce buyout in Georgia?",
+                "What is my depreciable basis after a divorce buyout conversion?",
+                "Can I still use the Section 121 exclusion after converting to rental?",
+                "Does my occupancy period reset after a buyout refinance?",
+                "What Georgia law applies when renting out my former marital home?"
+            ],
+            "internalLinks": 8,
+            "externalCitations": 5,
+            "wordCount": 2350,
+            "schema": [
+                "BlogPosting",
+                "FAQPage",
+                "HowTo"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "date": "2026-12-09",
+                "detail": "Evans 3BR ,000/mo, Grovetown 4BR ,100-,395/mo as of Dec 9"
+            }
         }
     ]
 }
