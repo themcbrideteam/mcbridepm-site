@@ -3,7 +3,7 @@
         "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
         "bootstrapped": true,
         "bootstrappedDate": "2026-07-12",
-        "totalPosts": 157
+        "totalPosts": 159
     },
     "posts": [
         {
@@ -5550,6 +5550,57 @@
                 "element": "listings-summary.json",
                 "date": "2026-12-09",
                 "detail": "Evans 3BR ,000/mo, Grovetown 4BR ,100-,395/mo as of Dec 9"
+            }
+        },
+        {
+            "slug": "google-data-center-columbia-county-ga-rental-investors-guide",
+            "title": "Google's $17B Data Center: Columbia County Rental Investment Guide",
+            "date": "2026-12-11",
+            "cluster": "market-reports",
+            "subtopic": "Google data center Columbia County demand impact",
+            "persona": "P4",
+            "intent": "investor research / demand catalyst analysis",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Martinez",
+                "Columbia County"
+            ],
+            "primaryKeyword": "Columbia County GA rental investment Google data center",
+            "entities": [
+                "Google",
+                "White Oak Technology Park",
+                "Columbia County",
+                "Evans",
+                "Grovetown",
+                "Plant Vogtle",
+                "Army Corps of Engineers",
+                "IBEW",
+                "Fort Gordon",
+                "Savannah River Site"
+            ],
+            "questionsAnswered": [
+                "What is Google building in Columbia County GA",
+                "How many jobs will the Google data center bring",
+                "Which neighborhoods are closest to the Google data center",
+                "Will the data center raise rents in Evans and Grovetown",
+                "What happened to Augusta rents during Plant Vogtle construction",
+                "What is the regulatory risk for the Google data center",
+                "What are current rental prices in Evans and Grovetown",
+                "Should I buy rental property near the Google data center"
+            ],
+            "internalLinks": 10,
+            "externalCitations": 5,
+            "wordCount": 3015,
+            "schema": [
+                "BlogPosting",
+                "FAQPage"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "date": "2026-12-11",
+                "detail": "Evans 3BR ,795-,000, Evans 4BR ,400-,450, Grovetown 4BR ,100-,395"
             }
         }
     ]

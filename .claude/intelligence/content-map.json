@@ -6,7 +6,7 @@
         "notes": {
             "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
         },
-        "lastUpdated": "2026-12-09"
+        "lastUpdated": "2026-12-11"
     },
     "clusters": {
         "taxes": {
@@ -87,7 +87,7 @@
             "gaps": []
         },
         "market-reports": {
-            "coverage": 0.96,
+            "coverage": 0.97,
             "authority": "high",
             "posts": [
                 "augusta-rental-market-mid-2026-update",
@@ -100,7 +100,8 @@
                 "aiken-sc-rental-market-investor-guide-2026",
                 "grovetown-ga-rental-market-investor-guide-2026",
                 "martinez-ga-rental-market-investor-guide-2026",
-                "csra-rental-market-year-end-2026-landlords"
+                "csra-rental-market-year-end-2026-landlords",
+                "google-data-center-columbia-county-ga-rental-investors-guide"
             ],
             "gaps": []
         },
@@ -295,7 +296,7 @@
         }
     },
     "priorityQueue": [
-        "military-pcs: BAH 2027 rate-change impact on CSRA rents (P1) \u2014 DoD announces mid-December; check daily after Dec 10 and publish within 24h of announcement",
+        "military-pcs: BAH 2027 rate-change impact on CSRA rents (P1) \u2014 Third-party sites reporting Fort Gordon E-5w/dep ,869 (down 1 from 2026); official DTMO/DFAS confirmation not fetched 2026-12-11. Publish within 24h of official confirmation at travel.dod.mil or dfas.mil",
         "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
         "tenant-education: navigating AppFolio maintenance requests \u2014 deprioritized 2026-12-04; existing posts maintenance-request-tenant-guide-csra-rental and appfolio-tenant-portal-guide-csra-rental already cover this angle; hold unless a new angle emerges"
     ],
