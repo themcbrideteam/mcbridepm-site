@@ -1,0 +1,6 @@
+{"job_id": "2026-12-11-0520", "tasks": [
+  {"id": "2026-12-13-H", "look": "video-tour", "area": "richmond", "rotate_key": "2026-12-13", "max_photos": 6, "skip_photos": [],
+   "skip": ["217a0b58-8511-42a5-90a3-4704cb014450", "5d00837b-0907-468c-85d8-2adec523a2c7", "c21de167-e357-4f7f-a207-5d0eec67c53a", "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0"],
+   "label": "What It Rents For · Ep. 2",
+   "endcard": {"title": "New homes every Thursday. Follow to see them first.", "sub": "mcbride-pm.com/rentals"}}
+]}
