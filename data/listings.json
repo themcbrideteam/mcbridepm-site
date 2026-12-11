@@ -1,7 +1,41 @@
 {
- "pulled_at": "2026-12-09T10:18:52.460795Z",
+ "pulled_at": "2026-12-11T10:17:19.170495Z",
  "source": "https://c21magnolia.appfolio.com/listings",
  "listings": [
+  {
+   "id": "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a",
+   "address": "2072 Summerton Circle, Evans, GA 30809",
+   "street": "2072 Summerton Circle",
+   "city": "Evans",
+   "state": "GA",
+   "zip": "30809",
+   "title": "2072 Summerton Cir - New Roof, New Floors, Fresh Paint | Greenbrier Schools | 3 Bed 2 Bath Single-Level in Evans",
+   "rent": "$1,795",
+   "sqft": "1,640",
+   "bedbath": "3 bd / 2 ba",
+   "avail": "NOW",
+   "pets": "Cats not allowed, Dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/e8a66ea6-720a-47be-bb57-90f602d09425/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/6a3e791e-cd5b-40a8-a1aa-c17e78aa458a",
+   "description": "Available for Immediate Move-in Half off the first month on a 13-month or longer lease, if you move-in by or before January 15! Don't miss this beautifully refreshed 3-bedroom, 2-bath home in the heart of Evans, zoned for Parkway Elementary, Greenbrier Middle, and Greenbrier High. Brand-new luxury vinyl plank flooring runs through the kitchen, dining room, hallway, laundry, and primary..."
+  },
+  {
+   "id": "63e3c22f-a7aa-481b-adbc-c3e554fd805b",
+   "address": "4558 Logans Way, Augusta, CA 30909",
+   "street": "4558 Logans Way",
+   "city": "Augusta",
+   "state": "CA",
+   "zip": "30909",
+   "title": "4558 Logans Way - Minutes from Gate 1 of Fort Gordon",
+   "rent": "$2,295",
+   "sqft": "2,215",
+   "bedbath": "5 bd / 3 ba",
+   "avail": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/490082ec-d329-4c48-b392-121788c48fc6/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/63e3c22f-a7aa-481b-adbc-c3e554fd805b",
+   "description": " Available to view Now! Available for an Early Jan 2027 Move-In. Shown by appointment only. Ask us how you can move into this home with a $0 security deposit! A must-see home with plenty of space and versatility! This beautiful 5-bedroom, 3-full-bath home features a desirable split-bedroom floor plan, wood and tile flooring, an enclosed patio, and a privacy-fenced backyard. One of ..."
+  },
   {
    "id": "defa5fd8-5b7b-448d-bd11-37ef487a34a6",
    "address": "4384 W. Maysfield Drive, Unit B, Augusta, GA 30909",
@@ -190,23 +224,6 @@
    "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Don't miss this move-in ready 2-bedroom, 1-bathroom home! Freshly painted throughout, this inviting historical home features spacious bedrooms, an oversized family room perfect for relaxing or entertaining, great dining area, nice sized kitchen, a large backyard and a covered patio ideal for enjoying the out..."
   },
   {
-   "id": "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0",
-   "address": "1918 Dunham Ct, Augusta, GA 30906",
-   "street": "1918 Dunham Court",
-   "city": "Augusta",
-   "state": "GA",
-   "zip": "30906",
-   "title": "1918 Dunham Court - Fresh Paint",
-   "rent": "$1,295",
-   "sqft": "1,323",
-   "bedbath": "3 bd / 1 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Small dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/775f65b3-bfb1-499e-8747-1dadaad79fa8/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Don't miss this move-in ready 3-bedroom, 1-bathroom home! Freshly painted throughout, this inviting home features spacious bedrooms, an oversized family room perfect for relaxing or entertaining, and a large fenced backyard with a covered patio ideal for enjoying the outdoors year-round. Pet Policy * ..."
-  },
-  {
    "id": "143b9ea9-93f8-46a7-966b-91d671bb92f4",
    "address": "2225 Martin Road, Augusta, GA 30906",
    "street": "2225 Martin Road",
@@ -358,23 +375,6 @@
    "img": "https://images.cdn.appfolio.com/c21magnolia/images/8081d201-aa04-4946-bca9-18e3ccf164d3/large.jpg",
    "url": "https://c21magnolia.appfolio.com/listings/detail/3f0835d2-7198-48a6-81b8-c75e8827cdee",
    "description": "Welcome home! Ask us how you can move into this home with a $0 security deposit! This inviting 2-bedroom, 1-bathroom residence offers a comfortable layout and a huge lot, providing plenty of outdoor space to enjoy. Come see the property and make it your new home! Pets Pets allowed with prior approval Maximum of 2 pets Monthly pet rent plus a one-time non-refundable pet fee app..."
-  },
-  {
-   "id": "0e202d4e-3713-45f0-87be-3227a4c2f7b2",
-   "address": "1837 Fenwick Street, Augusta, GA 30904",
-   "street": "1837 Fenwick Street",
-   "city": "Augusta",
-   "state": "GA",
-   "zip": "30904",
-   "title": "1837 Fenwick",
-   "rent": "$1,000",
-   "sqft": "1,183",
-   "bedbath": "2 bd / 1 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/a63a4c2c-510b-4673-bfe3-b6e1dd9fb3cf/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/0e202d4e-3713-45f0-87be-3227a4c2f7b2",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Freshly painted 2-bedroom, 1-bathroom home in Augusta! This charming home features a spacious bedroom with beautiful hardwood floors and a comfortable layout. Enjoy the nice-sized backyard, perfect for relaxing, entertaining, or enjoying the outdoors. Pets Pets allowed with prior approval Maximum of 2..."
   },
   {
    "id": "8e6103f7-492e-4824-a559-641c90171e28",

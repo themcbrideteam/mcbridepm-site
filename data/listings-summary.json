@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-11",
  "source": "homes listed for rent by McBride Property Management on this date",
  "homes_listed": 28,
  "towns": {
@@ -26,7 +26,7 @@
    }
   },
   "Augusta": {
-   "homes": 14,
+   "homes": 13,
    "rent_low": 950,
    "rent_high": 4100,
    "by_bedrooms": {
@@ -36,30 +36,35 @@
      "rent_high": 950
     },
     "2": {
-     "homes": 7,
+     "homes": 6,
      "rent_low": 995,
      "rent_high": 1150
     },
     "3": {
-     "homes": 3,
-     "rent_low": 1295,
+     "homes": 2,
+     "rent_low": 1600,
      "rent_high": 2050
     },
     "4": {
      "homes": 3,
      "rent_low": 1395,
      "rent_high": 4100
+    },
+    "5": {
+     "homes": 1,
+     "rent_low": 2295,
+     "rent_high": 2295
     }
    }
   },
   "Evans": {
-   "homes": 4,
-   "rent_low": 2000,
+   "homes": 5,
+   "rent_low": 1795,
    "rent_high": 2695,
    "by_bedrooms": {
     "3": {
-     "homes": 1,
-     "rent_low": 2000,
+     "homes": 2,
+     "rent_low": 1795,
      "rent_high": 2000
     },
     "4": {
