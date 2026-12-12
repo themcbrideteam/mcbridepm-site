@@ -1,0 +1,53 @@
+{
+ "job_id": "2026-12-12-0520",
+ "rendered_at": "2026-12-12T10:17:38.511473Z",
+ "tasks": [
+  {
+   "id": "2026-12-14-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-12-0520/2026-12-14-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "4cbe2cb4-9195-47f0-b121-a6232734278f",
+      "address": "3044 Collier Drive, Augusta, GA 30906",
+      "street": "3044 Collier Drive",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,050",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "672",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "3044 Collier Road",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/4cbe2cb4-9195-47f0-b121-a6232734278f"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-A",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-12-0520/2026-12-14-A/01.jpg",
+    "out/2026-12-12-0520/2026-12-14-A/02.jpg",
+    "out/2026-12-12-0520/2026-12-14-A/03.jpg",
+    "out/2026-12-12-0520/2026-12-14-A/04.jpg",
+    "out/2026-12-12-0520/2026-12-14-A/05.jpg",
+    "out/2026-12-12-0520/2026-12-14-A/06.jpg",
+    "out/2026-12-12-0520/2026-12-14-A/07.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-12",
+  "google_rating": 4.9,
+  "google_reviews": 36,
+  "homes_listed": 29
+ }
+}

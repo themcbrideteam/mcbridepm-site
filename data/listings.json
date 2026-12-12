@@ -1,7 +1,24 @@
 {
- "pulled_at": "2026-12-11T10:17:19.170495Z",
+ "pulled_at": "2026-12-12T10:17:39.079300Z",
  "source": "https://c21magnolia.appfolio.com/listings",
  "listings": [
+  {
+   "id": "4b635d5c-2e1c-4c15-9861-9271fb645405",
+   "address": "601 Kershaw Drive, North Augusta, SC 29841",
+   "street": "601 Kershaw Drive",
+   "city": "North Augusta",
+   "state": "SC",
+   "zip": "29841",
+   "title": "601 Kershaw Drive - North Augusta",
+   "rent": "$1,150",
+   "sqft": "1,196",
+   "bedbath": "3 bd / 1 ba",
+   "avail": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/9e1355e7-f553-4969-8363-18c5e72b1809/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/4b635d5c-2e1c-4c15-9861-9271fb645405",
+   "description": "Available for a quick move-in. Ask us how you can move into this home with a $0 security deposit! Come see this beautiful 3-bedroom, 1-bath home located on a corner lot in North Augusta! This home features spacious bedrooms, a large living room, and comes equipped with a washer and dryer for your convenience. Enjoy the outdoors in the backyard, complete with a covered patio and fully fenc..."
+  },
   {
    "id": "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a",
    "address": "2072 Summerton Circle, Evans, GA 30809",
@@ -21,10 +38,10 @@
   },
   {
    "id": "63e3c22f-a7aa-481b-adbc-c3e554fd805b",
-   "address": "4558 Logans Way, Augusta, CA 30909",
+   "address": "4558 Logans Way, Augusta, GA 30909",
    "street": "4558 Logans Way",
    "city": "Augusta",
-   "state": "CA",
+   "state": "GA",
    "zip": "30909",
    "title": "4558 Logans Way - Minutes from Gate 1 of Fort Gordon",
    "rent": "$2,295",
@@ -129,7 +146,7 @@
    "state": "SC",
    "zip": "29860",
    "title": "435 St. Julian Place - Butlers Mills",
-   "rent": "$2,295",
+   "rent": "$2,195",
    "sqft": "2,397",
    "bedbath": "4 bd / 3 ba",
    "avail": "NOW",
