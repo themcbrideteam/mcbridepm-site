@@ -3,7 +3,7 @@
         "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
         "bootstrapped": true,
         "bootstrappedDate": "2026-07-12",
-        "totalPosts": 159
+        "totalPosts": 160
     },
     "posts": [
         {
@@ -5601,6 +5601,57 @@
                 "element": "listings-summary.json",
                 "date": "2026-12-11",
                 "detail": "Evans 3BR ,795-,000, Evans 4BR ,400-,450, Grovetown 4BR ,100-,395"
+            }
+        },
+        {
+            "slug": "fort-gordon-bah-2027-csra-rental-impact",
+            "title": "Fort Gordon 2027 BAH Rates and What They Mean for CSRA Rental Owners",
+            "date": "2026-12-12",
+            "cluster": "military-pcs",
+            "subtopic": "BAH 2027 rate change impact on CSRA rental pricing",
+            "persona": "P1",
+            "intent": "news analysis / pricing guidance",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Augusta",
+                "Hephzibah",
+                "North Augusta"
+            ],
+            "primaryKeyword": "Fort Gordon BAH 2027 CSRA rental",
+            "entities": [
+                "Fort Gordon",
+                "Defense Travel Management Office",
+                "DTMO",
+                "Columbia County",
+                "Richmond County",
+                "Cyber Center of Excellence",
+                "SCRA",
+                "Aiken County",
+                "Hephzibah"
+            ],
+            "questionsAnswered": [
+                "What is the 2027 BAH rate for Fort Gordon with dependents?",
+                "Why did Fort Gordon BAH go down when the national average went up?",
+                "Will my current military tenant BAH decrease on January 1 2027?",
+                "Should I lower my CSRA rental price to match the 2027 BAH?",
+                "What is the Fort Gordon E-5 BAH without dependents in 2027?",
+                "When do 2027 BAH rates take effect?",
+                "Where can I find the full 2027 Fort Gordon BAH rate table?",
+                "Does BAH cover the full rent for most CSRA rentals?"
+            ],
+            "internalLinks": 12,
+            "externalCitations": 4,
+            "wordCount": 2300,
+            "schema": [
+                "BlogPosting",
+                "FAQPage"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "date": "2026-12-12",
+                "detail": "Evans 3BR $1,795-$2,000, Evans 4BR $2,400-$2,450, Grovetown 4BR $2,100-$2,395, Augusta 2BR $995-$1,150, Augusta 3BR $1,600-$2,050 as of Dec 12, 2026"
             }
         }
     ]
