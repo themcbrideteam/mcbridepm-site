@@ -1,0 +1,13 @@
+{"job_id": "2026-12-12-0520", "tasks": [
+  {"id": "2026-12-14-S", "look": "story-rental", "area": "all", "rotate_key": "2026-12-14",
+   "skip": ["8e6103f7-492e-4824-a559-641c90171e28", "3f0835d2-7198-48a6-81b8-c75e8827cdee", "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0", "c3982523-f02f-46b2-a4c7-0af9324f406d", "8b2f7215-e15a-46eb-b963-848fdcfdb444", "c21de167-e357-4f7f-a207-5d0eec67c53a", "5d00837b-0907-468c-85d8-2adec523a2c7", "2c6039cc-af1d-49ab-b4e8-120fc17440e2", "0c14091f-3e60-4989-a81f-3ff64e5a9878"]},
+  {"id": "2026-12-14-A", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Owner Q&A · Ep. 4", "title": "Buying a bigger house. Keep the first one as a rental?", "sub": "Start with the mortgage, not the rent."},
+    {"tpl": "statement", "theme": "navy", "eyebrow": "The one point", "title": "Read the mortgage <em>before you list it</em>.", "sub": "Most conventional, FHA, and VA loans require 12 months living in the home. Past that, tell your servicer in writing before you sign a lease."},
+    {"tpl": "step", "n": 1, "total": 4, "label": "Before a lease", "title": "Swap the insurance", "body": "A homeowners policy (HO-3) isn't built for a rental. Get a landlord policy, usually a DP-3, before anyone moves in."},
+    {"tpl": "step", "n": 2, "total": 4, "label": "Before a lease", "title": "Check the payment", "body": "Does the rent cover the mortgage, with a cushion for repairs and empty months? Price it from rentals near the home, not county averages."},
+    {"tpl": "step", "n": 3, "total": 4, "label": "Before a lease", "title": "Call a CPA", "body": "The tax side changes the month the home is first rented. Depreciation starts then. Get a documented market value on conversion day."},
+    {"tpl": "step", "n": 4, "total": 4, "label": "Before a lease", "title": "A Georgia lease and a ready home", "body": "The Safe at Home Act requires working heat, plumbing, and electrical before a lease is signed. Use a current Georgia lease."},
+    {"tpl": "keyword", "word": "RENT", "gets": "and we will send you a free rental analysis.", "lines": ["General information, not legal or tax advice.", "McBride Property Management · 706.339.2874"]}
+  ]}
+]}
