@@ -6,7 +6,7 @@
         "notes": {
             "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
         },
-        "lastUpdated": "2026-12-12"
+        "lastUpdated": "2026-12-13"
     },
     "clusters": {
         "taxes": {
@@ -282,21 +282,25 @@
             "gaps": []
         },
         "technology": {
-            "coverage": 0.88,
-            "authority": "medium-high",
+            "coverage": 0.92,
+            "authority": "high",
             "posts": [
                 "appfolio-owner-portal-property-management-augusta-ga",
                 "online-rental-applications-property-management-csra-guide",
                 "appfolio-tenant-portal-guide-csra-rental",
                 "online-rent-collection-csra-landlords-2026",
-                "smart-home-upgrades-csra-rental-property-pcs-landlord-guide"
+                "smart-home-upgrades-csra-rental-property-pcs-landlord-guide",
+                "property-management-technology-csra-remote-investor-guide"
             ],
             "gaps": []
         }
     },
     "priorityQueue": [
         "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
-        "tenant-education: navigating AppFolio maintenance requests \u2014 deprioritized 2026-12-04; existing posts maintenance-request-tenant-guide-csra-rental and appfolio-tenant-portal-guide-csra-rental already cover this angle; hold unless a new angle emerges"
+        "city-guides: Hephzibah GA neighborhood guide for rental investors \u2014 no P4 post yet for this growing Richmond County suburb (P4)",
+        "tenant-education: CSRA moving checklist for new renters \u2014 search demand high heading into Q1 2027 (P5)",
+        "insurance: landlord insurance for out-of-state Georgia investors \u2014 coverage requirements and gaps (P4)",
+        "owner-education: switching property managers mid-lease \u2014 legal process and transition risk in Georgia (P2/P3)"
     ],
     "_imageNote": "Runway connector authentication failing as of 2026-12-04 through 2026-12-08 (5 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
 }

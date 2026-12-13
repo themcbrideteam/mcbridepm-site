@@ -3,7 +3,7 @@
         "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
         "bootstrapped": true,
         "bootstrappedDate": "2026-07-12",
-        "totalPosts": 160
+        "totalPosts": 161
     },
     "posts": [
         {
@@ -5652,6 +5652,58 @@
                 "element": "listings-summary.json",
                 "date": "2026-12-12",
                 "detail": "Evans 3BR $1,795-$2,000, Evans 4BR $2,400-$2,450, Grovetown 4BR $2,100-$2,395, Augusta 2BR $995-$1,150, Augusta 3BR $1,600-$2,050 as of Dec 12, 2026"
+            }
+        },
+        {
+            "slug": "property-management-technology-csra-remote-investor-guide",
+            "title": "CSRA Property Management Technology Guide for Remote Investors",
+            "date": "2026-12-13",
+            "cluster": "technology",
+            "subtopic": "property management technology evaluation for out-of-state investors",
+            "persona": "P4",
+            "intent": "evaluation guide / due diligence checklist",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Augusta",
+                "Martinez",
+                "North Augusta",
+                "Aiken"
+            ],
+            "primaryKeyword": "property management technology out-of-state investor Augusta GA",
+            "entities": [
+                "AppFolio",
+                "NARPM",
+                "IREM",
+                "Fort Gordon",
+                "Cyber Center of Excellence",
+                "Savannah River Site",
+                "Columbia County",
+                "Evans",
+                "Grovetown"
+            ],
+            "questionsAnswered": [
+                "What property management software should a CSRA property manager use?",
+                "How often should a CSRA property manager send financial reports?",
+                "Can I manage a CSRA rental property from out of state?",
+                "What is a reasonable response time for a CSRA property manager?",
+                "What inspection reports should a property manager provide for remote owners?",
+                "What technology red flags should remote investors watch for?",
+                "How does AppFolio owner portal work for out-of-state investors?",
+                "What questions should I ask a property manager about their technology?"
+            ],
+            "internalLinks": 13,
+            "externalCitations": 5,
+            "wordCount": 2600,
+            "schema": [
+                "BlogPosting",
+                "FAQPage"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "date": "2026-12-13",
+                "detail": "Evans 3BR $1,795-$2,000/mo as of Dec 13, 2026; 29 homes listed across CSRA"
             }
         }
     ]
