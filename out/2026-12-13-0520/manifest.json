@@ -1,0 +1,58 @@
+{
+ "job_id": "2026-12-13-0520",
+ "rendered_at": "2026-12-13T10:17:39.707424Z",
+ "tasks": [
+  {
+   "id": "2026-12-15-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-13-0520/2026-12-15-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "ee4829cd-ab5d-4eea-81bf-d67ad16ddaed",
+      "address": "435 St. Julian Place, North Augusta, SC 29860",
+      "street": "435 St. Julian Place",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$2,195",
+      "bedbath": "4 bd / 3 ba",
+      "sqft": "2,397",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "435 St. Julian Place - Butlers Mills",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/ee4829cd-ab5d-4eea-81bf-d67ad16ddaed"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-15-G",
+   "look": "gbp",
+   "status": "ok",
+   "files": [
+    "out/2026-12-13-0520/2026-12-15-G/01.jpg"
+   ],
+   "facts": {}
+  },
+  {
+   "id": "2026-12-15-B",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-13-0520/2026-12-15-B/01.jpg",
+    "out/2026-12-13-0520/2026-12-15-B/02.jpg",
+    "out/2026-12-13-0520/2026-12-15-B/03.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-13",
+  "google_rating": 4.9,
+  "google_reviews": 36,
+  "homes_listed": 29
+ }
+}
