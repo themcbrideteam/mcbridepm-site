@@ -1,0 +1,7 @@
+{"job_id": "2026-12-14-1200-brandstudio", "tasks": [
+ {"id": "test-26-lease", "look": "template", "n": 26, "listing": "auto", "rotate_key": "2026-12-14", "logo": "Gold",
+  "fields": {"Label": "For rent", "Inquiry": "Questions: 706.339.2874"}},
+ {"id": "test-37-story", "look": "template", "n": 37, "listing": "auto", "rotate_key": "2026-12-15", "logo": "White",
+  "fields": {"Label": "Now leasing", "Inquiry": "Questions: 706.339.2874"}},
+ {"id": "test-36-missing", "look": "template", "n": 36, "logo": "Blue", "fields": {"Series": "Resident note"}}
+]}
