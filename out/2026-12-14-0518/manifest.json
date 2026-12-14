@@ -1,0 +1,38 @@
+{
+ "job_id": "2026-12-14-0518",
+ "rendered_at": "2026-12-14T10:17:27.347297Z",
+ "tasks": [
+  {
+   "id": "2026-12-16-S",
+   "look": "story-rental",
+   "status": "ok",
+   "files": [
+    "out/2026-12-14-0518/2026-12-16-S/01.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "99dd9936-cf75-45df-b3db-194ca033a48f",
+      "address": "104 Ellerston Drive, Evans, GA 30809",
+      "street": "104 Ellerston Drive",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,695",
+      "bedbath": "5 bd / 3 ba",
+      "sqft": "2,511",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "104 Ellerston Drive - Southwind Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/99dd9936-cf75-45df-b3db-194ca033a48f"
+     }
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-14",
+  "google_rating": 4.9,
+  "google_reviews": 37,
+  "homes_listed": 29
+ }
+}
