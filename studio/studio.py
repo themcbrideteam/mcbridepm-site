@@ -1033,9 +1033,54 @@ def update_site_facts():
     return facts
 
 
+# ------------------------------------------------------------------ brand studio templates (12/14)
+# The McBride Brand Studio (vault: marketing/systems/brand-studio/) is copied to studio/brandstudio/ by publish_studio.sh.
+# A "template" task renders one numbered PM design (26-41, 59-70) with the same drawing code as the editable studio.
+BRAND_STUDIO = os.path.join(HERE, 'brandstudio')
+
+
+def look_template(task, od):
+    """{"look": "template", "n": 26, "fields": {...}, "photos": ["listing:auto" | "drive:<id>" | {"ref": ..., "x": .5, "y": .45, "z": 1}],
+        "logo": "Gold", "listing": "auto" | "<id>"}   listing fills Location, Rent, Details and the first photo when they are left out."""
+    if BRAND_STUDIO not in sys.path:
+        sys.path.insert(0, BRAND_STUDIO)
+    import render as bs
+    n = task.get('n')
+    t = next((x for x in bs.build.registry() if x['n'] == n), None)
+    if not t:
+        raise TaskError(f'no brand studio template {n}')
+    if t['b'] != 1:
+        raise TaskError(f'template {n} is not a McBride Property Management design')
+    fields = dict(task.get('fields') or {})
+    refs = list(task.get('photos') or [])
+    facts = {'template': n}
+    if task.get('listing'):
+        l = one_home(task)
+        fill = {'Location': f"{l['city']}, {l['state']}", 'Rent': l['rent'], 'Details': bb(l['bedbath'])}
+        for k, v in fill.items():
+            if k in t['fields'] and k not in fields and v:
+                fields[k] = v
+        if t['pics'] and not refs:
+            refs = [{'path': listing_photo(l)}]
+        facts['homes'] = [home_facts(l)]
+    photos = []
+    for i, r in enumerate(refs):
+        r = {'ref': r} if isinstance(r, str) else dict(r)
+        path = r.get('path') or photo(r.get('ref'), f"{task['id']}-{i}")
+        photos.append({'path': path, **{k: r[k] for k in ('x', 'y', 'z') if k in r}})
+    res = bs.render([{'id': '01', 'n': n, 'fields': fields, 'photos': photos, 'logo': task.get('logo') or 'Gold',
+                      'type': 'jpg', 'proof': False}], od, timeout=240)[0]
+    if res['status'] == 'error':
+        raise TaskError(res['error'])
+    if res['status'] == 'warn' and not task.get('allow_shrink'):
+        raise TaskError('; '.join(res['warnings']))
+    facts.update(fields=fields, size=res.get('size'))
+    return [res['file']], facts
+
+
 LOOKS = {'pm-carousel': look_carousel, 'rent-board': look_rent_board, 'polaroid': look_polaroid, 'story-rental': look_story_rental,
          'reel-cover': look_reel_cover, 'gbp': look_gbp, 'video-tour': look_video_tour, 'video-edit': look_video_edit,
-         'contact': look_contact, 'listings': look_listings}
+         'contact': look_contact, 'listings': look_listings, 'template': look_template}
 
 
 # ------------------------------------------------------------------ job runner
