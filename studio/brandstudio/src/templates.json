@@ -43,7 +43,7 @@
      "fields": {"Period": "November", "Year": "2026", "Number": "[#]", "Milestone": "homes closed", "Caption": "Thank you to every client who trusted us.", "Agent": "Guiding you home."},
      "pics": ["oak0", "pot0", "oakw0", "bridle1", "clanton0", "shadwell0"], "use": "Monthly or quarterly production. The number comes from Follow Up Boss closed deals, never from memory.", "channels": ["ig-feed", "fb-feed"]},
     {"n": 13, "b": 0, "id": "journal", "name": "The McBride Report", "group": "Market", "format": "Feed",
-     "fields": {"Area": "Columbia County", "Issue": "[Month] 2026", "Headline": "What sold this month", "Metric 1": "[#]", "Label 1": "Homes sold", "Metric 2": "[#]", "Label 2": "Median days on market", "Source": "Source: MLS, [date range]", "Agent": "Guiding you home."},
+     "fields": {"Area": "Columbia County", "Issue": "[Month] 2026", "Headline": "What sold this month", "Metric 1": "[#]", "Label 1": "Homes sold", "Metric 2": "[#]", "Label 2": "Median days on market", "Source": "Based on information from the Hive MLS LLC, for the period [start date] through [end date].", "Agent": "Guiding you home."},
      "pics": ["oakw0"], "use": "Monthly market report. Two numbers with a named source and date range, pulled from the MLS or Ruuster.", "channels": ["ig-feed", "fb-feed"]},
     {"n": 14, "b": 0, "id": "cheers", "name": "Agent win · Cheers", "group": "Results", "format": "Feed",
      "fields": {"Kicker": "Team win", "Headline": "Cheers to Latoya", "Location": "Evans, Georgia", "Amount": "[Win]", "Agent": "Latoya Colbert"},

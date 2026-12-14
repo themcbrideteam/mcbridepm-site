@@ -50,7 +50,8 @@ const pick=state.logo||pmDefaults[id]||'Original',blue=pick==='Blue',gold=pick==
 const cream=darkPage?(gold?'#152235':'#263b51'):'#FCFAF6',ink=darkPage?'#fcfaf5':'#202e40',bronze=darkPage?'#e8d2a4':pick==='Original'?'#93733F':'#876837',spruce='#283747',mist='#e8e4dc';
 const markInk=blue?N:gold?G:W,markKey=blue?'pmBlue':gold?'pmGold':'pmWhite';
 function pmMark(x,y,width,onPhoto=false){
- let original=pick==='Original',letter=original?(onPhoto?W:ink):markInk,key=original?(onPhoto?'pmWhite':'pmGold'):markKey
+ // Whitney's McBride PM lockup (house M + McBride Property Management), 2026-12-14. Fills the old 355-wide footprint, centered on it vertically.
+ let original=pick==='Original',key=original?(onPhoto||darkPage?'pmLockWhite':'pmLockBlue'):'pmLock'+(blue?'Blue':gold?'Gold':'White')
  if(onPhoto&&!state.imprint&&(blue||gold)){
    const r=y+width*.14
    let g=ctx.createLinearGradient(0,0,w*.14,r+width*.67)
@@ -60,9 +61,7 @@ function pmMark(x,y,width,onPhoto=false){
  }
  let sc=width/355;ctx.save();ctx.translate(x,y);ctx.scale(sc,sc)
  if(onPhoto&&!blue){ctx.shadowBlur=5;ctx.shadowColor='#0612246e';ctx.shadowOffsetY=1}
- ctx.drawImage(images[key],0,7,84,65)
- txt('McBRIDE',108,22,40,letter,M,600,'left',243,3.8)
- txt('PROPERTY MANAGEMENT',109,62,15.3,letter,M,600,'left',246,1.65)
+ ctx.drawImage(images[key],0,-10,355,355*444/1711)
  ctx.restore()
 }
 function house(x,y,span,c,thick=2){
@@ -135,7 +134,7 @@ if(t.format==='Merch'){
     ctx.save();ctx.translate(Math.cos(i*.628)*3,Math.sin(i*.628)*3)
     if(id==='pmhood')pmMark(393,630,714)
     if(id==='pmtote')pmMark(525,1147,450)
-    if(id==='journalpm')ctx.drawImage(images.pmBlue,632,354,162,125)
+    if(id==='journalpm')ctx.drawImage(images.pmBlue,655,346,116,140)
     ctx.restore()
    }ctx.restore()
   }
@@ -149,7 +148,7 @@ if(t.format==='Merch'){
     pmMark(525,1147,450)
   }
   if(id==='journalpm'){
-   ctx.drawImage(images[pick==='Original'?'pmGold':markKey],632,354,162,125)
+   ctx.drawImage(images[pick==='Original'?'pmGold':markKey],655,346,116,140)
    ser(v.Title,713,705,117,I,'center',693,true);box(647,845,133,3,G)
    txt(v.Personalization,713,953,36,I,M,500,'center',627,.75)
    cap(v.Name,713,1207,29,Y,'center',661,5);cap(v.Division,713,1266,19,Y,'center',668,4)

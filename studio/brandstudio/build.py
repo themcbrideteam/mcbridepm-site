@@ -38,7 +38,7 @@ def core_js(ts):
 def needed_keys(ts):
     keys = []
     for t in ts:
-        keys += {0: ['light', 'night', 'whiteSignature'], 1: ['pmWhite', 'pmGold', 'pmBlue'], 2: ['badge']}[t['b']]
+        keys += {0: ['light', 'night', 'whiteSignature'], 1: ['pmWhite', 'pmGold', 'pmBlue', 'pmLockWhite', 'pmLockGold', 'pmLockBlue'], 2: ['badge']}[t['b']]
         if t['format'] == 'Merch':
             keys.append('objects')
         keys += t['pics']
