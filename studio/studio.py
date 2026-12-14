@@ -23,6 +23,8 @@ LIBRARY = os.path.join(ROOT, 'library')
 FONTS = 'file://' + os.path.join(ASSETS, 'fonts.css')
 LOGO_NAVY = 'file://' + os.path.join(ASSETS, 'logo-navy.png')     # gold mark on navy
 LOGO_WHITE = 'file://' + os.path.join(ASSETS, 'logo-white.png')   # navy mark on white
+# Whitney's McBride PM logo files (Noah, 2026-12-14: "for now, just use the ones that Whitney sent us"); before 12/14 these were the Team logo.
+LOGO_LOCK = 'file://' + os.path.join(ASSETS, 'logo-lockup-navy.png')   # horizontal lockup, gold on navy, for the name tabs
 PM_PHONE = '706.339.2874'
 LISTINGS_URL = 'https://c21magnolia.appfolio.com/listings'
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
@@ -283,7 +285,7 @@ em{font-style:normal}
 PM_CSS = """
 .pm{background:#fff}
 .wm{position:absolute;left:0;top:0;height:96px;display:flex;align-items:center;gap:4px;padding-right:30px;background:var(--navy);z-index:3}
-.wm img{width:96px;height:96px} .wm span{font:500 15px/1.2 var(--h);letter-spacing:.26em;color:#fff}
+.wm img{width:96px;height:96px} .wm img.lock{width:auto;height:76px;margin:0 0 0 18px} .wm span{font:500 15px/1.2 var(--h);letter-spacing:.26em;color:#fff}
 .ft{position:absolute;left:72px;right:72px;bottom:44px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--n12);padding-top:18px}
 .ft .legal{color:var(--n55)} .ft .sw{color:var(--navy)}
 .rule{width:72px;height:3px;background:var(--gold)}
@@ -433,7 +435,7 @@ REEL_CSS = """
 .tour{background:transparent}
 .tour .panel{position:absolute;left:0;right:0;top:1180px;bottom:0;background:#fff}
 .tour .tab{position:absolute;left:0;top:140px;height:84px;display:flex;align-items:center;gap:4px;padding-right:26px;background:var(--navy)}
-.tour .tab img{width:84px;height:84px} .tour .tab span{font:500 14px/1.2 var(--h);letter-spacing:.26em;color:#fff}
+.tour .tab img{width:84px;height:84px} .tour .tab img.lock{width:auto;height:66px;margin-left:16px} .tour .tab span{font:500 14px/1.2 var(--h);letter-spacing:.26em;color:#fff}
 .tour .row{position:absolute;left:72px;top:1240px;display:flex;align-items:baseline;gap:12px} .tour .row b{font:800 104px/1 var(--h);color:var(--navy)} .tour .row span{font:600 36px/1 var(--h);color:var(--n55)}
 .tour .bb{position:absolute;left:72px;right:72px;top:1376px;font:700 40px/1.2 var(--h);color:var(--navy)}
 .tour .stt{position:absolute;left:72px;right:72px;top:1436px;font:400 32px/1.3 var(--b);color:var(--n70)}
@@ -447,7 +449,7 @@ GBP_CSS = """
 .gbw .eb{color:var(--n55)} .gbw p{margin-top:24px;font:400 28px/1.45 var(--b);color:var(--n70)}
 .gbw .gft{position:absolute;left:80px;right:600px;bottom:62px;font:600 15px/1.3 var(--h);letter-spacing:.18em;text-transform:uppercase;color:var(--n55)}
 .gbw .wm{position:absolute;left:0;top:0;height:84px;display:flex;align-items:center;gap:4px;padding-right:26px;background:var(--navy)}
-.gbw .wm img{width:84px;height:84px} .gbw .wm span{font:500 13px/1.2 var(--h);letter-spacing:.26em;color:#fff}
+.gbw .wm img{width:84px;height:84px} .gbw .wm img.lock{width:auto;height:66px;margin-left:16px} .gbw .wm span{font:500 13px/1.2 var(--h);letter-spacing:.26em;color:#fff}
 """
 ALL_CSS = PM_CSS + RENT_CSS + RECEIPT_CSS + REEL_CSS + GBP_CSS
 
@@ -491,7 +493,7 @@ def shoot(cls, body, path, w=1080, h=1350, transparent=False):
 
 # ------------------------------------------------------------------ slide builders
 def wm():
-    return f'<div class="wm"><img src="{LOGO_NAVY}"><span>PROPERTY MANAGEMENT</span></div>'
+    return f'<div class="wm"><img class="lock" src="{LOGO_LOCK}"></div>'
 
 
 def ft(last, text=None):
@@ -698,7 +700,7 @@ def look_reel_cover(task, od):
 def look_gbp(task, od):
     ph = photo(task.get('photo') or 'listing:auto', task['id'])
     sub = f'<p>{e(task["sub"])}</p>' if task.get('sub') else ''
-    body = f'''<div class="ph cover" style="background-image:url('{furl(ph)}')"></div><div class="wm"><img src="{LOGO_NAVY}"><span>PROPERTY MANAGEMENT</span></div>
+    body = f'''<div class="ph cover" style="background-image:url('{furl(ph)}')"></div><div class="wm"><img class="lock" src="{LOGO_LOCK}"></div>
 <div class="t"><div class="eb">{e(task.get('eyebrow'))}</div><h1>{e(task['title'])}</h1>{sub}</div><div class="gft">mcbride-pm.com · {PM_PHONE}</div>'''
     return [shoot('gbw', body, os.path.join(od, '01.jpg'), 1200, 900)], {}
 
@@ -767,7 +769,7 @@ def look_video_tour(task, od):
     per = float(task.get('seconds_per_photo', 3.2))
     tmp = tempfile.mkdtemp(prefix='tour-')
     sq = f' · {e(l["sqft"])} sq ft' if l.get('sqft') else ''
-    frame = shoot('tour', f'''<div class="tab"><img src="{LOGO_NAVY}"><span>PROPERTY MANAGEMENT</span></div><div class="panel"></div>
+    frame = shoot('tour', f'''<div class="tab"><img class="lock" src="{LOGO_LOCK}"></div><div class="panel"></div>
 <div class="row"><b>{e(l['rent'])}</b><span>/mo</span></div><div class="bb">{e(bb(l['bedbath']))}{sq} · {e(l['city'])}</div><div class="stt">{e(l['street'])} · {avail_text(l)}</div>
 <div class="rule"></div><div class="ap">Apply only at mcbride-pm.com/rentals<span>McBride Property Management · {PM_PHONE}. We never take applications or payments through social media.</span></div>''',
                   os.path.join(tmp, 'frame.png'), W, H, transparent=True)
