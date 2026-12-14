@@ -75,7 +75,7 @@ function house(x,y,span,c,thick=2){
  ctx.strokeStyle=c;ctx.lineWidth=thick;ctx.beginPath();ctx.arc(300,85,14,0,7);ctx.stroke();path('M286 85H314 M300 71V99 M227 108H373',c,thick)
  ctx.restore()
 }
-function baseLine(y=1270){pmLine(y,ink,w/2,w-140,28)}
+function baseLine(y=1270,app=false){pmLine(y,ink,w/2,w-140,28,app?'Apply only at mcbride-pm.com/rentals':undefined)}
 function pmLine(y,col=ink,x=540,mw=958,size=28,def='706.339.2874    /    mcbride-pm.com'){
  txt(state.firm||def,x,y,size,col,M,600,'center',mw,.7)
 }
@@ -344,7 +344,7 @@ case 'rstory':
  ser(v.Location,98,1052,131,W,'left',816,true);txt(v.Rent+' / month',105,1183,49,W,M,600,'left',795,-.55)
  cap(v.Details,106,1269,24,W,'left',797,3);box(105,1334,795,2,Y)
  txt(v.Inquiry,105,1404,39,W,M,500,'left',790,-.75)
- txt('706.339.2874    /    mcbride-pm.com',105,1480,30,W,M,600,'left',786,1.2)
+ txt('Apply only at mcbride-pm.com/rentals',105,1480,30,W,M,600,'left',786,1.2)
  if(state.firm)txt(state.firm,105,1543,26,W,M,600,'left',802);break
 case 'pwide':
  photo(0,0,0,w,h,.52,.45);fade(0,0,w,h,'#0b1723db','#08111a06',true);ground(374,h,'cb')
@@ -364,21 +364,21 @@ case 'soon':
  cap(v.Location,63,1100,30,ink,'left',395,4)
  txt(v.Rent+' / mo    •    '+v.Details,1019,1100,30,ink,M,500,'right',546)
  box(58,1159,964,2,G)
- txt(v.Inquiry,540,1216,36,ink,M,500,'center',955,-.4);baseLine(1290);break
+ txt(v.Inquiry,540,1216,36,ink,M,500,'center',955,-.4);baseLine(1290,true);break
 case 'inside':
  photo(0,0,0,w,h,.51,.52);sky(515,'ac');ground(604,h,'f3')
  pmMark(60,61,387,true)
  cap(v.Kicker,64,852,24,Y,'left',931,5);ser(v.Title,52,974,162,W,'left',956,true)
  txt(v.Feature,65,1112,40,W,M,500,'left',957,-.5)
  box(65,1174,950,2,Y);if(!state.firm){txt(v.Inquiry,65,1250,32,W,M,600,'left',610)
- txt('706.339.2874',1016,1250,30,W,M,600,'right',362)}else{txt(v.Inquiry,540,1228,32,W,M,600,'center',930);pmLine(1290,W)}
+ txt('706.339.2874',1016,1250,30,W,M,600,'right',362);txt('Apply only at mcbride-pm.com/rentals',540,1310,24,W,M,600,'center',950,.7)}else{txt(v.Inquiry,540,1228,32,W,M,600,'center',930);pmLine(1290,W)}
  break
 case 'tourpm':
  pmSheet();pmMark(319,260,442);cap(v.Location,540,432,29,bronze,'center',845,5)
  ser(v.Title,540,575,166,ink,'center',910,true)
  photo(0,0,736,1080,520,.5,.51);txt(v.Schedule,540,1347,44,ink,M,600,'center',854,-.6)
  txt(v.Rent+' / month     •     '+v.Details,540,1427,33,ink,M,500,'center',880)
- box(472,1491,136,3,G);txt(v.Inquiry,540,1550,38,ink,M,500,'center',865);baseLine(1628);break
+ box(472,1491,136,3,G);txt(v.Inquiry,540,1550,38,ink,M,500,'center',865);baseLine(1628,true);break
 case 'services':
  pmSheet();photo(0,0,0,1080,534,.54,.5);fade(0,0,w,534,'#11182535','#060f1bcf')
  cap(v.Series,62,239,23,Y,'left',924,5);ser(v.Title,58,375,147,W,'left',960,true)
