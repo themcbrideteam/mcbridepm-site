@@ -5705,6 +5705,54 @@
                 "date": "2026-12-13",
                 "detail": "Evans 3BR $1,795-$2,000/mo as of Dec 13, 2026; 29 homes listed across CSRA"
             }
+        },
+        {
+            "slug": "changing-property-managers-mid-lease-georgia-csra",
+            "title": "Changing Property Managers Mid-Lease in Georgia: A CSRA Owner's Guide",
+            "date": "2026-12-14",
+            "cluster": "owner-education",
+            "subtopic": "mid-lease property manager transition — contract termination, security deposit transfer, tenant notification, transition checklist",
+            "persona": "P3",
+            "intent": "educational/decision-support/conversion",
+            "cities": ["Evans", "Grovetown", "Martinez", "Augusta", "North Augusta", "Columbia County"],
+            "primaryKeyword": "changing property managers mid-lease Georgia",
+            "entities": [
+                "O.C.G.A. § 44-7-31",
+                "O.C.G.A. § 44-7-35",
+                "Ga. Comp. R. & Regs. 520-1-.06",
+                "O.C.G.A. Title 10 Chapter 6A",
+                "O.C.G.A. Title 43 Chapter 40",
+                "Georgia Real Estate Commission",
+                "NARPM",
+                "AppFolio",
+                "Evans GA",
+                "Grovetown GA",
+                "Fort Gordon",
+                "Columbia County",
+                "McBride Property Management",
+                "Noah McBride"
+            ],
+            "questionsAnswered": [
+                "Can I fire my property manager while a tenant is in the home in Georgia?",
+                "Does my tenant have to be notified when I change property managers in Georgia?",
+                "Who holds the security deposit during a property manager switch in Georgia?",
+                "Can a property manager in Georgia charge an early termination fee?",
+                "How long does a mid-lease property manager transition take in the CSRA?",
+                "Does the new property manager need a copy of my tenant's lease?",
+                "What happens to open maintenance requests when I switch property managers in Georgia?",
+                "Can I switch property managers without telling my tenant?"
+            ],
+            "internalLinks": 8,
+            "externalCitations": 5,
+            "wordCount": 2550,
+            "schema": ["BlogPosting", "FAQPage"],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "date": "2026-12-14",
+                "detail": "Evans homes listed asking $1,795–$2,695/mo as of Dec 14, 2026; 29 homes listed across CSRA"
+            },
+            "images": "none — Runway connector authentication refused this run"
         }
     ]
 }
