@@ -1,0 +1,154 @@
+{
+ "job_id": "2026-12-15-0520",
+ "rendered_at": "2026-12-15T10:17:43.390579Z",
+ "tasks": [
+  {
+   "id": "2026-12-17-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-15-0520/2026-12-17-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "1d09569a-8049-45b5-82c5-2fa6715aa073",
+      "address": "5105 Windmill Place, Evans, GA 30809",
+      "street": "5105 Windmill Place",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,450",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,658",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "5105 Windmill Place - Elegant 2600+ SqFt Home in Windmill Plantation",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/1d09569a-8049-45b5-82c5-2fa6715aa073"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Evans, GA",
+     "Rent": "$2,450",
+     "Details": "4 bd \u00b7 2.5 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-D",
+   "look": "rent-board",
+   "status": "ok",
+   "files": [
+    "out/2026-12-15-0520/2026-12-17-D/01.jpg",
+    "out/2026-12-15-0520/2026-12-17-D/02.jpg",
+    "out/2026-12-15-0520/2026-12-17-D/03.jpg",
+    "out/2026-12-15-0520/2026-12-17-D/04.jpg",
+    "out/2026-12-15-0520/2026-12-17-D/05.jpg",
+    "out/2026-12-15-0520/2026-12-17-D/06.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "4b635d5c-2e1c-4c15-9861-9271fb645405",
+      "address": "601 Kershaw Drive, North Augusta, SC 29841",
+      "street": "601 Kershaw Drive",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$1,150",
+      "bedbath": "3 bd / 1 ba",
+      "sqft": "1,196",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "601 Kershaw Drive - North Augusta",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/4b635d5c-2e1c-4c15-9861-9271fb645405"
+     },
+     {
+      "id": "d64b3025-bbdc-441f-b188-ca369f28bd27",
+      "address": "1093 Primrose Drive, North Augusta, SC 29860",
+      "street": "1093 Primrose Drive",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$2,100",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "1,230",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Small dogs allowed",
+      "title": "1093 Primrose - Fully Furnished Modern Living",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/d64b3025-bbdc-441f-b188-ca369f28bd27"
+     },
+     {
+      "id": "ee4829cd-ab5d-4eea-81bf-d67ad16ddaed",
+      "address": "435 St. Julian Place, North Augusta, SC 29860",
+      "street": "435 St. Julian Place",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$2,195",
+      "bedbath": "4 bd / 3 ba",
+      "sqft": "2,397",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "435 St. Julian Place - Butlers Mills",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/ee4829cd-ab5d-4eea-81bf-d67ad16ddaed"
+     },
+     {
+      "id": "ec80914c-2813-43e0-ada8-01ba9e36b67a",
+      "address": "203 Birch Street, Aiken, SC 29803",
+      "street": "203 Birch Street",
+      "city": "Aiken",
+      "state": "SC",
+      "rent": "$2,000",
+      "bedbath": "3 bd / 3 ba",
+      "sqft": "1,785",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "Endless Possibilities at 203 Birch Street | Private Aiken Retreat on 25 Acres",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/ec80914c-2813-43e0-ada8-01ba9e36b67a"
+     },
+     {
+      "id": "708cd81e-0d3f-4fe7-ae25-312ce5731bd2",
+      "address": "343 Bay Meadows Drive, Aiken, SC 29803",
+      "street": "343 Bay Meadows Drive",
+      "city": "Aiken",
+      "state": "SC",
+      "rent": "$2,100",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,294",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "343 Bay Meadows - Kemper Downs Subdivision (Newer Construction)",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/708cd81e-0d3f-4fe7-ae25-312ce5731bd2"
+     },
+     {
+      "id": "3f0835d2-7198-48a6-81b8-c75e8827cdee",
+      "address": "1077 Williston Road, Aiken, SC 29803",
+      "street": "1077 Williston Road",
+      "city": "Aiken",
+      "state": "SC",
+      "rent": "$900",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "712",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1077 Williston Road",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/3f0835d2-7198-48a6-81b8-c75e8827cdee"
+     }
+    ],
+    "area": "Aiken County, SC",
+    "listed_total": 28,
+    "in_area_total": 7
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-15",
+  "google_rating": 4.9,
+  "google_reviews": 37,
+  "homes_listed": 28
+ }
+}

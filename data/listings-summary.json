@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "homes listed for rent by McBride Property Management on this date",
- "homes_listed": 29,
+ "homes_listed": 28,
  "towns": {
   "Aiken": {
    "homes": 4,
@@ -26,7 +26,7 @@
    }
   },
   "Augusta": {
-   "homes": 13,
+   "homes": 12,
    "rent_low": 950,
    "rent_high": 4100,
    "by_bedrooms": {
@@ -36,7 +36,7 @@
      "rent_high": 950
     },
     "2": {
-     "homes": 6,
+     "homes": 5,
      "rent_low": 995,
      "rent_high": 1150
     },
