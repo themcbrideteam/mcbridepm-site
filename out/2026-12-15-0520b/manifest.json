@@ -1,0 +1,82 @@
+{
+ "job_id": "2026-12-15-0520b",
+ "rendered_at": "2026-12-15T10:19:04.380700Z",
+ "tasks": [
+  {
+   "id": "2026-12-17-D-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-15-0520b/2026-12-17-D-1/01.jpg"
+   ],
+   "facts": {
+    "template": 26,
+    "homes": [
+     {
+      "id": "4b635d5c-2e1c-4c15-9861-9271fb645405",
+      "address": "601 Kershaw Drive, North Augusta, SC 29841",
+      "street": "601 Kershaw Drive",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$1,150",
+      "bedbath": "3 bd / 1 ba",
+      "sqft": "1,196",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "601 Kershaw Drive - North Augusta",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/4b635d5c-2e1c-4c15-9861-9271fb645405"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "North Augusta, SC",
+     "Rent": "$1,150",
+     "Details": "3 bd \u00b7 1 ba"
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-G",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-15-0520b/2026-12-17-G/01.jpg"
+   ],
+   "facts": {
+    "template": 41,
+    "homes": [
+     {
+      "id": "4b635d5c-2e1c-4c15-9861-9271fb645405",
+      "address": "601 Kershaw Drive, North Augusta, SC 29841",
+      "street": "601 Kershaw Drive",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$1,150",
+      "bedbath": "3 bd / 1 ba",
+      "sqft": "1,196",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "601 Kershaw Drive - North Augusta",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/4b635d5c-2e1c-4c15-9861-9271fb645405"
+     }
+    ],
+    "fields": {},
+    "size": [
+     1200,
+     900
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-15",
+  "google_rating": 4.9,
+  "google_reviews": 37,
+  "homes_listed": 28
+ }
+}
