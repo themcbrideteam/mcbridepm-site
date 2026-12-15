@@ -1,0 +1,6 @@
+{"job_id": "2026-12-15-0520", "tasks": [
+  {"id": "2026-12-17-S", "look": "template", "n": 37, "listing": "auto", "rotate_key": "2026-12-17", "logo": "White",
+   "skip": ["99dd9936-cf75-45df-b3db-194ca033a48f", "ee4829cd-ab5d-4eea-81bf-d67ad16ddaed", "4cbe2cb4-9195-47f0-b121-a6232734278f", "8e6103f7-492e-4824-a559-641c90171e28", "3f0835d2-7198-48a6-81b8-c75e8827cdee", "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0", "c3982523-f02f-46b2-a4c7-0af9324f406d", "8b2f7215-e15a-46eb-b963-848fdcfdb444"],
+   "fields": {"Label": "For rent", "Inquiry": "Questions: 706.339.2874"}},
+  {"id": "2026-12-17-D", "look": "rent-board", "area": "aiken", "week_of": "2026-12-14", "singles": 4}
+]}
