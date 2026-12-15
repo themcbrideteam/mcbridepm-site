@@ -6,7 +6,7 @@
         "notes": {
             "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
         },
-        "lastUpdated": "2026-12-14"
+        "lastUpdated": "2026-12-15"
     },
     "clusters": {
         "taxes": {
@@ -211,7 +211,7 @@
             "gaps": []
         },
         "tenant-education": {
-            "coverage": 0.92,
+            "coverage": 0.93,
             "authority": "high",
             "posts": [
                 "georgia-tenant-rights-2026-csra-renter-guide",
@@ -222,7 +222,8 @@
                 "breaking-lease-early-georgia-csra-tenant-guide",
                 "lease-renewal-tenant-guide-georgia-csra",
                 "winter-heat-maintenance-rights-csra-rental-tenant-guide",
-                "renting-with-pets-csra-augusta-ga-tenant-guide"
+                "renting-with-pets-csra-augusta-ga-tenant-guide",
+                "moving-into-rental-checklist-csra-new-renters"
             ],
             "gaps": []
         },
@@ -299,11 +300,10 @@
     "priorityQueue": [
         "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
         "city-guides: Hephzibah GA neighborhood guide for rental investors \u2014 no P4 post yet for this growing Richmond County suburb (P4)",
-        "tenant-education: CSRA moving checklist for new renters \u2014 search demand high heading into Q1 2027 (P5)",
         "insurance: landlord insurance for out-of-state Georgia investors \u2014 coverage requirements and gaps (P4)",
         "leasing-screening: tenant screening red flags \u2014 specific warning signs in applications, income docs, and reference calls that predict problem tenancies (P3)",
         "inspections: post-repair follow-up inspections \u2014 when and how to verify repair quality before closing a work order (P3)",
         "market-reports: Q1 2027 CSRA rental market outlook \u2014 what January lease renewals and BAH rates mean for CSRA owners (P3/P4)"
     ],
-    "_imageNote": "Runway connector authentication failing as of 2026-12-04 through 2026-12-08 (5 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
+    "_imageNote": "Runway connector authentication failing as of 2026-12-04 through 2026-12-15 (12 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings — urgent, all recent posts text-only."
 }

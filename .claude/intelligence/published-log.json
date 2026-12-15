@@ -3,7 +3,7 @@
         "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
         "bootstrapped": true,
         "bootstrappedDate": "2026-07-12",
-        "totalPosts": 161
+        "totalPosts": 162
     },
     "posts": [
         {
@@ -5753,6 +5753,59 @@
                 "detail": "Evans homes listed asking $1,795–$2,695/mo as of Dec 14, 2026; 29 homes listed across CSRA"
             },
             "images": "none — Runway connector authentication refused this run"
+        },
+        {
+            "slug": "moving-into-rental-checklist-csra-new-renters",
+            "title": "CSRA Rental Move-In Checklist: What New Renters Need to Know",
+            "date": "2026-12-15",
+            "cluster": "tenant-education",
+            "subtopic": "move-in checklist for new CSRA renters — financial prep, utilities, inspection rights, Georgia habitability law",
+            "persona": "P5",
+            "intent": "educational/procedural — Q1 seasonal search demand",
+            "cities": ["Augusta", "Evans", "Grovetown", "North Augusta", "Aiken"],
+            "primaryKeyword": "rental move-in checklist CSRA Augusta GA",
+            "entities": [
+                "O.C.G.A. § 44-7-33",
+                "O.C.G.A. § 44-7-30.1",
+                "O.C.G.A. § 44-7-34",
+                "Safe at Home Act",
+                "HB 404",
+                "SC Residential Landlord and Tenant Act",
+                "SC Code Title 27 Chapter 40",
+                "SC Code § 27-40-440",
+                "Georgia Power",
+                "Columbia County Water Services",
+                "City of Augusta Utilities",
+                "AppFolio",
+                "Fort Gordon",
+                "Evans GA",
+                "Grovetown GA",
+                "North Augusta SC",
+                "Aiken SC"
+            ],
+            "questionsAnswered": [
+                "What is the Georgia move-in inspection requirement for renters?",
+                "How much is a security deposit in Georgia in 2026?",
+                "What utilities do I need to set up for a CSRA rental?",
+                "What is the Georgia warranty of habitability?",
+                "When should I get renters insurance before moving into a CSRA rental?",
+                "What should I do if the landlord didn't provide a move-in checklist?",
+                "How do I submit a maintenance request at a McBride PM rental?",
+                "What is the deposit return timeline in Georgia?",
+                "How does moving into a South Carolina rental differ from Georgia?",
+                "What should I check on the first day I have keys?"
+            ],
+            "internalLinks": 13,
+            "externalCitations": 4,
+            "wordCount": 2450,
+            "schema": ["BlogPosting", "FAQPage", "HowTo"],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "date": "2026-12-15",
+                "detail": "Augusta 2BR $995–$1,150/mo, Evans 3BR $1,795–$2,000/mo as of Dec 15, 2026; 28 homes listed across CSRA"
+            },
+            "images": "none — Runway connector authentication refused (7th consecutive day, 2026-12-09 through 2026-12-15)"
         }
     ]
 }
