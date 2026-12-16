@@ -1,0 +1,91 @@
+{
+ "job_id": "2026-12-16-0520",
+ "rendered_at": "2026-12-16T10:17:33.042362Z",
+ "tasks": [
+  {
+   "id": "2026-12-18-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-16-0520/2026-12-18-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "3e3451e9-8d69-44ca-9e34-5f432d7d809e",
+      "address": "1580 Goshen Road, Unit B, Augusta, GA 30906",
+      "street": "1580 Goshen Road, Unit B",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,600",
+      "bedbath": "3 bd / 2.5 ba",
+      "sqft": "1,966",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1580 Goshen Road Unit B",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/3e3451e9-8d69-44ca-9e34-5f432d7d809e"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Augusta, GA",
+     "Rent": "$1,600",
+     "Details": "3 bd \u00b7 2.5 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-E-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-16-0520/2026-12-18-E-1/01.jpg"
+   ],
+   "facts": {
+    "template": 62,
+    "fields": {
+     "Series": "Owner Q&A \u00b7 Ep. 5",
+     "Title": "Your manager's month",
+     "First": "Rent",
+     "One": "Collected, and followed up when late.",
+     "Second": "Repairs",
+     "Two": "Requests sorted and vendors sent.",
+     "Third": "Your payment",
+     "Three": "Paid with your statement by the 10th.",
+     "CTA": "Comment RENT for a free rental analysis."
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-E",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-16-0520/2026-12-18-E/01.jpg",
+    "out/2026-12-16-0520/2026-12-18-E/02.jpg",
+    "out/2026-12-16-0520/2026-12-18-E/03.jpg",
+    "out/2026-12-16-0520/2026-12-18-E/04.jpg",
+    "out/2026-12-16-0520/2026-12-18-E/05.jpg",
+    "out/2026-12-16-0520/2026-12-18-E/06.jpg",
+    "out/2026-12-16-0520/2026-12-18-E/07.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-16",
+  "google_rating": 4.9,
+  "google_reviews": 37,
+  "homes_listed": 28
+ }
+}
