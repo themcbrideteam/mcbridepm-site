@@ -5806,6 +5806,43 @@
                 "detail": "Augusta 2BR $995–$1,150/mo, Evans 3BR $1,795–$2,000/mo as of Dec 15, 2026; 28 homes listed across CSRA"
             },
             "images": "none — Runway connector authentication refused (7th consecutive day, 2026-12-09 through 2026-12-15)"
+        },
+        {
+            "slug": "hephzibah-ga-rental-investment-guide-richmond-county",
+            "title": "Hephzibah, GA Rental Investment Guide for Out-of-State Owners (2026)",
+            "date": "2026-12-16",
+            "cluster": "city-guides",
+            "persona": "P4",
+            "primaryKeyword": "Hephzibah GA rental investment",
+            "geoTargets": [
+                "Hephzibah GA",
+                "Richmond County GA",
+                "Augusta GA",
+                "CSRA"
+            ],
+            "questionsAnswered": [
+                "What is the median home price in Hephzibah, GA?",
+                "What is the average rent in Hephzibah, GA?",
+                "What is the cash-on-cash return for rental property in Hephzibah, GA?",
+                "Is Hephzibah a good place to invest in rental property?",
+                "How far is Hephzibah from Fort Eisenhower?",
+                "What school district is Hephzibah in?",
+                "Is Hephzibah in Richmond County or Columbia County?",
+                "What neighborhoods are best for rental investment in Hephzibah?",
+                "How does Hephzibah compare to Evans, GA for rental investment?",
+                "Do I need a property manager for a Hephzibah rental if I live out of state?"
+            ],
+            "internalLinks": 10,
+            "externalCitations": 3,
+            "wordCount": 2800,
+            "schema": ["BlogPosting", "FAQPage"],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "date": "2026-12-16",
+                "detail": "Augusta 2BR $995–$1,150/mo, Augusta 3BR $1,600–$2,050/mo as of Dec 16, 2026; 28 homes listed across CSRA"
+            },
+            "images": "hero + body1 + body2 + social — all 4 Runway (nano-banana-2.1) succeeded; image-jobs file committed"
         }
     ]
 }
