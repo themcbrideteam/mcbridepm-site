@@ -1,0 +1,67 @@
+{
+ "job_id": "2026-12-16-0520b",
+ "tasks": [
+  {
+   "id": "2026-12-18-E",
+   "look": "pm-carousel",
+   "cover_photo": "listing:auto",
+   "slides": [
+    {
+     "tpl": "statement",
+     "theme": "navy",
+     "eyebrow": "The part owners see",
+     "title": "Your payment and statement arrive <em>by the 10th</em>.",
+     "sub": "Everything else in the month is the work behind that one date."
+    },
+    {
+     "tpl": "step",
+     "n": 1,
+     "total": 5,
+     "label": "Step",
+     "title": "Rent collected",
+     "body": "We collect the rent and follow up on any payment that is late."
+    },
+    {
+     "tpl": "step",
+     "n": 2,
+     "total": 5,
+     "label": "Step",
+     "title": "Repairs sorted",
+     "body": "Each maintenance request gets a first response within 24 hours, emergencies within 4. Then the right vendor goes out."
+    },
+    {
+     "tpl": "step",
+     "n": 3,
+     "total": 5,
+     "label": "Step",
+     "title": "An inspection",
+     "body": "Move-in, move-out, and one mid-lease inspection every year, so you know the condition of your home."
+    },
+    {
+     "tpl": "step",
+     "n": 4,
+     "total": 5,
+     "label": "Step",
+     "title": "A renewal priced from current rents",
+     "body": "Renewal outreach starts 60 to 90 days before the lease ends, with the rent checked against today's market."
+    },
+    {
+     "tpl": "step",
+     "n": 5,
+     "total": 5,
+     "label": "Step",
+     "title": "Your payment and statement",
+     "body": "The owner payment goes out with a monthly statement: rent collected, expenses paid, and your net."
+    },
+    {
+     "tpl": "keyword",
+     "word": "RENT",
+     "gets": "and we will send you a free rental analysis.",
+     "lines": [
+      "McBride Property Management \u00b7 706.339.2874"
+     ]
+    }
+   ]
+  }
+ ]
+}
