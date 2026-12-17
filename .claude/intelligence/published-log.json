@@ -3,7 +3,7 @@
         "purpose": "One record per published post. The routine appends to this every run and uses it for cannibalization checks and the strategist report.",
         "bootstrapped": true,
         "bootstrappedDate": "2026-07-12",
-        "totalPosts": 162
+        "totalPosts": 165
     },
     "posts": [
         {
@@ -5711,14 +5711,21 @@
             "title": "Changing Property Managers Mid-Lease in Georgia: A CSRA Owner's Guide",
             "date": "2026-12-14",
             "cluster": "owner-education",
-            "subtopic": "mid-lease property manager transition — contract termination, security deposit transfer, tenant notification, transition checklist",
+            "subtopic": "mid-lease property manager transition \u2014 contract termination, security deposit transfer, tenant notification, transition checklist",
             "persona": "P3",
             "intent": "educational/decision-support/conversion",
-            "cities": ["Evans", "Grovetown", "Martinez", "Augusta", "North Augusta", "Columbia County"],
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Martinez",
+                "Augusta",
+                "North Augusta",
+                "Columbia County"
+            ],
             "primaryKeyword": "changing property managers mid-lease Georgia",
             "entities": [
-                "O.C.G.A. § 44-7-31",
-                "O.C.G.A. § 44-7-35",
+                "O.C.G.A. \u00a7 44-7-31",
+                "O.C.G.A. \u00a7 44-7-35",
                 "Ga. Comp. R. & Regs. 520-1-.06",
                 "O.C.G.A. Title 10 Chapter 6A",
                 "O.C.G.A. Title 43 Chapter 40",
@@ -5745,34 +5752,43 @@
             "internalLinks": 8,
             "externalCitations": 5,
             "wordCount": 2550,
-            "schema": ["BlogPosting", "FAQPage"],
+            "schema": [
+                "BlogPosting",
+                "FAQPage"
+            ],
             "type": "new",
             "firstHand": {
                 "element": "listings-summary.json",
                 "date": "2026-12-14",
-                "detail": "Evans homes listed asking $1,795–$2,695/mo as of Dec 14, 2026; 29 homes listed across CSRA"
+                "detail": "Evans homes listed asking $1,795\u2013$2,695/mo as of Dec 14, 2026; 29 homes listed across CSRA"
             },
-            "images": "none — Runway connector authentication refused this run"
+            "images": "none \u2014 Runway connector authentication refused this run"
         },
         {
             "slug": "moving-into-rental-checklist-csra-new-renters",
             "title": "CSRA Rental Move-In Checklist: What New Renters Need to Know",
             "date": "2026-12-15",
             "cluster": "tenant-education",
-            "subtopic": "move-in checklist for new CSRA renters — financial prep, utilities, inspection rights, Georgia habitability law",
+            "subtopic": "move-in checklist for new CSRA renters \u2014 financial prep, utilities, inspection rights, Georgia habitability law",
             "persona": "P5",
-            "intent": "educational/procedural — Q1 seasonal search demand",
-            "cities": ["Augusta", "Evans", "Grovetown", "North Augusta", "Aiken"],
+            "intent": "educational/procedural \u2014 Q1 seasonal search demand",
+            "cities": [
+                "Augusta",
+                "Evans",
+                "Grovetown",
+                "North Augusta",
+                "Aiken"
+            ],
             "primaryKeyword": "rental move-in checklist CSRA Augusta GA",
             "entities": [
-                "O.C.G.A. § 44-7-33",
-                "O.C.G.A. § 44-7-30.1",
-                "O.C.G.A. § 44-7-34",
+                "O.C.G.A. \u00a7 44-7-33",
+                "O.C.G.A. \u00a7 44-7-30.1",
+                "O.C.G.A. \u00a7 44-7-34",
                 "Safe at Home Act",
                 "HB 404",
                 "SC Residential Landlord and Tenant Act",
                 "SC Code Title 27 Chapter 40",
-                "SC Code § 27-40-440",
+                "SC Code \u00a7 27-40-440",
                 "Georgia Power",
                 "Columbia County Water Services",
                 "City of Augusta Utilities",
@@ -5798,14 +5814,18 @@
             "internalLinks": 13,
             "externalCitations": 4,
             "wordCount": 2450,
-            "schema": ["BlogPosting", "FAQPage", "HowTo"],
+            "schema": [
+                "BlogPosting",
+                "FAQPage",
+                "HowTo"
+            ],
             "type": "new",
             "firstHand": {
                 "element": "listings-summary.json",
                 "date": "2026-12-15",
-                "detail": "Augusta 2BR $995–$1,150/mo, Evans 3BR $1,795–$2,000/mo as of Dec 15, 2026; 28 homes listed across CSRA"
+                "detail": "Augusta 2BR $995\u2013$1,150/mo, Evans 3BR $1,795\u2013$2,000/mo as of Dec 15, 2026; 28 homes listed across CSRA"
             },
-            "images": "none — Runway connector authentication refused (7th consecutive day, 2026-12-09 through 2026-12-15)"
+            "images": "none \u2014 Runway connector authentication refused (7th consecutive day, 2026-12-09 through 2026-12-15)"
         },
         {
             "slug": "hephzibah-ga-rental-investment-guide-richmond-county",
@@ -5835,14 +5855,66 @@
             "internalLinks": 10,
             "externalCitations": 3,
             "wordCount": 2800,
-            "schema": ["BlogPosting", "FAQPage"],
+            "schema": [
+                "BlogPosting",
+                "FAQPage"
+            ],
             "type": "new",
             "firstHand": {
                 "element": "listings-summary.json",
                 "date": "2026-12-16",
-                "detail": "Augusta 2BR $995–$1,150/mo, Augusta 3BR $1,600–$2,050/mo as of Dec 16, 2026; 28 homes listed across CSRA"
+                "detail": "Augusta 2BR $995\u2013$1,150/mo, Augusta 3BR $1,600\u2013$2,050/mo as of Dec 16, 2026; 28 homes listed across CSRA"
             },
-            "images": "hero + body1 + body2 + social — all 4 Runway (nano-banana-2.1) succeeded; image-jobs file committed"
+            "images": "hero + body1 + body2 + social \u2014 all 4 Runway (nano-banana-2.1) succeeded; image-jobs file committed"
+        },
+        {
+            "slug": "rental-repair-verification-closeout-csra-landlord-guide",
+            "title": "How to Verify Contractor Work on Your CSRA Rental Property",
+            "date": "2026-12-17",
+            "cluster": "inspections",
+            "subtopic": "post-repair follow-up inspection and work order close-out protocol",
+            "persona": "P3",
+            "intent": "operational guide \u2014 how to systematically verify contractor repairs before closing work orders",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Augusta",
+                "Martinez",
+                "Columbia County",
+                "Richmond County"
+            ],
+            "primaryKeyword": "verify contractor work rental property Georgia",
+            "entities": [
+                "O.C.G.A. \u00a7 44-7-13",
+                "Georgia Safe at Home Act",
+                "Augusta-Richmond County",
+                "Columbia County",
+                "Evans GA",
+                "Grovetown GA",
+                "AppFolio",
+                "McBride Property Management"
+            ],
+            "questionsAnswered": [
+                "How do I verify contractor work on my rental property?",
+                "What is a work order close-out inspection?",
+                "What systems are highest risk for incomplete repairs?",
+                "How do I document repairs to protect against deposit disputes?",
+                "When should I call a contractor back for incomplete work?"
+            ],
+            "internalLinks": 12,
+            "externalCitations": 4,
+            "wordCount": 2800,
+            "schema": [
+                "BlogPosting",
+                "FAQPage",
+                "HowTo"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary + site review quote",
+                "description": "Listings data: 3BR homes in Evans asking ,795-,000/month as of 2026-12-16. James Richardson review about maintenance responsiveness.",
+                "fileDate": "2026-12-16"
+            }
         }
     ]
 }

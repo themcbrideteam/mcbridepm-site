@@ -6,7 +6,7 @@
         "notes": {
             "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
         },
-        "lastUpdated": "2026-12-15"
+        "lastUpdated": "2026-12-17"
     },
     "clusters": {
         "taxes": {
@@ -273,14 +273,15 @@
             "gaps": []
         },
         "inspections": {
-            "coverage": 0.88,
+            "coverage": 0.92,
             "authority": "high",
             "posts": [
                 "move-in-move-out-inspection-rental-property-georgia-landlords",
                 "annual-property-inspection-csra-rental-landlord-guide",
                 "rental-property-inspection-schedule-csra-landlord-guide",
                 "csra-landlord-pre-rental-checklist",
-                "csra-rental-inspection-reports-out-of-state-investor-guide"
+                "csra-rental-inspection-reports-out-of-state-investor-guide",
+                "rental-repair-verification-closeout-csra-landlord-guide"
             ],
             "gaps": []
         },
@@ -302,8 +303,9 @@
         "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
         "insurance: landlord insurance for out-of-state Georgia investors \u2014 coverage requirements and gaps (P4)",
         "leasing-screening: tenant screening red flags \u2014 specific warning signs in applications, income docs, and reference calls that predict problem tenancies (P3)",
-        "inspections: post-repair follow-up inspections \u2014 when and how to verify repair quality before closing a work order (P3)",
-        "market-reports: Q1 2027 CSRA rental market outlook \u2014 what January lease renewals and BAH rates mean for CSRA owners (P3/P4)"
+        "market-reports: Q1 2027 CSRA rental market outlook \u2014 what January lease renewals and BAH rates mean for CSRA owners (P3/P4)",
+        "vendor-management: contractor warranty claims CSRA \u2014 how to enforce labor and parts warranties on rental property repairs (P3)",
+        "city-guides: Graniteville SC rental market \u2014 SRS proximity and investment thesis for Aiken County cross-border buyers (P4)"
     ],
     "_imageNote": "Runway connector authentication restored 2026-12-16. All 4 images for hephzibah-ga-rental-investment-guide-richmond-county succeeded (nano-banana-2.1, 1K). Prior 12-day outage (2026-12-04 through 2026-12-15) resolved."
 }
