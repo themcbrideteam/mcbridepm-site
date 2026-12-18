@@ -5915,6 +5915,54 @@
                 "description": "Listings data: 3BR homes in Evans asking ,795-,000/month as of 2026-12-16. James Richardson review about maintenance responsiveness.",
                 "fileDate": "2026-12-16"
             }
+        },
+        {
+            "slug": "landlord-insurance-claim-process-georgia-csra-rental-property",
+            "title": "Landlord Insurance Claims in Georgia: A CSRA Owner's Guide",
+            "date": "2026-12-18",
+            "cluster": "insurance",
+            "subtopic": "filing and managing a landlord insurance claim",
+            "persona": "P3",
+            "intent": "operational guide",
+            "cities": [
+                "Evans",
+                "Grovetown",
+                "Martinez",
+                "Augusta",
+                "Aiken"
+            ],
+            "primaryKeyword": "landlord insurance claim Georgia",
+            "entities": [
+                "O.C.G.A. \u00a7 33-4-6",
+                "Georgia Office of Commissioner of Insurance",
+                "IRS Topic 515",
+                "Form 4684",
+                "AppFolio",
+                "Columbia County",
+                "Richmond County",
+                "McBride Property Management"
+            ],
+            "questionsAnswered": [
+                "How soon must I report a claim?",
+                "Does landlord insurance pay lost rent?",
+                "Who files what?",
+                "What if the insurer delays?",
+                "Are casualty losses deductible?"
+            ],
+            "internalLinks": 19,
+            "externalCitations": 3,
+            "wordCount": 2600,
+            "schema": [
+                "BlogPosting",
+                "FAQPage",
+                "HowTo"
+            ],
+            "type": "new",
+            "firstHand": {
+                "element": "listings-summary.json",
+                "fileDate": "2026-12-18",
+                "description": "Evans 3BR homes listed asking $1,795-$2,000/mo as of Dec 18, 2026"
+            }
         }
     ]
 }
