@@ -1,0 +1,7 @@
+{"job_id": "2026-12-18-0520b", "tasks": [
+  {"id": "2026-12-20-H", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "tips", "photo": "none", "eyebrow": "Before you go · 1 and 2", "title": "Keep the home warm, and tell us", "items": ["Leave the heat at 55°F or higher. Never off when a freeze is forecast.", "Send your travel dates through the resident portal, so we can check on an empty home in a cold snap."]},
+    {"tpl": "tips", "photo": "none", "eyebrow": "Before you go · 3 and 4", "title": "Rent and mail", "items": ["Put rent on autopay. It's still due on your lease's due date, so draft two to three days before it.", "Hold the mail and packages. A full porch says nobody is home."]},
+    {"tpl": "cta", "eyebrow": "Before you go · 5", "title": "Save our number.", "action": "706.339.2874", "lines": ["No heat, no water, or a leak? Call. Emergencies go by phone, not the portal.", "McBride Property Management · Evans, GA"]}
+  ]}
+]}
