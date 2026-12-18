@@ -1,0 +1,13 @@
+{"job_id": "2026-12-18-0520", "tasks": [
+  {"id": "2026-12-20-H-1", "look": "template", "n": 35, "photos": ["listing:auto", "listing:auto"], "logo": "Gold",
+   "fields": {"Series": "Resident Corner", "Title": "Leaving town?", "Lead": "Five things before you lock the door.", "Detail 1": "Heat at 55°F or higher", "Detail 2": "Tell us you'll be away", "CTA": "Swipe for all five."}},
+  {"id": "2026-12-20-H", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Resident Corner", "title": "Leaving town? Five things before you lock the door.", "sub": "For McBride Property Management residents traveling over the holidays."},
+    {"tpl": "step", "n": 1, "total": 5, "label": "Before you go", "title": "Leave the heat on at 55°F or higher", "body": "Never turn it off when a freeze is in the forecast. The power bill costs far less than a burst pipe."},
+    {"tpl": "step", "n": 2, "total": 5, "label": "Before you go", "title": "Tell us you're leaving", "body": "Send your travel dates through your resident portal. When we know the home is empty, we can check on it during a cold snap."},
+    {"tpl": "step", "n": 3, "total": 5, "label": "Before you go", "title": "Put rent on autopay", "body": "Rent is still due on your lease's due date while you're away. In the portal's Payments tab, set the draft two to three days before it."},
+    {"tpl": "step", "n": 4, "total": 5, "label": "Before you go", "title": "Hold the mail and packages", "body": "A full mailbox and boxes on the porch tell everyone nobody is home. Pause deliveries until you're back."},
+    {"tpl": "step", "n": 5, "total": 5, "label": "Before you go", "title": "Save our number", "body": "No heat, no water, or a leak while you're gone? Call 706.339.2874. Emergencies go by phone, not the portal."},
+    {"tpl": "cta", "eyebrow": "Save this", "title": "Pack the list, too.", "action": "706.339.2874", "lines": ["Everything else: your resident portal", "McBride Property Management · Evans, GA"]}
+  ]}
+]}
