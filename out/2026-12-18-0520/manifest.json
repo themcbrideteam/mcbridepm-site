@@ -1,0 +1,50 @@
+{
+ "job_id": "2026-12-18-0520",
+ "rendered_at": "2026-12-18T10:17:53.566732Z",
+ "tasks": [
+  {
+   "id": "2026-12-20-H-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-18-0520/2026-12-20-H-1/01.jpg"
+   ],
+   "facts": {
+    "template": 35,
+    "fields": {
+     "Series": "Resident Corner",
+     "Title": "Leaving town?",
+     "Lead": "Five things before you lock the door.",
+     "Detail 1": "Heat at 55\u00b0F or higher",
+     "Detail 2": "Tell us you'll be away",
+     "CTA": "Swipe for all five."
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-20-H",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-18-0520/2026-12-20-H/01.jpg",
+    "out/2026-12-18-0520/2026-12-20-H/02.jpg",
+    "out/2026-12-18-0520/2026-12-20-H/03.jpg",
+    "out/2026-12-18-0520/2026-12-20-H/04.jpg",
+    "out/2026-12-18-0520/2026-12-20-H/05.jpg",
+    "out/2026-12-18-0520/2026-12-20-H/06.jpg",
+    "out/2026-12-18-0520/2026-12-20-H/07.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-18",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 26
+ }
+}

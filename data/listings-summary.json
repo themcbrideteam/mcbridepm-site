@@ -1,12 +1,12 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-18",
  "source": "homes listed for rent by McBride Property Management on this date",
- "homes_listed": 28,
+ "homes_listed": 26,
  "towns": {
   "Aiken": {
-   "homes": 4,
+   "homes": 3,
    "rent_low": 900,
-   "rent_high": 2100,
+   "rent_high": 2000,
    "by_bedrooms": {
     "2": {
      "homes": 1,
@@ -17,11 +17,6 @@
      "homes": 2,
      "rent_low": 1790,
      "rent_high": 2000
-    },
-    "4": {
-     "homes": 1,
-     "rent_low": 2100,
-     "rent_high": 2100
     }
    }
   },
@@ -31,7 +26,7 @@
    "rent_high": 4100,
    "by_bedrooms": {
     "1": {
-     "homes": 1,
+     "homes": 2,
      "rent_low": 950,
      "rent_high": 950
     },
@@ -41,8 +36,8 @@
      "rent_high": 1150
     },
     "3": {
-     "homes": 2,
-     "rent_low": 1600,
+     "homes": 1,
+     "rent_low": 2050,
      "rent_high": 2050
     },
     "4": {
@@ -104,19 +99,14 @@
    }
   },
   "North Augusta": {
-   "homes": 3,
-   "rent_low": 1150,
+   "homes": 2,
+   "rent_low": 2100,
    "rent_high": 2195,
    "by_bedrooms": {
     "2": {
      "homes": 1,
      "rent_low": 2100,
      "rent_high": 2100
-    },
-    "3": {
-     "homes": 1,
-     "rent_low": 1150,
-     "rent_high": 1150
     },
     "4": {
      "homes": 1,
