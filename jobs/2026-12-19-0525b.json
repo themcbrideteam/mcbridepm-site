@@ -1,0 +1,60 @@
+{
+ "job_id": "2026-12-19-0525b",
+ "tasks": [
+  {
+   "id": "2026-12-21-A",
+   "look": "pm-carousel",
+   "cover_photo": "listing:auto",
+   "slides": [
+    {
+     "tpl": "statement",
+     "theme": "navy",
+     "eyebrow": "The one point",
+     "title": "Switch the insurance <em>before the first lease</em>.",
+     "sub": "A homeowners policy is written for a home you live in. A landlord (dwelling) policy has to be active before your tenant moves in."
+    },
+    {
+     "tpl": "step",
+     "n": 1,
+     "total": 4,
+     "label": "Step",
+     "title": "Run both numbers",
+     "body": "The sale, less 6 to 8% in selling costs, against the rent, less the full payment and repairs. Might sell in a few years? Ask a CPA about Section 121."
+    },
+    {
+     "tpl": "step",
+     "n": 2,
+     "total": 4,
+     "label": "Step",
+     "title": "Start before the moving truck",
+     "body": "Pick a property manager, get a rent price, start the insurance change, and read your HOA's rental rules."
+    },
+    {
+     "tpl": "step",
+     "n": 3,
+     "total": 4,
+     "label": "Step",
+     "title": "Someone local takes the 2 AM call",
+     "body": "Georgia law (O.C.G.A. § 44-7-25) requires out-of-state owners to name a Georgia-licensed property manager or broker as their local representative."
+    },
+    {
+     "tpl": "step",
+     "n": 4,
+     "total": 4,
+     "label": "Step",
+     "title": "Ask a CPA before tax season",
+     "body": "Depreciation starts when the home is placed in service as a rental, and it's recaptured when you sell."
+    },
+    {
+     "tpl": "keyword",
+     "word": "RENT",
+     "gets": "and we will send you a free rental analysis.",
+     "lines": [
+      "General information, not legal or tax advice.",
+      "McBride Property Management · 706.339.2874"
+     ]
+    }
+   ]
+  }
+ ]
+}
