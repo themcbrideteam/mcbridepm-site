@@ -1,0 +1,16 @@
+{"job_id": "2026-12-19-0525", "tasks": [
+  {"id": "2026-12-21-S", "look": "template", "n": 37, "listing": "auto", "rotate_key": "2026-12-21", "logo": "White",
+   "skip": ["3e3451e9-8d69-44ca-9e34-5f432d7d809e", "1d09569a-8049-45b5-82c5-2fa6715aa073", "99dd9936-cf75-45df-b3db-194ca033a48f", "ee4829cd-ab5d-4eea-81bf-d67ad16ddaed", "4cbe2cb4-9195-47f0-b121-a6232734278f", "8e6103f7-492e-4824-a559-641c90171e28", "3f0835d2-7198-48a6-81b8-c75e8827cdee", "dcfa1754-9fcd-4a24-8e92-d4bb7eaa02f0", "c3982523-f02f-46b2-a4c7-0af9324f406d"],
+   "fields": {"Label": "For rent", "Inquiry": "Questions: 706.339.2874"}},
+  {"id": "2026-12-21-A-1", "look": "template", "n": 33, "photos": ["listing:auto"], "logo": "White",
+   "fields": {"Kicker": "Moving for work?", "Line 1": "Keep the house.", "Line 2": "Switch the policy first.", "CTA": "Comment RENT for a free rental analysis."}},
+  {"id": "2026-12-21-A", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "cover", "eyebrow": "Owner Q&A · Ep. 6", "title": "Moving for work. Can I keep my house and rent it out?", "sub": "Start with the insurance, before the first lease."},
+    {"tpl": "statement", "theme": "navy", "eyebrow": "The one point", "title": "Switch the insurance <em>before the first lease</em>.", "sub": "A homeowners policy is written for a home you live in. A landlord (dwelling) policy has to be active before your tenant moves in."},
+    {"tpl": "step", "n": 1, "total": 4, "label": "Rent or sell", "title": "Run both numbers", "body": "The sale, less 6 to 8% in selling costs, against the rent, less the full payment and repairs. Might sell in a few years? Ask a CPA about Section 121."},
+    {"tpl": "step", "n": 2, "total": 4, "label": "60 days out", "title": "Start before the moving truck", "body": "Pick a property manager, get a rent price, start the insurance change, and read your HOA's rental rules."},
+    {"tpl": "step", "n": 3, "total": 4, "label": "From another state", "title": "Someone local takes the 2 AM call", "body": "Georgia law (O.C.G.A. § 44-7-25) requires out-of-state owners to name a Georgia-licensed property manager or broker as their local representative."},
+    {"tpl": "step", "n": 4, "total": 4, "label": "Taxes", "title": "Ask a CPA before tax season", "body": "Depreciation starts when the home is placed in service as a rental, and it's recaptured when you sell."},
+    {"tpl": "keyword", "word": "RENT", "gets": "and we will send you a free rental analysis.", "lines": ["General information, not legal or tax advice.", "McBride Property Management · 706.339.2874"]}
+  ]}
+]}
