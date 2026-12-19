@@ -1,7 +1,24 @@
 {
- "pulled_at": "2026-12-18T10:19:42.314403Z",
+ "pulled_at": "2026-12-19T10:17:43.038545Z",
  "source": "https://c21magnolia.appfolio.com/listings",
  "listings": [
+  {
+   "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+   "address": "540 Brandermill Road, Evans, GA 30809",
+   "street": "540 Brandermill Road",
+   "city": "Evans",
+   "state": "GA",
+   "zip": "30809",
+   "title": "540 Brandermill Road - Country Place Subdivision",
+   "rent": "$2,495",
+   "sqft": "2,764",
+   "bedbath": "4 bd / 2.5 ba",
+   "avail": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/4d5ca0c0-5243-4a09-8ebd-3f03981d5ae5/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96",
+   "description": "Available Now Ask us how you can move into this home with a $0 security deposit! Welcome home to this stunning all-brick beauty located in the desirable Country Place community! This spacious 4-bedroom, 2.5 bath home with over 2700 square feet of living space. Offers plenty of room to live, relax, and entertain. The home features a welcoming living room, formal dining room, cozy famil..."
+  },
   {
    "id": "6447cda9-aed9-49c0-ab48-f810f5014680",
    "address": "1918 Walker Street, Augusta, GA 30904",
@@ -190,40 +207,6 @@
    "description": "Available for Move-in December 7th Ask us how you can move into this home with a $0 security deposit! If your perfect day includes sipping coffee on a long front porch surrounded by nature, this home is for you. Welcome to your dream home at 203 Birch St in charming Aiken, SC! This all brick 3-bedroom, 3-bath rancher (1,785 square feet) sits on one acre of cleared land and includes a ..."
   },
   {
-   "id": "99dd9936-cf75-45df-b3db-194ca033a48f",
-   "address": "104 Ellerston Drive, Evans, GA 30809",
-   "street": "104 Ellerston Drive",
-   "city": "Evans",
-   "state": "GA",
-   "zip": "30809",
-   "title": "104 Ellerston Drive - Southwind Subdivision",
-   "rent": "$2,695",
-   "sqft": "2,511",
-   "bedbath": "5 bd / 3 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/55303047-a61d-4820-8c49-739e418ba934/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/99dd9936-cf75-45df-b3db-194ca033a48f",
-   "description": "Available for December 20th Move-in! Ask us how you can move into this home with a $0 security deposit! This beautiful 5 bedroom, 3 full-bath home is located on a spacious corner lot in the sought-after Southwind Subdivision. The home offers an inviting open floor plan with plenty of space for comfortable living and entertaining. The main level features a private in-law suite, along..."
-  },
-  {
-   "id": "143b9ea9-93f8-46a7-966b-91d671bb92f4",
-   "address": "2225 Martin Road, Augusta, GA 30906",
-   "street": "2225 Martin Road",
-   "city": "Augusta",
-   "state": "GA",
-   "zip": "30906",
-   "title": "2225 Martin Road",
-   "rent": "$995",
-   "sqft": "816",
-   "bedbath": "2 bd / 1 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/4761b527-4b55-4496-b947-07b750c3c191/large.png",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/143b9ea9-93f8-46a7-966b-91d671bb92f4",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Welcome to 2225 Martin Rd! Charming and full of potential, this 2-bedroom, 1-bath ranch-style home is situated on a spacious corner lot in the desirable Richmond Gardens neighborhood. Featuring a functional floor plan and comfortable living spaces, this property offers the perfect opportunity to add you..."
-  },
-  {
    "id": "b52f2e2c-5370-4082-a940-387d6d73143a",
    "address": "1833 Kissingbower Road, Augusta, GA 30904",
    "street": "1833 Kissingbower Road",
@@ -358,23 +341,6 @@
    "img": "https://images.cdn.appfolio.com/c21magnolia/images/f5853bea-4245-43ba-860e-98cd3d914af2/large.jpg",
    "url": "https://c21magnolia.appfolio.com/listings/detail/8e6103f7-492e-4824-a559-641c90171e28",
    "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Welcome home! This charming 3-bedroom, 2-bathroom residence offers an inviting open floor plan, modern conveniences, and plenty of space for comfortable living. With a spacious kitchen island, stainless steel appliances, an included washer and dryer, and a 2-car garage, this home is designed for both comfo..."
-  },
-  {
-   "id": "c21de167-e357-4f7f-a207-5d0eec67c53a",
-   "address": "1017 Stevens Creek Road Unit E149, Augusta, GA 30907",
-   "street": "1017 Stevens Creek Road Unit E149",
-   "city": "Augusta",
-   "state": "GA",
-   "zip": "30907",
-   "title": "1017 Stevens Creek Rd - Unit E149",
-   "rent": "$1,075",
-   "sqft": "920",
-   "bedbath": "2 bd / 1 ba",
-   "avail": "NOW",
-   "pets": "Cats allowed, Dogs allowed",
-   "img": "https://images.cdn.appfolio.com/c21magnolia/images/21fa6444-f1c2-470e-9359-ea5c51042655/large.jpg",
-   "url": "https://c21magnolia.appfolio.com/listings/detail/c21de167-e357-4f7f-a207-5d0eec67c53a",
-   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Upgraded Downstairs 2-Bedroom / 1-Bath in a Desirable Location! Welcome home! This charming, updated downstairs unit offers modern upgrades, comfortable living space, and a functional open floor plan designed to maximize every square foot. Features & Amenities Newer stainless steel appliances Newer..."
   },
   {
    "id": "c3982523-f02f-46b2-a4c7-0af9324f406d",

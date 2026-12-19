@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "homes listed for rent by McBride Property Management on this date",
- "homes_listed": 26,
+ "homes_listed": 24,
  "towns": {
   "Aiken": {
    "homes": 3,
@@ -21,7 +21,7 @@
    }
   },
   "Augusta": {
-   "homes": 12,
+   "homes": 10,
    "rent_low": 950,
    "rent_high": 4100,
    "by_bedrooms": {
@@ -31,7 +31,7 @@
      "rent_high": 950
     },
     "2": {
-     "homes": 5,
+     "homes": 3,
      "rent_low": 995,
      "rent_high": 1150
     },
@@ -55,7 +55,7 @@
   "Evans": {
    "homes": 5,
    "rent_low": 1795,
-   "rent_high": 2695,
+   "rent_high": 2495,
    "by_bedrooms": {
     "3": {
      "homes": 2,
@@ -63,14 +63,9 @@
      "rent_high": 2000
     },
     "4": {
-     "homes": 2,
+     "homes": 3,
      "rent_low": 2400,
-     "rent_high": 2450
-    },
-    "5": {
-     "homes": 1,
-     "rent_low": 2695,
-     "rent_high": 2695
+     "rent_high": 2495
     }
    }
   },

@@ -1,0 +1,86 @@
+{
+ "job_id": "2026-12-19-0525",
+ "rendered_at": "2026-12-19T10:17:42.224016Z",
+ "tasks": [
+  {
+   "id": "2026-12-21-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-19-0525/2026-12-21-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "b5c8c17a-b337-421f-b877-ef268d85b319",
+      "address": "3237 Riverstone Drive, Martinez, GA 30907",
+      "street": "3237 Riverstone Drive",
+      "city": "Martinez",
+      "state": "GA",
+      "rent": "$2,600",
+      "bedbath": "5 bd / 3.5 ba",
+      "sqft": "3,766",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "3237 Riverstone Drive - Over 3700 Square Feet of Living Space",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/b5c8c17a-b337-421f-b877-ef268d85b319"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Martinez, GA",
+     "Rent": "$2,600",
+     "Details": "5 bd \u00b7 3.5 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-A-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-19-0525/2026-12-21-A-1/01.jpg"
+   ],
+   "facts": {
+    "template": 33,
+    "fields": {
+     "Kicker": "Moving for work?",
+     "Line 1": "Keep the house.",
+     "Line 2": "Switch the policy first.",
+     "CTA": "Comment RENT for a free rental analysis."
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-A",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-19-0525/2026-12-21-A/01.jpg",
+    "out/2026-12-19-0525/2026-12-21-A/02.jpg",
+    "out/2026-12-19-0525/2026-12-21-A/03.jpg",
+    "out/2026-12-19-0525/2026-12-21-A/04.jpg",
+    "out/2026-12-19-0525/2026-12-21-A/05.jpg",
+    "out/2026-12-19-0525/2026-12-21-A/06.jpg",
+    "out/2026-12-19-0525/2026-12-21-A/07.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-19",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 24
+ }
+}
