@@ -5996,6 +5996,38 @@
       ],
       "type": "new",
       "firstHand": "Google review (reviews-fallback.json); listings file dated 2026-12-19 not used"
+    },
+    {
+      "slug": "power-of-attorney-rental-property-deployment-georgia-csra-pcs-landlords",
+      "title": "Power of Attorney for a Georgia Rental While Deployed",
+      "date": "2026-12-20",
+      "cluster": "military-pcs",
+      "subtopic": "power of attorney and management agreement for deployed owners",
+      "persona": "P1",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Martinez",
+        "Aiken"
+      ],
+      "primaryKeyword": "power of attorney rental property Georgia deployment",
+      "entities": [
+        "O.C.G.A. Title 10 Chapter 6B",
+        "O.C.G.A. 44-2-15",
+        "IRS Form 2848",
+        "Military OneSource",
+        "Fort Gordon"
+      ],
+      "internalLinks": 20,
+      "externalCitations": 4,
+      "wordCount": 2802,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-20 (Evans 3BR, Grovetown 4BR); owner payments by the 10th"
     }
   ]
 }
