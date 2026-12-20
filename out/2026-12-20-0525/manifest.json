@@ -1,0 +1,82 @@
+{
+ "job_id": "2026-12-20-0525",
+ "rendered_at": "2026-12-20T10:17:30.580238Z",
+ "tasks": [
+  {
+   "id": "2026-12-22-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-20-0525/2026-12-22-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+      "address": "540 Brandermill Road, Evans, GA 30809",
+      "street": "540 Brandermill Road",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,495",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,764",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "540 Brandermill Road - Country Place Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Evans, GA",
+     "Rent": "$2,495",
+     "Details": "4 bd \u00b7 2.5 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-G",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-20-0525/2026-12-22-G/01.jpg"
+   ],
+   "facts": {
+    "template": 41,
+    "homes": [
+     {
+      "id": "b52f2e2c-5370-4082-a940-387d6d73143a",
+      "address": "1833 Kissingbower Road, Augusta, GA 30904",
+      "street": "1833 Kissingbower Road",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$2,050",
+      "bedbath": "3 bd / 3 ba",
+      "sqft": "2,163",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1833 Kissingbower - Historic Charm Meets Modern Comfort",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/b52f2e2c-5370-4082-a940-387d6d73143a"
+     }
+    ],
+    "fields": {},
+    "size": [
+     1200,
+     900
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-20",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 24
+ }
+}
