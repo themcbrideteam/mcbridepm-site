@@ -6028,6 +6028,37 @@
       ],
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-20 (Evans 3BR, Grovetown 4BR); owner payments by the 10th"
+    },
+    {
+      "slug": "renting-parents-home-memory-care-georgia-csra-adult-children",
+      "title": "Renting a Parent's Home After a Memory-Care Move in Georgia",
+      "date": "2026-12-21",
+      "cluster": "accidental-landlord",
+      "subtopic": "renting a parent's home during memory-care transition",
+      "persona": "P2",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Martinez",
+        "Grovetown"
+      ],
+      "primaryKeyword": "renting parent's home memory care Georgia",
+      "entities": [
+        "Georgia DFCS Medicaid policy 2316",
+        "DFCS policy 2342",
+        "IRS Pub 523",
+        "IRS Pub 527",
+        "IRS Pub 551"
+      ],
+      "internalLinks": 22,
+      "externalCitations": 5,
+      "wordCount": 2300,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-21 (Evans 3BR, Grovetown 4BR); owner payments by the 10th"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-20"
+    "lastUpdated": "2026-12-21"
   },
   "clusters": {
     "taxes": {
@@ -106,7 +106,7 @@
       "gaps": []
     },
     "accidental-landlord": {
-      "coverage": 0.95,
+      "coverage": 0.97,
       "authority": "high",
       "posts": [
         "accidental-landlord-augusta-ga-what-to-do",
@@ -116,7 +116,8 @@
         "converting-primary-residence-to-rental-georgia-checklist",
         "divorce-rental-property-georgia-csra-landlords",
         "self-manage-vs-hire-property-manager-csra-accidental-landlord",
-        "keeping-house-divorce-columbia-county-rental-math-georgia"
+        "keeping-house-divorce-columbia-county-rental-math-georgia",
+        "renting-parents-home-memory-care-georgia-csra-adult-children"
       ],
       "gaps": []
     },
@@ -307,8 +308,7 @@
     "insurance: landlord insurance for out-of-state Georgia investors \u2014 coverage requirements and gaps (P4)",
     "leasing-screening: tenant screening red flags in applications, income docs, and reference calls (P3, differentiate from existing screening posts)",
     "market-reports: Q1 2027 CSRA rental market outlook \u2014 January renewals and BAH rates (P3/P4)",
-    "city-guides: Graniteville SC rental market \u2014 SRS proximity and Aiken County cross-border buyers (P4)",
-    "accidental-landlord: renting a parent's home during memory-care transition \u2014 POA, Medicaid look-back questions, and tenant handoff in Georgia (P2)"
+    "city-guides: Graniteville SC rental market \u2014 SRS proximity and Aiken County cross-border buyers (P4)"
   ],
   "_imageNote": "Runway connector authentication restored 2026-12-16. All 4 images for hephzibah-ga-rental-investment-guide-richmond-county succeeded (nano-banana-2.1, 1K). Prior 12-day outage (2026-12-04 through 2026-12-15) resolved."
 }
