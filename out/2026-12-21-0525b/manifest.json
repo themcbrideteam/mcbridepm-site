@@ -1,0 +1,224 @@
+{
+ "job_id": "2026-12-21-0525b",
+ "rendered_at": "2026-12-21T10:18:43.164712Z",
+ "tasks": [
+  {
+   "id": "2026-12-23-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-21-0525b/2026-12-23-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "8e6103f7-492e-4824-a559-641c90171e28",
+      "address": "6036 Beadlow Street, Aiken, SC 29801",
+      "street": "6036 Beadlow Street",
+      "city": "Aiken",
+      "state": "SC",
+      "rent": "$1,790",
+      "bedbath": "3 bd / 2 ba",
+      "sqft": "1,376",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "6036 Beadlow Street - with swimming pool access",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/8e6103f7-492e-4824-a559-641c90171e28"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Aiken, SC",
+     "Rent": "$1,790",
+     "Details": "3 bd \u00b7 2 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-D",
+   "look": "rent-board",
+   "status": "ok",
+   "files": [
+    "out/2026-12-21-0525b/2026-12-23-D/01.jpg",
+    "out/2026-12-21-0525b/2026-12-23-D/02.jpg",
+    "out/2026-12-21-0525b/2026-12-23-D/03.jpg",
+    "out/2026-12-21-0525b/2026-12-23-D/04.jpg",
+    "out/2026-12-21-0525b/2026-12-23-D/05.jpg",
+    "out/2026-12-21-0525b/2026-12-23-D/06.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+      "address": "540 Brandermill Road, Evans, GA 30809",
+      "street": "540 Brandermill Road",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,495",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,764",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "540 Brandermill Road - Country Place Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96"
+     },
+     {
+      "id": "6447cda9-aed9-49c0-ab48-f810f5014680",
+      "address": "1918 Walker Street, Augusta, GA 30904",
+      "street": "1918 Walker Street",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$950",
+      "bedbath": "1 bd / 1 ba",
+      "sqft": "780",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1918 Walker Street",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/6447cda9-aed9-49c0-ab48-f810f5014680"
+     },
+     {
+      "id": "6a3e791e-cd5b-40a8-a1aa-c17e78aa458a",
+      "address": "2072 Summerton Circle, Evans, GA 30809",
+      "street": "2072 Summerton Circle",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$1,795",
+      "bedbath": "3 bd / 2 ba",
+      "sqft": "1,640",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs allowed",
+      "title": "2072 Summerton Cir - New Roof, New Floors, Fresh Paint | Greenbrier Schools | 3 Bed 2 Bath Single-Level in Evans",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/6a3e791e-cd5b-40a8-a1aa-c17e78aa458a"
+     },
+     {
+      "id": "63e3c22f-a7aa-481b-adbc-c3e554fd805b",
+      "address": "4558 Logans Way, Augusta, GA 30909",
+      "street": "4558 Logans Way",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$2,295",
+      "bedbath": "5 bd / 3 ba",
+      "sqft": "2,215",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "4558 Logans Way - Minutes from Gate 1 of Fort Gordon",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/63e3c22f-a7aa-481b-adbc-c3e554fd805b"
+     },
+     {
+      "id": "defa5fd8-5b7b-448d-bd11-37ef487a34a6",
+      "address": "4384 W. Maysfield Drive, Unit B, Augusta, GA 30909",
+      "street": "4384 W. Maysfield Drive, Unit B",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,150",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "916",
+      "avail": "NOW",
+      "pets": "",
+      "title": "4384 W. Maysfield Unit B.",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/defa5fd8-5b7b-448d-bd11-37ef487a34a6"
+     },
+     {
+      "id": "d64b3025-bbdc-441f-b188-ca369f28bd27",
+      "address": "1093 Primrose Drive, North Augusta, SC 29860",
+      "street": "1093 Primrose Drive",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$2,100",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "1,230",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Small dogs allowed",
+      "title": "1093 Primrose - Fully Furnished Modern Living",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/d64b3025-bbdc-441f-b188-ca369f28bd27"
+     }
+    ],
+    "area": "the CSRA",
+    "listed_total": 24,
+    "in_area_total": 23
+   }
+  },
+  {
+   "id": "2026-12-23-D-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-21-0525b/2026-12-23-D-1/01.jpg"
+   ],
+   "facts": {
+    "template": 26,
+    "homes": [
+     {
+      "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+      "address": "540 Brandermill Road, Evans, GA 30809",
+      "street": "540 Brandermill Road",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,495",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,764",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "540 Brandermill Road - Country Place Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Evans, GA",
+     "Rent": "$2,495",
+     "Details": "4 bd \u00b7 2.5 ba"
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-G",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-21-0525b/2026-12-23-G/01.jpg"
+   ],
+   "facts": {
+    "template": 41,
+    "homes": [
+     {
+      "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+      "address": "540 Brandermill Road, Evans, GA 30809",
+      "street": "540 Brandermill Road",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,495",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,764",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "540 Brandermill Road - Country Place Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96"
+     }
+    ],
+    "fields": {},
+    "size": [
+     1200,
+     900
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-21",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 24
+ }
+}
