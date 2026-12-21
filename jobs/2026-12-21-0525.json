@@ -1,0 +1,6 @@
+{"job_id": "2026-12-21-0525", "tasks": [
+  {"id": "2026-12-23-S", "look": "template", "n": 37, "listing": "auto", "rotate_key": "2026-12-23", "logo": "White",
+   "skip": ["990fa061-3ced-4909-a3b5-5b388d0f8c96", "b5c8c17a-b337-421f-b877-ef268d85b319", "3e3451e9-8d69-44ca-9e34-5f432d7d809e", "1d09569a-8049-45b5-82c5-2fa6715aa073", "99dd9936-cf75-45df-b3db-194ca033a48f", "ee4829cd-ab5d-4eea-81bf-d67ad16ddaed", "4cbe2cb4-9195-47f0-b121-a6232734278f"],
+   "fields": {"Label": "For rent", "Inquiry": "Questions: 706.339.2874"}},
+  {"id": "2026-12-23-D", "look": "rent-board", "area": "all", "week_of": "2026-12-21", "singles": 4}
+]}
