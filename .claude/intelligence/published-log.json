@@ -6059,6 +6059,43 @@
       ],
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-21 (Evans 3BR, Grovetown 4BR); owner payments by the 10th"
+    },
+    {
+      "slug": "landlord-reference-call-prior-landlord-questions-georgia-csra",
+      "title": "Prior Landlord Reference Call: What to Ask in Georgia (2026)",
+      "date": "2026-12-22",
+      "cluster": "leasing-screening",
+      "subtopic": "prior landlord reference calls",
+      "persona": "P3",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Martinez",
+        "Grovetown",
+        "Augusta",
+        "Columbia County",
+        "Richmond County",
+        "Aiken"
+      ],
+      "primaryKeyword": "prior landlord reference call Georgia",
+      "entities": [
+        "FTC",
+        "CFPB",
+        "HUD",
+        "FCRA",
+        "Fair Housing Act",
+        "Fort Gordon"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 16,
+      "externalCitations": 3,
+      "wordCount": 2373,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-21 (Evans 3BR, 2 homes, $1,795-$2,000); owner payments by the 10th"
     }
   ]
 }

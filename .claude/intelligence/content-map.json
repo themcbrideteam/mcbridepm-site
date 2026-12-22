@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-21"
+    "lastUpdated": "2026-12-22"
   },
   "clusters": {
     "taxes": {
@@ -135,7 +135,7 @@
       "gaps": []
     },
     "leasing-screening": {
-      "coverage": 0.91,
+      "coverage": 0.94,
       "authority": "high",
       "posts": [
         "tenant-screening-process-augusta-ga-landlords",
@@ -147,7 +147,8 @@
         "rental-property-showings-csra-landlord-guide",
         "tenant-screening-criteria-income-credit-csra-landlords",
         "move-in-inspection-documentation-csra-landlords-georgia",
-        "tenant-application-to-lease-signing-csra-property-management"
+        "tenant-application-to-lease-signing-csra-property-management",
+        "landlord-reference-call-prior-landlord-questions-georgia-csra"
       ],
       "gaps": []
     },
@@ -304,11 +305,11 @@
     }
   },
   "priorityQueue": [
-    "taxes: depreciation mid-year acquisition year 1 \u2014 first partial year on Schedule E for CSRA landlords (P3)",
-    "insurance: landlord insurance for out-of-state Georgia investors \u2014 coverage requirements and gaps (P4)",
-    "leasing-screening: tenant screening red flags in applications, income docs, and reference calls (P3, differentiate from existing screening posts)",
-    "market-reports: Q1 2027 CSRA rental market outlook \u2014 January renewals and BAH rates (P3/P4)",
-    "city-guides: Graniteville SC rental market \u2014 SRS proximity and Aiken County cross-border buyers (P4)"
+    "taxes: depreciation mid-year acquisition year 1 (check overlap with schedule-e-first-year)",
+    "insurance: landlord insurance for out-of-state Georgia investors (P4)",
+    "market-reports: Q1 2027 CSRA rental market outlook (P3/P4)",
+    "city-guides: Graniteville SC rental market (P4)",
+    "leasing-screening: income-document red flags, differentiated from fraud post (P3)"
   ],
   "_imageNote": "Runway connector authentication restored 2026-12-16. All 4 images for hephzibah-ga-rental-investment-guide-richmond-county succeeded (nano-banana-2.1, 1K). Prior 12-day outage (2026-12-04 through 2026-12-15) resolved."
 }
