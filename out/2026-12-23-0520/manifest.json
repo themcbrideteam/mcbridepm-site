@@ -1,0 +1,21 @@
+{
+ "job_id": "2026-12-23-0520",
+ "rendered_at": "2026-12-23T10:17:31.384653Z",
+ "tasks": [
+  {
+   "id": "2026-12-25-E",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-23-0520/2026-12-25-E/01.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-23",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 22
+ }
+}
