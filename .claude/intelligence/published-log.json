@@ -6096,6 +6096,41 @@
       ],
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-21 (Evans 3BR, 2 homes, $1,795-$2,000); owner payments by the 10th"
+    },
+    {
+      "slug": "south-carolina-rental-property-tax-4-vs-6-percent-aiken-county-investors",
+      "title": "SC Rental Property Tax: 4% vs 6% for Aiken County Owners",
+      "date": "2026-12-23",
+      "cluster": "taxes",
+      "subtopic": "South Carolina 4% vs 6% assessment ratio, 72-day rule",
+      "persona": "P4",
+      "intent": "informational",
+      "cities": [
+        "Aiken",
+        "North Augusta",
+        "Graniteville",
+        "Evans",
+        "Martinez",
+        "Grovetown"
+      ],
+      "primaryKeyword": "South Carolina rental property tax",
+      "entities": [
+        "S.C. Code 12-43-220",
+        "SCDOR",
+        "Aiken County Assessor",
+        "Savannah River Site"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 16,
+      "externalCitations": 3,
+      "wordCount": 2278,
+      "schema": [
+        "BlogPosting",
+        "FAQPage",
+        "HowTo"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary 2026-12-23 (Aiken)"
     }
   ]
 }

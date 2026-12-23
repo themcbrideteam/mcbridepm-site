@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-22"
+    "lastUpdated": "2026-12-23"
   },
   "clusters": {
     "taxes": {
@@ -22,7 +22,8 @@
         "year-end-tax-checklist-pcs-landlord-csra-2026",
         "cost-segregation-sfr-rental-property-georgia-csra",
         "1099-requirements-rental-property-georgia-landlord-2026",
-        "passive-activity-loss-rental-property-georgia-csra"
+        "passive-activity-loss-rental-property-georgia-csra",
+        "south-carolina-rental-property-tax-4-vs-6-percent-aiken-county-investors"
       ],
       "gaps": []
     },
