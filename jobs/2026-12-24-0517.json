@@ -1,0 +1,6 @@
+{"job_id": "2026-12-24-0517", "tasks": [
+  {"id": "2026-12-26-F", "look": "pm-carousel", "slides": [
+    {"tpl": "photo", "photo": "listing:auto", "eyebrow": "In Their Words", "title": "\u201c\u2026sure to get answers in a reasonable time.\u201d", "sub": "From a Google review of McBride Property Management", "focus": "50% 40%"},
+    {"tpl": "quote", "text": "Whenever I asked anything about the property he would be sure to get answers in a reasonable time. I would recommend them to anyone looking for reliable and friendly service.", "name": "Google reviewer", "who": "Google review"}
+  ]}
+]}
