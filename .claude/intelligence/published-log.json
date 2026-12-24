@@ -6131,6 +6131,43 @@
       ],
       "type": "new",
       "firstHand": "listings-summary 2026-12-23 (Aiken)"
+    },
+    {
+      "slug": "radon-testing-georgia-rental-property-csra-landlords",
+      "title": "Radon Testing for Georgia Rental Property: CSRA Owner Guide",
+      "date": "2026-12-24",
+      "cluster": "inspections",
+      "subtopic": "radon testing in rentals",
+      "persona": "P3",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Martinez",
+        "Grovetown",
+        "Augusta",
+        "North Augusta",
+        "Aiken"
+      ],
+      "primaryKeyword": "radon testing rental property Georgia",
+      "entities": [
+        "EPA",
+        "UGA Radon Program",
+        "NRPP",
+        "NRSB",
+        "Richmond County",
+        "Columbia County",
+        "Aiken County"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 15,
+      "externalCitations": 5,
+      "wordCount": 2315,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "Listings file dated 2026-12-24 (Evans 4 homes, $2,000-$2,495); how-we-do-it inspection/AppFolio record"
     }
   ]
 }

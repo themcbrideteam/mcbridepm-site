@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-23"
+    "lastUpdated": "2026-12-24"
   },
   "clusters": {
     "taxes": {
@@ -279,7 +279,7 @@
       "gaps": []
     },
     "inspections": {
-      "coverage": 0.92,
+      "coverage": 0.94,
       "authority": "high",
       "posts": [
         "move-in-move-out-inspection-rental-property-georgia-landlords",
@@ -287,7 +287,8 @@
         "rental-property-inspection-schedule-csra-landlord-guide",
         "csra-landlord-pre-rental-checklist",
         "csra-rental-inspection-reports-out-of-state-investor-guide",
-        "rental-repair-verification-closeout-csra-landlord-guide"
+        "rental-repair-verification-closeout-csra-landlord-guide",
+        "radon-testing-georgia-rental-property-csra-landlords"
       ],
       "gaps": []
     },
