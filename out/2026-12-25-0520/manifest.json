@@ -1,0 +1,47 @@
+{
+ "job_id": "2026-12-25-0520",
+ "rendered_at": "2026-12-25T10:17:29.709586Z",
+ "tasks": [
+  {
+   "id": "2026-12-27-H-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-25-0520/2026-12-27-H-1/01.jpg"
+   ],
+   "facts": {
+    "template": 31,
+    "fields": {
+     "Kicker": "Resident Corner",
+     "Title": "Moving out?",
+     "Task 1": "Give written notice.",
+     "Task 2": "Clean to the checklist.",
+     "Task 3": "Photograph every room.",
+     "Task 4": "Leave your new address.",
+     "CTA": "These protect your deposit."
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-H",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-25-0520/2026-12-27-H/01.jpg",
+    "out/2026-12-25-0520/2026-12-27-H/02.jpg",
+    "out/2026-12-25-0520/2026-12-27-H/03.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-25",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 21
+ }
+}
