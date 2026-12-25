@@ -6168,6 +6168,41 @@
       ],
       "type": "new",
       "firstHand": "Listings file dated 2026-12-24 (Evans 4 homes, $2,000-$2,495); how-we-do-it inspection/AppFolio record"
+    },
+    {
+      "slug": "rent-or-sell-low-mortgage-rate-2027-csra-homeowners",
+      "title": "Rent or Sell With a Low Mortgage Rate? Evans & CSRA Math for 2027",
+      "date": "2026-12-25",
+      "cluster": "accidental-landlord",
+      "subtopic": "rent vs sell with low-rate mortgage",
+      "persona": "P2",
+      "intent": "decision",
+      "cities": [
+        "Evans",
+        "Martinez",
+        "Grovetown",
+        "Augusta"
+      ],
+      "primaryKeyword": "rent or sell house low mortgage rate Augusta GA",
+      "entities": [
+        "Freddie Mac",
+        "IRS Publication 523",
+        "Safe at Home Act",
+        "HB 399",
+        "Fort Gordon",
+        "Columbia County",
+        "RentCafe"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 17,
+      "externalCitations": 3,
+      "wordCount": 2024,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-25 (Evans 4-bedroom, 3 homes, $2,400-$2,495)"
     }
   ]
 }

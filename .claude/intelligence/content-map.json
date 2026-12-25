@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-24"
+    "lastUpdated": "2026-12-25"
   },
   "clusters": {
     "taxes": {
@@ -107,7 +107,7 @@
       "gaps": []
     },
     "accidental-landlord": {
-      "coverage": 0.97,
+      "coverage": 0.98,
       "authority": "high",
       "posts": [
         "accidental-landlord-augusta-ga-what-to-do",
@@ -118,7 +118,8 @@
         "divorce-rental-property-georgia-csra-landlords",
         "self-manage-vs-hire-property-manager-csra-accidental-landlord",
         "keeping-house-divorce-columbia-county-rental-math-georgia",
-        "renting-parents-home-memory-care-georgia-csra-adult-children"
+        "renting-parents-home-memory-care-georgia-csra-adult-children",
+        "rent-or-sell-low-mortgage-rate-2027-csra-homeowners"
       ],
       "gaps": []
     },
