@@ -1,0 +1,9 @@
+{"job_id": "2026-12-25-0520", "tasks": [
+  {"id": "2026-12-27-H-1", "look": "template", "n": 31, "photos": ["listing:auto"], "logo": "Gold",
+   "fields": {"Kicker": "Resident Corner", "Title": "Moving out?", "Task 1": "Give written notice.", "Task 2": "Clean to the checklist.", "Task 3": "Photograph every room.", "Task 4": "Leave your new address.", "CTA": "These protect your deposit."}},
+  {"id": "2026-12-27-H", "look": "pm-carousel", "slides": [
+    {"tpl": "tips", "photo": "none", "eyebrow": "Moving out · 1 and 2", "title": "Notice, then cleaning", "items": ["Give written notice the way your lease says. Month-to-month is 30 days. Keep a copy.", "Clean to our Move-Out Inspection Checklist, and replace the HVAC filter."]},
+    {"tpl": "tips", "photo": "none", "eyebrow": "Moving out · 3 and 4", "title": "Photos and your new address", "items": ["Record a dated video of every room before you hand in the keys.", "Give your forwarding address in writing at key return. The 30-day deposit clock runs from it."]},
+    {"tpl": "cta", "eyebrow": "Questions?", "title": "Ask before you pack.", "action": "706.339.2874", "lines": ["General information, not legal or tax advice.", "McBride Property Management · Evans, GA"]}
+  ]}
+]}
