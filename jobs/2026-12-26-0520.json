@@ -1,0 +1,16 @@
+{"job_id": "2026-12-26-0520", "tasks": [
+  {"id": "2026-12-28-S", "look": "template", "n": 37, "listing": "auto", "rotate_key": "2026-12-28", "logo": "White",
+   "skip": ["3e3451e9-8d69-44ca-9e34-5f432d7d809e", "b5c8c17a-b337-421f-b877-ef268d85b319", "990fa061-3ced-4909-a3b5-5b388d0f8c96", "8e6103f7-492e-4824-a559-641c90171e28", "03889c61-edb2-456f-92e2-a5e5ae29afb5"],
+   "fields": {"Label": "For rent", "Inquiry": "Questions: 706.339.2874"}},
+  {"id": "2026-12-28-A-1", "look": "template", "n": 30, "photos": ["listing:auto"], "logo": "White",
+   "fields": {"Kicker": "Owner Q&A · Ep. 7", "Topic": "Will the rent", "Focus": "cover the mortgage?", "Step 1": "The whole payment", "Step 2": "Empty months", "Step 3": "The big repairs", "CTA": "Comment RENT for an analysis."}},
+  {"id": "2026-12-28-A", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "statement", "theme": "navy", "eyebrow": "The one point", "title": "Compare the rent with <em>the whole payment</em>.", "sub": "Principal, interest, taxes, and insurance. Use the full amount that leaves your account each month, not the loan payment alone."},
+    {"tpl": "step", "n": 1, "total": 3, "label": "Empty months", "title": "Budget for the turnover", "body": "On a $1,700 rental, each empty day costs about $57. Fifteen extra empty days cost $850."},
+    {"tpl": "step", "n": 2, "total": 3, "label": "Repairs", "title": "Count a quiet year too", "body": "Routine repairs on a Columbia County single-family rental commonly run $1,200 to $2,000 a year, before anything big breaks."},
+    {"tpl": "step", "n": 3, "total": 3, "label": "Big items", "title": "Save for what ages out", "body": "The roof, the HVAC system, and the water heater wear out on their own schedule. Set money aside for each one every month."},
+    {"tpl": "ledger", "eyebrow": "Example", "title": "A $300 gap, counted honestly", "rows": [["Rent", "$1,700"], ["Full payment (PITI)", "−$1,400"], ["Repairs, $1,500 a year", "−$125"], ["One empty month every 2 years", "−$71"], ["Roof, HVAC, water heater reserve", "−$100"], ["Left each month", "$4"]], "foot": "Example numbers only, not a client's."},
+    {"tpl": "tips", "eyebrow": "Thin margin", "title": "Hold it or sell it?", "items": ["Holding can make sense when you have cash set aside for a bad month.", "It may not when one repair would mean a late mortgage payment."], "action": "Run your own numbers before you sign a lease."},
+    {"tpl": "keyword", "word": "RENT", "gets": "and we will send you a free rental analysis.", "lines": ["General information, not legal or tax advice.", "McBride Property Management · 706.339.2874"]}
+  ]}
+]}
