@@ -217,7 +217,7 @@
       "gaps": []
     },
     "tenant-education": {
-      "coverage": 0.93,
+      "coverage": 0.95,
       "authority": "high",
       "posts": [
         "georgia-tenant-rights-2026-csra-renter-guide",
@@ -229,7 +229,8 @@
         "lease-renewal-tenant-guide-georgia-csra",
         "winter-heat-maintenance-rights-csra-rental-tenant-guide",
         "renting-with-pets-csra-augusta-ga-tenant-guide",
-        "moving-into-rental-checklist-csra-new-renters"
+        "moving-into-rental-checklist-csra-new-renters",
+        "rental-application-denied-georgia-tenant-guide-csra"
       ],
       "gaps": []
     },

@@ -6203,6 +6203,34 @@
       ],
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-25 (Evans 4-bedroom, 3 homes, $2,400-$2,495)"
+    },
+    {
+      "slug": "rental-application-denied-georgia-tenant-guide-csra",
+      "title": "Rental Application Denied in Georgia? Your Rights and Next Steps",
+      "date": "2026-12-26",
+      "cluster": "tenant-education",
+      "subtopic": "denied application / adverse action",
+      "persona": "P5",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Augusta",
+        "Grovetown",
+        "Aiken",
+        "North Augusta"
+      ],
+      "primaryKeyword": "rental application denied Georgia",
+      "entities": [
+        "FCRA 15 USC 1681m",
+        "FTC",
+        "CFPB",
+        "HUD 2016 criminal records guidance",
+        "AnnualCreditReport.com"
+      ],
+      "questionsAnswered": 8,
+      "wordCount": 2400,
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-26 (Evans 4BR, Augusta 2BR) + published Tenant Screening Standards"
     }
   ]
 }
