@@ -6231,6 +6231,40 @@
       "wordCount": 2400,
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-26 (Evans 4BR, Augusta 2BR) + published Tenant Screening Standards"
+    },
+    {
+      "slug": "lead-paint-disclosure-pre-1978-rental-georgia-csra-landlords",
+      "title": "Lead Paint Disclosure for Pre-1978 Rentals: Georgia & CSRA Guide",
+      "date": "2026-12-27",
+      "cluster": "laws-compliance",
+      "subtopic": "lead-based paint disclosure and RRP",
+      "persona": "P2",
+      "intent": "informational",
+      "cities": [
+        "Augusta",
+        "Evans",
+        "Grovetown",
+        "Martinez",
+        "Aiken"
+      ],
+      "primaryKeyword": "lead paint disclosure rental Georgia",
+      "entities": [
+        "EPA",
+        "HUD",
+        "24 CFR 35.92",
+        "40 CFR 745.83",
+        "RRP rule"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 19,
+      "externalCitations": 5,
+      "wordCount": 2363,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary 2026-12-27 (Aiken 3BR asking range)"
     }
   ]
 }
