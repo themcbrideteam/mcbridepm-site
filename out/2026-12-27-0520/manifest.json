@@ -1,0 +1,117 @@
+{
+ "job_id": "2026-12-27-0520",
+ "rendered_at": "2026-12-27T10:18:07.582747Z",
+ "tasks": [
+  {
+   "id": "2026-12-29-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-27-0520/2026-12-29-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "6447cda9-aed9-49c0-ab48-f810f5014680",
+      "address": "1918 Walker Street, Augusta, GA 30904",
+      "street": "1918 Walker Street",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$950",
+      "bedbath": "1 bd / 1 ba",
+      "sqft": "780",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1918 Walker Street",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/6447cda9-aed9-49c0-ab48-f810f5014680"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Augusta, GA",
+     "Rent": "$950",
+     "Details": "1 bd \u00b7 1 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-G",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-27-0520/2026-12-29-G/01.jpg"
+   ],
+   "facts": {
+    "template": 41,
+    "homes": [
+     {
+      "id": "1c91d785-fc13-4c74-b108-ae81fb318297",
+      "address": "1827 Hicks Street, Augusta, GA 30904",
+      "street": "1827 Hicks Street",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$895",
+      "bedbath": "1 bd / 1 ba",
+      "sqft": "890",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1827 Hicks Street",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/1c91d785-fc13-4c74-b108-ae81fb318297"
+     }
+    ],
+    "fields": {},
+    "size": [
+     1200,
+     900
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-B-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-27-0520/2026-12-29-B-1/01.jpg"
+   ],
+   "facts": {
+    "template": 28,
+    "fields": {
+     "Series": "Fix-It Minute",
+     "Issue": "06",
+     "Lead": "What a clogged gutter",
+     "Focus": "does in one winter",
+     "Point 1": "Water spills over the back edge.",
+     "Point 2": "The board behind it rots.",
+     "Point 3": "Water pools at the foundation.",
+     "CTA": "Send this to an owner."
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-B",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2026-12-27-0520/2026-12-29-B/01.jpg",
+    "out/2026-12-27-0520/2026-12-29-B/02.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-27",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 21
+ }
+}
