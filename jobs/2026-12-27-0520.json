@@ -1,0 +1,12 @@
+{"job_id": "2026-12-27-0520", "tasks": [
+  {"id": "2026-12-29-S", "look": "template", "n": 37, "listing": "auto", "rotate_key": "2026-12-29", "logo": "White",
+   "skip": ["c3982523-f02f-46b2-a4c7-0af9324f406d", "8e6103f7-492e-4824-a559-641c90171e28", "03889c61-edb2-456f-92e2-a5e5ae29afb5", "990fa061-3ced-4909-a3b5-5b388d0f8c96", "b5c8c17a-b337-421f-b877-ef268d85b319", "3e3451e9-8d69-44ca-9e34-5f432d7d809e", "1d09569a-8049-45b5-82c5-2fa6715aa073"],
+   "fields": {"Label": "For rent", "Inquiry": "Questions: 706.339.2874"}},
+  {"id": "2026-12-29-G", "look": "template", "n": 41, "listing": "auto", "rotate_key": "2026-12-29-G", "logo": "Gold", "fields": {}},
+  {"id": "2026-12-29-B-1", "look": "template", "n": 28, "photos": ["listing:auto"], "logo": "White",
+   "fields": {"Series": "Fix-It Minute", "Issue": "06", "Lead": "What a clogged gutter", "Focus": "does in one winter", "Point 1": "Water spills over the back edge.", "Point 2": "The board behind it rots.", "Point 3": "Water pools at the foundation.", "CTA": "Send this to an owner."}},
+  {"id": "2026-12-29-B", "look": "pm-carousel", "cover_photo": "listing:auto", "slides": [
+    {"tpl": "tips", "eyebrow": "Fix-It Minute · Ep. 6", "title": "Ten minutes after the leaves drop", "items": ["Scoop the leaves and pine needles out of every run.", "Run a hose and watch each downspout drain.", "Point each downspout at least 4 feet from the foundation."], "action": "Under pines, plan on three to four cleanings a year."},
+    {"tpl": "statement", "theme": "navy", "eyebrow": "One ask", "title": "Send this to <em>someone who owns a rental</em>.", "sub": "McBride Property Management · 706.339.2874"}
+  ]}
+]}
