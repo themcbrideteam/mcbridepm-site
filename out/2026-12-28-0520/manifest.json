@@ -1,0 +1,50 @@
+{
+ "job_id": "2026-12-28-0520",
+ "rendered_at": "2026-12-28T10:18:21.956892Z",
+ "tasks": [
+  {
+   "id": "2026-12-30-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-28-0520/2026-12-30-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "defa5fd8-5b7b-448d-bd11-37ef487a34a6",
+      "address": "4384 W. Maysfield Drive, Unit B, Augusta, GA 30909",
+      "street": "4384 W. Maysfield Drive, Unit B",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$1,150",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "916",
+      "avail": "NOW",
+      "pets": "",
+      "title": "4384 W. Maysfield Unit B.",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/defa5fd8-5b7b-448d-bd11-37ef487a34a6"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Augusta, GA",
+     "Rent": "$1,150",
+     "Details": "2 bd \u00b7 2 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-28",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 21
+ }
+}
