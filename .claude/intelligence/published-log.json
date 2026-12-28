@@ -6265,6 +6265,47 @@
       ],
       "type": "new",
       "firstHand": "listings-summary 2026-12-27 (Aiken 3BR asking range)"
+    },
+    {
+      "slug": "estimated-taxes-georgia-rental-income-out-of-state-owners-jan-15-csra",
+      "title": "Estimated Taxes on Georgia Rental Income: Jan. 15, 2027 Guide",
+      "date": "2026-12-28",
+      "cluster": "taxes",
+      "subtopic": "estimated taxes + Georgia nonresident filing for out-of-state owners",
+      "persona": "P4",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Martinez",
+        "Augusta",
+        "Aiken",
+        "North Augusta"
+      ],
+      "primaryKeyword": "estimated taxes Georgia rental income",
+      "entities": [
+        "IRS Publication 505",
+        "Form 1040-ES",
+        "Schedule E",
+        "Georgia DOR",
+        "Form 500",
+        "Schedule 3",
+        "Form 500-ES",
+        "Form 8960",
+        "NIIT",
+        "Fort Gordon",
+        "SRS"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 17,
+      "externalCitations": 7,
+      "wordCount": 2400,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-28 (Evans/Grovetown 4BR asking ranges) + owner payments by the 10th (owner-faqs)"
     }
   ]
 }

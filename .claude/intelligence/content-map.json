@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-25"
+    "lastUpdated": "2026-12-28"
   },
   "clusters": {
     "taxes": {
@@ -23,7 +23,8 @@
         "cost-segregation-sfr-rental-property-georgia-csra",
         "1099-requirements-rental-property-georgia-landlord-2026",
         "passive-activity-loss-rental-property-georgia-csra",
-        "south-carolina-rental-property-tax-4-vs-6-percent-aiken-county-investors"
+        "south-carolina-rental-property-tax-4-vs-6-percent-aiken-county-investors",
+        "estimated-taxes-georgia-rental-income-out-of-state-owners-jan-15-csra"
       ],
       "gaps": []
     },
@@ -310,7 +311,6 @@
     }
   },
   "priorityQueue": [
-    "taxes: depreciation mid-year acquisition year 1 (check overlap with schedule-e-first-year)",
     "insurance: landlord insurance for out-of-state Georgia investors (P4)",
     "market-reports: Q1 2027 CSRA rental market outlook (P3/P4)",
     "city-guides: Graniteville SC rental market (P4)",
