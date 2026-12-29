@@ -1,0 +1,154 @@
+{
+ "job_id": "2026-12-29-0520",
+ "rendered_at": "2026-12-29T10:17:56.312166Z",
+ "tasks": [
+  {
+   "id": "2026-12-31-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-29-0520/2026-12-31-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "0c14091f-3e60-4989-a81f-3ff64e5a9878",
+      "address": "3322 Wheeler Road, Augusta, GA 30909",
+      "street": "3322 Wheeler Road",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$4,100",
+      "bedbath": "4 bd / 3 ba",
+      "sqft": "4,000",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "3322 Wheeler Road - Fully Furnished",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/0c14091f-3e60-4989-a81f-3ff64e5a9878"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Augusta, GA",
+     "Rent": "$4,100",
+     "Details": "4 bd \u00b7 3 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-D",
+   "look": "rent-board",
+   "status": "ok",
+   "files": [
+    "out/2026-12-29-0520/2026-12-31-D/01.jpg",
+    "out/2026-12-29-0520/2026-12-31-D/02.jpg",
+    "out/2026-12-29-0520/2026-12-31-D/03.jpg",
+    "out/2026-12-29-0520/2026-12-31-D/04.jpg",
+    "out/2026-12-29-0520/2026-12-31-D/05.jpg",
+    "out/2026-12-29-0520/2026-12-31-D/06.jpg"
+   ],
+   "facts": {
+    "homes": [
+     {
+      "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+      "address": "540 Brandermill Road, Evans, GA 30809",
+      "street": "540 Brandermill Road",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,495",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,764",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "540 Brandermill Road - Country Place Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96"
+     },
+     {
+      "id": "6447cda9-aed9-49c0-ab48-f810f5014680",
+      "address": "1918 Walker Street, Augusta, GA 30904",
+      "street": "1918 Walker Street",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$950",
+      "bedbath": "1 bd / 1 ba",
+      "sqft": "780",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1918 Walker Street",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/6447cda9-aed9-49c0-ab48-f810f5014680"
+     },
+     {
+      "id": "d64b3025-bbdc-441f-b188-ca369f28bd27",
+      "address": "1093 Primrose Drive, North Augusta, SC 29860",
+      "street": "1093 Primrose Drive",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$2,100",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "1,230",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Small dogs allowed",
+      "title": "1093 Primrose - Fully Furnished Modern Living",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/d64b3025-bbdc-441f-b188-ca369f28bd27"
+     },
+     {
+      "id": "cf23b8e3-9987-458e-b1c1-bbab3073d162",
+      "address": "3004 Dale Street, Grovetown, GA 30813",
+      "street": "3004 Dale Street",
+      "city": "Grovetown",
+      "state": "GA",
+      "rent": "$2,100",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,110",
+      "avail": "NOW",
+      "pets": "Cats allowed, Small dogs allowed",
+      "title": "3004 Dale Street - Ferguson Farms Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/cf23b8e3-9987-458e-b1c1-bbab3073d162"
+     },
+     {
+      "id": "5d00837b-0907-468c-85d8-2adec523a2c7",
+      "address": "1110 Troupe Street, Augusta, GA 30904",
+      "street": "1110 Troupe Street",
+      "city": "Augusta",
+      "state": "GA",
+      "rent": "$995",
+      "bedbath": "2 bd / 1 ba",
+      "sqft": "1,035",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "1110 Troupe Street",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/5d00837b-0907-468c-85d8-2adec523a2c7"
+     },
+     {
+      "id": "ee4829cd-ab5d-4eea-81bf-d67ad16ddaed",
+      "address": "435 St. Julian Place, North Augusta, SC 29860",
+      "street": "435 St. Julian Place",
+      "city": "North Augusta",
+      "state": "SC",
+      "rent": "$2,195",
+      "bedbath": "4 bd / 3 ba",
+      "sqft": "2,397",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "435 St. Julian Place - Butlers Mills",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/ee4829cd-ab5d-4eea-81bf-d67ad16ddaed"
+     }
+    ],
+    "area": "the CSRA",
+    "listed_total": 20,
+    "in_area_total": 19
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-29",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 20
+ }
+}
