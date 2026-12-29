@@ -6306,6 +6306,43 @@
       ],
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-28 (Evans/Grovetown 4BR asking ranges) + owner payments by the 10th (owner-faqs)"
+    },
+    {
+      "slug": "verify-non-w2-income-rental-applicants-georgia-csra-landlords",
+      "title": "Verifying Non-W-2 Income for Rental Applicants in the CSRA",
+      "date": "2026-12-29",
+      "cluster": "leasing-screening",
+      "subtopic": "non-W-2 income verification (military LES, self-employed, benefits)",
+      "persona": "P3",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Aiken",
+        "Martinez"
+      ],
+      "primaryKeyword": "verify self-employed income rental application Georgia",
+      "entities": [
+        "IRS",
+        "SSA",
+        "HUD",
+        "FTC",
+        "Military OneSource",
+        "Fort Gordon",
+        "myPay",
+        "LES",
+        "BAH"
+      ],
+      "questionsAnswered": 6,
+      "internalLinks": 15,
+      "externalCitations": 5,
+      "wordCount": 2330,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary 2026-12-29 (Evans, Grovetown asking ranges)"
     }
   ]
 }
