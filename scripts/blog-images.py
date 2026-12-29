@@ -8,6 +8,8 @@ it as a JPEG under src/images/blog/, and removes the job file. It needs no key.
 
     python3 scripts/blog-images.py            # every job in image-jobs/
     python3 scripts/blog-images.py --check    # validate the job files, download nothing
+    python3 scripts/blog-images.py --check --confirm /tmp/image-links.txt
+        # also compare each link with a second, separate copy ("<taskId> <url>" per line)
 
 Job file:
     {"slug": "my-post",
@@ -98,8 +100,33 @@ def save(data, dest, size):
     image.save(dest, "JPEG", quality=78, optimize=True, progressive=True)
 
 
+def confirm_links(job, name, confirm_file):
+    """Compare each link with a second copy taken from a separate get_task call.
+
+    The routine copies each signed link out of a tool result by hand. On 2026-12-17 one
+    character of one token came out wrong and the download failed with "Invalid JWT".
+    The sandbox can't reach Runway's host to test a link, so two independent copies that
+    match are the check.
+    """
+    second = {}
+    for line in Path(confirm_file).read_text().splitlines():
+        parts = line.split()
+        if len(parts) == 2:
+            second[parts[0]] = parts[1]
+    problems = []
+    for image in job["images"]:
+        task, url = image.get("taskId", ""), image.get("url", "")
+        if task not in second:
+            problems.append(f"{name}: {image['file']}: no second copy for task {task!r}")
+        elif second[task] != url:
+            at = next((i for i, (a, b) in enumerate(zip(url, second[task])) if a != b), min(len(url), len(second[task])))
+            problems.append(f"{name}: {image['file']}: link differs from the second copy at character {at}")
+    return problems
+
+
 def main():
     check_only = "--check" in sys.argv
+    confirm_file = sys.argv[sys.argv.index("--confirm") + 1] if "--confirm" in sys.argv[:-1] else None
     job_files = sorted(JOBS.glob("*.json")) if JOBS.is_dir() else []
     if not job_files:
         print("no image jobs")
@@ -119,7 +146,11 @@ def main():
                 job_file.unlink()
             continue
         if check_only:
-            print(f"ok   {name}: {len(job['images'])} image(s)")
+            mismatches = confirm_links(job, name, confirm_file) if confirm_file else []
+            if mismatches:
+                failed.extend(mismatches)
+                continue
+            print(f"ok   {name}: {len(job['images'])} image(s)" + (", links confirmed" if confirm_file else ""))
             continue
 
         slugs.append(job.get("slug") or job_file.stem)

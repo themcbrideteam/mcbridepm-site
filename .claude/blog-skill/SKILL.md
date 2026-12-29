@@ -439,6 +439,7 @@ Each prompt has three parts:
    Each call returns a `taskId` right away. Start all four, then collect them.
 3. For each `taskId`, call Runway `get_task` with that id until the result has a `url` (wait about 20 seconds between calls; give up on that image after 3 minutes).
 4. **Copy each `url` exactly as returned**, including everything after `?_jwt=`. Never shorten, retype, or rebuild it. The link works for about a day.
+   - **Take a second copy** (added 2026-12-17: one character of one token came out wrong and that image never landed). After the job file is written, call `get_task` once more for each `taskId` and write the link from that second result to `/tmp/image-links.txt`, one line per image: `<taskId> <url>`. Runway returns the same link each time, so the two copies must match exactly. The check in §7.3 compares them.
 5. When the tool result shows you the picture, look at it. Make that one image again, once, if it has readable text, a logo, a house number, a face, or warped architecture. Tighten the prompt when you do.
 
 If `generate_image` answers that `nano-banana-2.1` is unavailable, use `seedream-5-flash` with `imageSize: 2K` for the whole run and say so in the report.
@@ -461,7 +462,7 @@ This sandbox can't be relied on to reach Runway's download host, so the files ar
 
 - List only the images that succeeded. File names are exactly these four patterns, lowercase, `.jpg`.
 - The workflow saves the hero and body images at 1408×768 and the social image at 1280×960, as JPEGs.
-- Check the file before you commit: `python3 scripts/blog-images.py --check` must print `ok` for it.
+- Check the file before you commit: `python3 scripts/blog-images.py --check --confirm /tmp/image-links.txt` must print `ok … links confirmed` for it. If it says a link differs, call `get_task` for that image again, copy the link into the job file again, and rerun the check. Commit only when it prints `ok`.
 
 ### 7.4 Wire the hero AND social image into frontmatter
 

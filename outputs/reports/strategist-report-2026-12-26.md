@@ -1,0 +1,11 @@
+# Strategist report — 2026-12-26
+- **Post:** Rental Application Denied in Georgia? Your Rights and Next Steps (`rental-application-denied-georgia-tenant-guide-csra`) — P5, cluster tenant-education (P5 last served 12-15; ~2,400 words).
+- **Primary keyword:** rental application denied Georgia. Sources: FTC tenant background checks, FTC free credit reports, CFPB denial page, 15 U.S.C. § 1681m, DOJ reentry summary of HUD 2016 guidance.
+- **First-hand:** listings-summary.json dated 2026-12-26 (Evans 4BR 3 homes $2,400–$2,495; Augusta 2BR 3 homes $995–$1,150) plus our published Tenant Screening Standards.
+- **Images:** 4 queued via Runway job file, nano-banana-2.1 1K, ~536 credits left. Credits are lower than usual (552 at start); watch the monthly balance.
+- **Dropped:** a claim about O.C.G.A. § 44-7-31 (could not fetch the statute to verify).
+- **Why not the queue items:** year-end market post already exists; insurance cluster has 6 posts; Graniteville data sources disagree widely (median $127K–$295K), so no reliable numbers.
+- **Add links to this post from:** tenant-application-to-lease-signing-csra-property-management, online-rental-applications-property-management-csra-guide, georgia-tenant-rights-2026-csra-renter-guide, tenant-screening-criteria-income-credit-csra-landlords.
+- **Note:** Tenant Screening Standards PDF footer shows phone 706.701.5940; should be (706) 339-2874. Resident FAQ links the old c21magnolia AppFolio portal.
+- **Next refresh candidate:** fort-gordon-bah-2027-csra-rental-impact.
+- **Priority queue:** Q1 2027 CSRA rental outlook (P3/P4, after Jan data); landlord insurance out-of-state (check overlap); Graniteville SC (needs reliable data); income-document red flags (P3); depreciation mid-year acquisition (P3); IRS 2027 mileage rate (not yet published 12-26).
