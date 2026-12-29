@@ -1,0 +1,82 @@
+{
+ "job_id": "2026-12-29-0520b",
+ "rendered_at": "2026-12-29T10:19:27.437747Z",
+ "tasks": [
+  {
+   "id": "2026-12-31-D-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-29-0520b/2026-12-31-D-1/01.jpg"
+   ],
+   "facts": {
+    "template": 26,
+    "homes": [
+     {
+      "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+      "address": "540 Brandermill Road, Evans, GA 30809",
+      "street": "540 Brandermill Road",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,495",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,764",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "540 Brandermill Road - Country Place Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Evans, GA",
+     "Rent": "$2,495",
+     "Details": "4 bd \u00b7 2.5 ba"
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-G",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2026-12-29-0520b/2026-12-31-G/01.jpg"
+   ],
+   "facts": {
+    "template": 41,
+    "homes": [
+     {
+      "id": "990fa061-3ced-4909-a3b5-5b388d0f8c96",
+      "address": "540 Brandermill Road, Evans, GA 30809",
+      "street": "540 Brandermill Road",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$2,495",
+      "bedbath": "4 bd / 2.5 ba",
+      "sqft": "2,764",
+      "avail": "NOW",
+      "pets": "Cats allowed, Dogs allowed",
+      "title": "540 Brandermill Road - Country Place Subdivision",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/990fa061-3ced-4909-a3b5-5b388d0f8c96"
+     }
+    ],
+    "fields": {},
+    "size": [
+     1200,
+     900
+    ]
+   }
+  }
+ ],
+ "site_facts": {
+  "date": "2026-12-29",
+  "google_rating": 4.9,
+  "google_reviews": 41,
+  "homes_listed": 20
+ }
+}
