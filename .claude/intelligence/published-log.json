@@ -6343,6 +6343,42 @@
       ],
       "type": "new",
       "firstHand": "listings-summary 2026-12-29 (Evans, Grovetown asking ranges)"
+    },
+    {
+      "slug": "compare-property-management-companies-augusta-ga",
+      "title": "How to Compare Property Management Companies in Augusta, GA",
+      "date": "2026-12-30",
+      "cluster": "accidental-landlord",
+      "subtopic": "comparing property management companies (licensure, trust accounts, fees, agreement terms)",
+      "persona": "P2",
+      "intent": "commercial-investigation",
+      "cities": [
+        "Augusta",
+        "Evans",
+        "Martinez",
+        "Grovetown",
+        "North Augusta",
+        "Aiken"
+      ],
+      "primaryKeyword": "compare property management companies Augusta GA",
+      "entities": [
+        "GREC",
+        "Georgia Rule 520-1-.08",
+        "O.C.G.A. 44-7-31",
+        "SC Real Estate Commission",
+        "NARPM",
+        "AppFolio"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 24,
+      "externalCitations": 5,
+      "wordCount": 2698,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary.json dated 2026-12-30 (Evans and Grovetown 4BR asking ranges) + owner payments by the 10th (owner-faqs)"
     }
   ]
 }
