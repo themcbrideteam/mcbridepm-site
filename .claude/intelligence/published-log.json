@@ -6379,6 +6379,40 @@
       ],
       "type": "new",
       "firstHand": "listings-summary.json dated 2026-12-30 (Evans and Grovetown 4BR asking ranges) + owner payments by the 10th (owner-faqs)"
+    },
+    {
+      "slug": "property-management-aiken-sc-georgia-owner-guide",
+      "title": "Property Management in Aiken, SC: A Georgia Owner's Guide",
+      "date": "2026-12-31",
+      "cluster": "accidental-landlord",
+      "subtopic": "hiring a property manager in Aiken SC (SC licensing, trust account, SC lease rules)",
+      "persona": "P3",
+      "intent": "owner",
+      "cities": [
+        "Aiken",
+        "Evans",
+        "North Augusta",
+        "Augusta"
+      ],
+      "primaryKeyword": "property management Aiken SC",
+      "entities": [
+        "SC Real Estate Commission",
+        "S.C. Code 40-57",
+        "S.C. Code 27-40",
+        "City of Aiken",
+        "SRS",
+        "USC Aiken"
+      ],
+      "questionsAnswered": 7,
+      "internalLinks": 19,
+      "externalCitations": 4,
+      "wordCount": 2530,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary 2026-12-30 (Aiken 3BR asking range)"
     }
   ]
 }
