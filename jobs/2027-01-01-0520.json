@@ -1,0 +1,10 @@
+{"job_id": "2027-01-01-0520", "tasks": [
+  {"id": "2027-01-03-H-1", "look": "template", "n": 31, "photos": ["listing:auto"], "logo": "Gold",
+   "fields": {"Kicker": "Resident Corner", "Title": "Most people miss these", "Task 1": "Autopay, drafted early.", "Task 2": "Repair status, every stage.", "Task 3": "Your lease, ready to download.", "Task 4": "Emergencies: call, don't post.", "CTA": "Questions? Call 706.339.2874."}},
+  {"id": "2027-01-03-H", "look": "pm-carousel", "slides": [
+    {"tpl": "step", "photo": "none", "n": 1, "total": 3, "label": "In your portal", "title": "Autopay, a few days early", "body": "Payments tab, then Recurring Payment. Set the draft two to three days before rent is due, so a weekend or bank holiday never makes it late."},
+    {"tpl": "step", "photo": "none", "n": 2, "total": 3, "label": "In your portal", "title": "Follow every repair", "body": "The Maintenance tab shows each stage: Received, Vendor Contacted, Scheduled, Completed. Stuck at Received for two business days? Call us."},
+    {"tpl": "step", "photo": "none", "n": 3, "total": 3, "label": "In your portal", "title": "Your lease, on file", "body": "The Documents tab holds your signed lease, addenda, and move-in report. Download the PDF when a reference or employer asks for it."},
+    {"tpl": "cta", "eyebrow": "Save this", "title": "No heat or a leak? Call first.", "action": "706.339.2874", "lines": ["Everything else: your resident portal", "McBride Property Management · Evans, GA"]}
+  ]}
+]}
