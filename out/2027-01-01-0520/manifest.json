@@ -1,0 +1,48 @@
+{
+ "job_id": "2027-01-01-0520",
+ "rendered_at": "2027-01-01T10:28:40.801649Z",
+ "tasks": [
+  {
+   "id": "2027-01-03-H-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2027-01-01-0520/2027-01-03-H-1/01.jpg"
+   ],
+   "facts": {
+    "template": 31,
+    "fields": {
+     "Kicker": "Resident Corner",
+     "Title": "Most people miss these",
+     "Task 1": "Autopay, drafted early.",
+     "Task 2": "Repair status, every stage.",
+     "Task 3": "Your lease, ready to download.",
+     "Task 4": "Emergencies: call, don't post.",
+     "CTA": "Questions? Call 706.339.2874."
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2027-01-03-H",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2027-01-01-0520/2027-01-03-H/01.jpg",
+    "out/2027-01-01-0520/2027-01-03-H/02.jpg",
+    "out/2027-01-01-0520/2027-01-03-H/03.jpg",
+    "out/2027-01-01-0520/2027-01-03-H/04.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2027-01-01",
+  "google_rating": 5.0,
+  "google_reviews": 41,
+  "homes_listed": 19
+ }
+}
