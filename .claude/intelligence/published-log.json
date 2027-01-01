@@ -6413,6 +6413,39 @@
       ],
       "type": "new",
       "firstHand": "listings-summary 2026-12-30 (Aiken 3BR asking range)"
+    },
+    {
+      "slug": "landlord-insurance-out-of-state-owners-georgia-csra",
+      "title": "Landlord Insurance for Out-of-State Owners: Georgia CSRA",
+      "date": "2027-01-01",
+      "cluster": "insurance",
+      "subtopic": "out-of-state owner landlord insurance setup, vacancy clause, loss of rents",
+      "persona": "P4",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Grovetown",
+        "Augusta"
+      ],
+      "primaryKeyword": "landlord insurance out-of-state owner Georgia",
+      "entities": [
+        "O.C.G.A. 44-7-14",
+        "O.C.G.A. 44-7-13",
+        "Georgia SB 35",
+        "NCDOI",
+        "Georgia OCI",
+        "DP-3"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 19,
+      "externalCitations": 6,
+      "wordCount": 2274,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary 2027-01-01 (Evans and Grovetown 4BR asking ranges)"
     }
   ]
 }

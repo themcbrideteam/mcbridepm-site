@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2027-01-01"
   },
   "clusters": {
     "taxes": {
@@ -128,7 +128,7 @@
       "gaps": []
     },
     "insurance": {
-      "coverage": 0.95,
+      "coverage": 0.97,
       "authority": "high",
       "posts": [
         "landlord-insurance-georgia-rental-property-guide",
@@ -136,7 +136,8 @@
         "renters-insurance-requirements-csra-landlords-georgia",
         "umbrella-insurance-rental-property-georgia-csra",
         "flood-windstorm-insurance-csra-rental-property-investor-guide",
-        "landlord-insurance-claim-process-georgia-csra-rental-property"
+        "landlord-insurance-claim-process-georgia-csra-rental-property",
+        "landlord-insurance-out-of-state-owners-georgia-csra"
       ],
       "gaps": []
     },
@@ -314,7 +315,6 @@
     }
   },
   "priorityQueue": [
-    "insurance: landlord insurance for out-of-state Georgia investors (P4)",
     "market-reports: Q1 2027 CSRA rental market outlook (P3/P4)",
     "city-guides: Graniteville SC rental market (P4)"
   ],
