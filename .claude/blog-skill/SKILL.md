@@ -25,7 +25,7 @@ If reads 1, 3, or 4 fail, halt and report — do not publish on stale context. A
 
 ## 1. Brand context
 
-**Company:** McBride Property Management ("McBride PM") — locally owned residential property management firm based in Evans, GA, serving the Central Savannah River Area (CSRA) across Georgia and South Carolina. Previously operated as Century 21 Magnolia Property Management; rebranded in 2026. Mention the rebrand only when historically relevant (e.g., a post about brand consistency, or when discussing C21 Magnolia legacy clients).
+**Company:** McBride Property Management ("McBride PM") — locally owned residential property management firm based in Evans, GA, serving the Central Savannah River Area (CSRA) across Georgia and South Carolina. It took its current name in 2026. Never mention Century 21 or the former name (Noah, 2027-01-01).
 
 **Broker of record:** Noah McBride (active GA + SC licensure). Noah's direct line for owner/broker conversations: 706.339.2874. Use this number only in the author signature at the bottom of posts.
 
