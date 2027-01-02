@@ -6446,6 +6446,42 @@
       ],
       "type": "new",
       "firstHand": "listings-summary 2027-01-01 (Evans and Grovetown 4BR asking ranges)"
+    },
+    {
+      "slug": "georgia-eviction-record-sealing-2027-landlord-screening-csra",
+      "title": "Georgia Eviction Record Sealing in 2027: A Landlord Guide",
+      "date": "2027-01-02",
+      "cluster": "laws-compliance",
+      "subtopic": "SB 406 eviction record sealing, O.C.G.A. 44-7-50(e), screening policy",
+      "persona": "P3",
+      "intent": "informational",
+      "cities": [
+        "Evans",
+        "Augusta",
+        "Grovetown",
+        "Columbia County",
+        "Richmond County",
+        "Aiken"
+      ],
+      "primaryKeyword": "Georgia eviction record sealing 2027",
+      "entities": [
+        "O.C.G.A. 44-7-50(e)",
+        "SB 406",
+        "Act 715",
+        "HB 999",
+        "FTC FCRA adverse action",
+        "Tenant Screening Standards"
+      ],
+      "questionsAnswered": 8,
+      "internalLinks": 15,
+      "externalCitations": 4,
+      "wordCount": 2400,
+      "schema": [
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "type": "new",
+      "firstHand": "listings-summary.json 2027-01-02 + published Tenant Screening Standards (5-year eviction lookback)"
     }
   ]
 }

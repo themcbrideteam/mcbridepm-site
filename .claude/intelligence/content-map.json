@@ -6,7 +6,7 @@
     "notes": {
       "imagen_api_key": "RESOLVED 2026-11-27: Routine now uses Runway connector (nano-banana-2.1) for image generation. Runway connector auth failure: 2026-12-04 through 2026-12-09 (6 consecutive days). Noah needs to re-authorize the Runway connector in claude.ai connector settings."
     },
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "clusters": {
     "taxes": {
@@ -47,7 +47,8 @@
         "utility-responsibility-csra-rental-georgia-landlords",
         "georgia-hoa-property-owners-bill-of-rights-2027-rental-landlords",
         "short-term-rental-rules-csra-landlords-augusta-ga-2026",
-        "lead-paint-disclosure-pre-1978-rental-georgia-csra-landlords"
+        "lead-paint-disclosure-pre-1978-rental-georgia-csra-landlords",
+        "georgia-eviction-record-sealing-2027-landlord-screening-csra"
       ],
       "gaps": []
     },
@@ -316,7 +317,10 @@
   },
   "priorityQueue": [
     "market-reports: Q1 2027 CSRA rental market outlook (P3/P4)",
-    "city-guides: Graniteville SC rental market (P4)"
+    "city-guides: Graniteville SC rental market (P4)",
+    "laws-compliance: Georgia magistrate court $25,000 limit and landlord money claims (P3)",
+    "leasing-screening: writing a sealed-record and rental-history policy template (P3)",
+    "maintenance: January rental inspection and freeze-proofing checklist (P1)"
   ],
   "_imageNote": "Runway connector authentication restored 2026-12-16. All 4 images for hephzibah-ga-rental-investment-guide-richmond-county succeeded (nano-banana-2.1, 1K). Prior 12-day outage (2026-12-04 through 2026-12-15) resolved."
 }
