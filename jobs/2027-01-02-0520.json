@@ -1,0 +1,16 @@
+{"job_id": "2027-01-02-0520", "tasks": [
+  {"id": "2027-01-04-S", "look": "template", "n": 37, "listing": "auto", "rotate_key": "2027-01-04", "logo": "White",
+   "skip": ["c3982523-f02f-46b2-a4c7-0af9324f406d", "6447cda9-aed9-49c0-ab48-f810f5014680", "defa5fd8-5b7b-448d-bd11-37ef487a34a6", "0c14091f-3e60-4989-a81f-3ff64e5a9878"],
+   "fields": {"Label": "For rent", "Inquiry": "Questions: 706.339.2874"}},
+  {"id": "2027-01-04-A-1", "look": "template", "n": 28, "photos": ["listing:auto"], "logo": "White",
+   "fields": {"Series": "Owner Q&A · Ep. 8", "Issue": "08", "Lead": "What did Safe at Home", "Focus": "change for owners?", "Point 1": "Keep the home fit to live in.", "Point 2": "Cap deposits at two months' rent.", "Point 3": "Give three business days' notice.", "CTA": "Comment GUIDE for the field guide."}},
+  {"id": "2027-01-04-A", "look": "pm-carousel", "slides": [
+    {"tpl": "statement", "theme": "navy", "eyebrow": "The one point", "title": "Security deposits are capped at <em>two months' rent</em>.", "sub": "O.C.G.A. § 44-7-30.1, added by HB 404 in 2024. No lease clause can override it."},
+    {"tpl": "step", "n": 1, "total": 4, "label": "Habitability", "title": "Keep the home fit to live in", "body": "Working heat and cooling, plumbing, a sound roof, safe wiring, no mold or pests. Georgia never defined the phrase, so courts decide case by case."},
+    {"tpl": "step", "n": 2, "total": 4, "label": "Deposits", "title": "Count every refundable deposit", "body": "A refundable pet deposit counts toward the two-month cap. On $1,800 rent, the most you can hold is $3,600."},
+    {"tpl": "step", "n": 3, "total": 4, "label": "Unpaid rent", "title": "Three business days, in writing", "body": "Before filing for unpaid rent, deliver a written notice with the exact amount owed and three business days to pay or move out."},
+    {"tpl": "step", "n": 4, "total": 4, "label": "Retaliation", "title": "No payback for a repair request", "body": "After a resident reports a problem, no pretext eviction, no rent increase, no cut in services. Dated records show your reasons."},
+    {"tpl": "tips", "eyebrow": "This month", "title": "A five-minute check", "items": ["Is every deposit at or under two months' rent?", "Does your lease carry the three-day notice language?", "Is every repair request logged with a date?"], "action": "Fix a high deposit clause at the next renewal."},
+    {"tpl": "keyword", "word": "GUIDE", "gets": "and we will send you the CSRA Landlord Field Guide.", "lines": ["General information, not legal or tax advice.", "McBride Property Management · 706.339.2874"]}
+  ]}
+]}
