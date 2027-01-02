@@ -1,7 +1,41 @@
 {
- "pulled_at": "2027-01-01T10:28:41.306236Z",
+ "pulled_at": "2027-01-02T10:18:01.504735Z",
  "source": "https://c21magnolia.appfolio.com/listings",
  "listings": [
+  {
+   "id": "d2395fef-24e0-4fc8-b6a0-6c38b4a4efbb",
+   "address": "858 Bryan Circle, Grovetown, GA 30813",
+   "street": "858 Bryan Circle",
+   "city": "Grovetown",
+   "state": "GA",
+   "zip": "30813",
+   "title": "858 Bryan Circle",
+   "rent": "$1,350",
+   "sqft": "1,074",
+   "bedbath": "2 bd / 2 ba",
+   "avail": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/89b004f1-67ac-48a8-b76b-b93cdfe6b6ed/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/d2395fef-24e0-4fc8-b6a0-6c38b4a4efbb",
+   "description": "Available for Immediate Move-In! Ask us how you can move into this home with a $0 security deposit! Spacious 2 bedroom, 2 bathroom end-unit townhome with an attached garage, conveniently located near Fort Gordon, shopping, and schools! This well-maintained home features laminate wood flooring throughout the main living areas. The great room offers beautiful skylights and a vaulted ceil..."
+  },
+  {
+   "id": "40361aeb-4280-4b01-8969-f0df3305f406",
+   "address": "418 Urial Drive, Grovetown, GA 30813",
+   "street": "418 Urial Drive",
+   "city": "Grovetown",
+   "state": "GA",
+   "zip": "30813",
+   "title": "418 Urial Drive - Pamir Place Subdivision",
+   "rent": "$1,850",
+   "sqft": "1,540",
+   "bedbath": "3 bd / 2 ba",
+   "avail": "NOW",
+   "pets": "Cats allowed, Dogs allowed",
+   "img": "https://images.cdn.appfolio.com/c21magnolia/images/bb031316-b662-4b9c-856d-e41b23afb720/large.jpg",
+   "url": "https://c21magnolia.appfolio.com/listings/detail/40361aeb-4280-4b01-8969-f0df3305f406",
+   "description": "Available Now! Ask us how you can move into this home with a $0 security deposit! Beautiful 3 bedroom, 2 bath patio home in Grovetown combining classic character with a modern, open concept layout! From the distinctive exposed brick accent wall in the entryway and living room to the wood-look and tile flooring throughout, this home offers plenty of charm and style. The spacious living roo..."
+  },
   {
    "id": "cbf6f4c3-1405-4459-a8d9-b85ec491503c",
    "address": "1321 Wingfield, Augusta, GA 30904",

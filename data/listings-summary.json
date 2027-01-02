@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "homes listed for rent by McBride Property Management on this date",
- "homes_listed": 19,
+ "homes_listed": 21,
  "towns": {
   "Aiken": {
    "homes": 3,
@@ -70,10 +70,20 @@
    }
   },
   "Grovetown": {
-   "homes": 2,
-   "rent_low": 2100,
+   "homes": 4,
+   "rent_low": 1350,
    "rent_high": 2395,
    "by_bedrooms": {
+    "2": {
+     "homes": 1,
+     "rent_low": 1350,
+     "rent_high": 1350
+    },
+    "3": {
+     "homes": 1,
+     "rent_low": 1850,
+     "rent_high": 1850
+    },
     "4": {
      "homes": 2,
      "rent_low": 2100,

@@ -1,0 +1,90 @@
+{
+ "job_id": "2027-01-02-0520",
+ "rendered_at": "2027-01-02T10:18:01.078173Z",
+ "tasks": [
+  {
+   "id": "2027-01-04-S",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2027-01-02-0520/2027-01-04-S/01.jpg"
+   ],
+   "facts": {
+    "template": 37,
+    "homes": [
+     {
+      "id": "7e1e1ce8-916a-4dda-b38e-644aa9e7df02",
+      "address": "343 Greendale Place, Evans, GA 30809",
+      "street": "343 Greendale Place",
+      "city": "Evans",
+      "state": "GA",
+      "rent": "$1,100",
+      "bedbath": "2 bd / 2 ba",
+      "sqft": "1,092",
+      "avail": "NOW",
+      "pets": "Cats not allowed, Dogs not allowed",
+      "title": "343 Greendale Place - Townhome in the Villages of Greenbier!",
+      "url": "https://c21magnolia.appfolio.com/listings/detail/7e1e1ce8-916a-4dda-b38e-644aa9e7df02"
+     }
+    ],
+    "fields": {
+     "Label": "For rent",
+     "Inquiry": "Questions: 706.339.2874",
+     "Location": "Evans, GA",
+     "Rent": "$1,100",
+     "Details": "2 bd \u00b7 2 ba"
+    },
+    "size": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "2027-01-04-A-1",
+   "look": "template",
+   "status": "ok",
+   "files": [
+    "out/2027-01-02-0520/2027-01-04-A-1/01.jpg"
+   ],
+   "facts": {
+    "template": 28,
+    "fields": {
+     "Series": "Owner Q&A \u00b7 Ep. 8",
+     "Issue": "08",
+     "Lead": "What did Safe at Home",
+     "Focus": "change for owners?",
+     "Point 1": "Keep the home fit to live in.",
+     "Point 2": "Cap deposits at two months' rent.",
+     "Point 3": "Give three business days' notice.",
+     "CTA": "Comment GUIDE for the field guide."
+    },
+    "size": [
+     1080,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "2027-01-04-A",
+   "look": "pm-carousel",
+   "status": "ok",
+   "files": [
+    "out/2027-01-02-0520/2027-01-04-A/01.jpg",
+    "out/2027-01-02-0520/2027-01-04-A/02.jpg",
+    "out/2027-01-02-0520/2027-01-04-A/03.jpg",
+    "out/2027-01-02-0520/2027-01-04-A/04.jpg",
+    "out/2027-01-02-0520/2027-01-04-A/05.jpg",
+    "out/2027-01-02-0520/2027-01-04-A/06.jpg",
+    "out/2027-01-02-0520/2027-01-04-A/07.jpg"
+   ],
+   "facts": {}
+  }
+ ],
+ "site_facts": {
+  "date": "2027-01-02",
+  "google_rating": 4.9,
+  "google_reviews": 43,
+  "homes_listed": 21
+ }
+}
